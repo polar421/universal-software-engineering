@@ -1,7 +1,7 @@
 # Remote edition
 
 Upload `SKILL.md` from this folder in Freebuff: **Settings -> Skills -> Upload**.
-It is one file, about 35 KB. The limits are 1,000 characters for the
+It is one file, about 36 KB. The limits are 1,000 characters for the
 description, 50,000 for the instructions, 100 files and 2.5 MB.
 
 This is a filtered copy of the source `SKILL.md`: it keeps the operating rules,

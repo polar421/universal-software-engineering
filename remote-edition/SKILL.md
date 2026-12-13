@@ -186,29 +186,29 @@ genuinely spans two areas; do not preload a shelf of pages.
 | UI/UX: design systems, layout, typography, themes, dark mode, HiDPI, window management | `references/design/ui-ux.md` |
 | Accessibility, keyboard navigation, screen readers, i18n, RTL, time zones | `references/design/accessibility-i18n.md` |
 | Go deeper than the language page: runtime internals, ABI, measurement, production failure modes | `references/advanced/index.md` |
-| Advanced Rust, C/C++, .NET, Python, Java/Kotlin, JavaScript/TypeScript or Go | `references/advanced/rust.md`, `c-cpp.md`, `dotnet.md`, `python.md`, `java-kotlin.md`, `javascript-typescript.md`, `go.md` |
+| Advanced Rust, C/C++, .NET, Python, Java/Kotlin, JavaScript/TypeScript or Go | `references/advanced/rust.md`, `references/advanced/c-cpp.md`, `references/advanced/dotnet.md`, `references/advanced/python.md`, `references/advanced/java-kotlin.md`, `references/advanced/javascript-typescript.md`, `references/advanced/go.md` |
 | Advanced architecture: pattern mechanics, selection, consistency, migration | `references/advanced/architecture.md` |
-| Advanced desktop and OS integration: portals, shell, services, COM, packaging | `references/advanced/desktop.md`, `linux-integration.md`, `windows-integration.md` |
+| Advanced desktop and OS integration: portals, shell, services, COM, packaging | `references/advanced/desktop.md`, `references/advanced/linux-integration.md`, `references/advanced/windows-integration.md` |
 | Advanced web or mobile production architecture | `references/advanced/web.md`, `references/advanced/mobile.md` |
 | Cross-language ownership, ABI, build and error boundaries | `references/advanced/multi-language.md` |
-| Advanced databases, networking, graphics, media or plugins | `references/advanced/databases.md`, `networking.md`, `graphics.md`, `multimedia.md`, `plugins.md` |
-| Specialist security, performance, debugging or release work | `references/advanced/security.md`, `performance.md`, `debugging.md`, `build-release.md` |
+| Advanced databases, networking, graphics, media or plugins | `references/advanced/databases.md`, `references/advanced/networking.md`, `references/advanced/graphics.md`, `references/advanced/multimedia.md`, `references/advanced/plugins.md` |
+| Specialist security, performance, debugging or release work | `references/advanced/security.md`, `references/advanced/performance.md`, `references/advanced/debugging.md`, `references/advanced/build-release.md` |
 | Modernise a legacy system incrementally | `references/advanced/modernization.md` |
-| Work on an existing repository end to end: recon, baseline, change, review, commit | `references/engineering/index.md`, `repository-analysis.md`, `change-workflow.md` |
-| Refactor or modernise legacy code, migrate a framework or manage debt | `references/engineering/legacy-modernization.md`, `technical-debt.md` |
-| Evolve APIs, schemas or dependencies without breaking consumers | `references/engineering/api-evolution.md`, `schema-migrations.md`, `dependency-engineering.md` |
-| Diagnose races, deadlocks, leaks, slow paths or production incidents | `references/engineering/concurrency-memory.md`, `performance-engineering.md`, `observability-reliability.md` |
-| Design services, events, tests, CI/CD and safe releases | `references/engineering/service-architecture.md`, `testing-architecture.md`, `ci-cd-release.md` |
-| Build a production CI/CD pipeline, immutable artifacts, provenance or a staged release | `references/production/index.md`, `ci-cd-platforms.md`, `build-artifacts-provenance.md`, `deployment-strategies.md` |
-| Instrument a service and run an incident from alert to postmortem | `references/production/telemetry-stack.md`, `alerting-incident-response.md` |
-| Threat-model, authorize, scan and sign an application supply chain | `references/production/application-security.md`, `supply-chain-security.md` |
-| Operate PostgreSQL, messaging systems or a long-term maintenance programme | `references/production/database-production.md`, `distributed-systems.md`, `enterprise-maintenance.md` |
+| Work on an existing repository end to end: recon, baseline, change, review, commit | `references/engineering/index.md`, `references/engineering/repository-analysis.md`, `references/engineering/change-workflow.md` |
+| Refactor or modernise legacy code, migrate a framework or manage debt | `references/engineering/legacy-modernization.md`, `references/engineering/technical-debt.md` |
+| Evolve APIs, schemas or dependencies without breaking consumers | `references/engineering/api-evolution.md`, `references/engineering/schema-migrations.md`, `references/engineering/dependency-engineering.md` |
+| Diagnose races, deadlocks, leaks, slow paths or production incidents | `references/engineering/concurrency-memory.md`, `references/engineering/performance-engineering.md`, `references/engineering/observability-reliability.md` |
+| Design services, events, tests, CI/CD and safe releases | `references/engineering/service-architecture.md`, `references/engineering/testing-architecture.md`, `references/engineering/ci-cd-release.md` |
+| Build a production CI/CD pipeline, immutable artifacts, provenance or a staged release | `references/production/index.md`, `references/production/ci-cd-platforms.md`, `references/production/build-artifacts-provenance.md`, `references/production/deployment-strategies.md` |
+| Instrument a service and run an incident from alert to postmortem | `references/production/telemetry-stack.md`, `references/production/alerting-incident-response.md` |
+| Threat-model, authorize, scan and sign an application supply chain | `references/production/application-security.md`, `references/production/supply-chain-security.md` |
+| Operate PostgreSQL, messaging systems or a long-term maintenance programme | `references/production/database-production.md`, `references/production/distributed-systems.md`, `references/production/enterprise-maintenance.md` |
 | Plan Windows/macOS delivery without confusing a cross-build with a native run | `references/production/cross-platform-delivery.md` |
-| Build, package and verify Linux natively across Arch/CachyOS, Debian, Ubuntu and Fedora | `references/linux-first/index.md`, `linux-native-testing.md`, `linux-desktop-runtime.md`, `linux-packaging.md` |
-| Harden Linux filesystems, services, IPC, sandboxes, ABI or profiling | `references/linux-first/linux-filesystem-security.md`, `linux-abi-libraries.md`, `linux-networking-ipc.md`, `linux-debugging-profiling.md` |
-| Engineer Windows compatibility from Linux without claiming a native run | `references/linux-first/windows-compatibility.md`, `windows-cross-build.md` |
-| Inspect macOS architecture, Mach-O, signing and CI without a Mac | `references/linux-first/macos-compatibility.md`, `macos-cross-inspection.md` |
-| Build, sign and test DEB, RPM, Arch, AppImage and Flatpak packages through install, upgrade, downgrade and removal | `references/linux-production/packaging-lifecycle.md`, `distro-compatibility.md` |
+| Build, package and verify Linux natively across Arch/CachyOS, Debian, Ubuntu and Fedora | `references/linux-first/index.md`, `references/linux-first/linux-native-testing.md`, `references/linux-first/linux-desktop-runtime.md`, `references/linux-first/linux-packaging.md` |
+| Harden Linux filesystems, services, IPC, sandboxes, ABI or profiling | `references/linux-first/linux-filesystem-security.md`, `references/linux-first/linux-abi-libraries.md`, `references/linux-first/linux-networking-ipc.md`, `references/linux-first/linux-debugging-profiling.md` |
+| Engineer Windows compatibility from Linux without claiming a native run | `references/linux-first/windows-compatibility.md`, `references/linux-first/windows-cross-build.md` |
+| Inspect macOS architecture, Mach-O, signing and CI without a Mac | `references/linux-first/macos-compatibility.md`, `references/linux-first/macos-cross-inspection.md` |
+| Build, sign and test DEB, RPM, Arch, AppImage and Flatpak packages through install, upgrade, downgrade and removal | `references/linux-production/packaging-lifecycle.md`, `references/linux-production/distro-compatibility.md` |
 | Integrate a GTK4/Qt6 application with portals, notifications, clipboard, shortcuts, desktop entries and tray | `references/linux-production/desktop-integration.md` |
 | Diagnose GPU detection, API initialisation, headless rendering and actual frame presentation separately | `references/linux-production/gpu-presentation.md` |
 | Deploy with Docker/Podman, Nginx or Caddy, TLS, health gates, canary, blue/green and rollback | `references/linux-production/deployment-infrastructure.md` |

@@ -37,7 +37,7 @@ app and start a new chat.
 ## Use in every chat
 
 Upload `remote-edition/SKILL.md` in **Settings -> Skills -> Upload**. It is one
-file, about 35 KB, inside the 100-file and 2.5 MB limits. It keeps the method
+file, about 36 KB, inside the 100-file and 2.5 MB limits. It keeps the method
 and fetches pages from the pinned commit when a task needs them, so it needs
 network access. If a fetch fails, it stops and reports the URL. See
 `remote-edition/README.md`.
