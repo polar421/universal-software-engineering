@@ -22,17 +22,61 @@ The `labs/`, `evaluations/`, `reports/`, `scripts/` and `DASHBOARD.md` paths
 named inside the corpus are history from the source repository. They are not
 published here.
 
-## Use in a project
+## Use with Freebuff
 
 ```bash
 git clone https://github.com/polar421/universal-software-engineering.git
+cd universal-software-engineering
 mkdir -p /path/to/project/.agents/skills/universal-software-engineering
-cp -r universal-software-engineering/{SKILL.md,README.md,references,indexes,templates,research} \
+cp -r SKILL.md references indexes templates research \
   /path/to/project/.agents/skills/universal-software-engineering/
 ```
 
 Freebuff Desktop and the CLI read `.agents/skills` in the project. Restart the
 app and start a new chat.
+
+## Use with Codex
+
+Codex reads the same `.agents/skills` folder, in the working folder and its
+parents up to the repository root, and `~/.agents/skills` for every project. The Freebuff install above
+also works in Codex; do not make a second copy.
+
+Start Codex in the project root. Run `/skills`, or type
+`$universal-software-engineering` to select the skill. Codex can also choose it
+when the request matches the description. It reads `SKILL.md` when it selects
+the skill and reads the reference pages on demand.
+
+For every project, copy the folder to `~/.agents/skills/`:
+
+```bash
+cd universal-software-engineering
+mkdir -p ~/.agents/skills/universal-software-engineering
+cp -r SKILL.md references indexes templates research \
+  ~/.agents/skills/universal-software-engineering/
+```
+
+Codex documentation: <https://developers.openai.com/codex/skills>
+
+## Use with Claude Code
+
+Claude Code reads `.claude/skills` in the project and `~/.claude/skills` for
+every project. It does not read `.agents/skills`, so make a second copy in its
+own folder:
+
+```bash
+cd universal-software-engineering
+mkdir -p /path/to/project/.claude/skills/universal-software-engineering
+cp -r SKILL.md references indexes templates research \
+  /path/to/project/.claude/skills/universal-software-engineering/
+```
+
+For every project, use `~/.claude/skills/universal-software-engineering/` as
+the destination. Start Claude Code in the project, then run
+`/universal-software-engineering`, or describe the task and let it select the
+skill. Use the full folder, not the one-file account edition, so the reference
+pages are on disk.
+
+Claude Code documentation: <https://code.claude.com/docs/en/skills>
 
 ## Use in every chat
 
