@@ -506,5 +506,5 @@ Upload that file in Settings -> Skills. It keeps the full method and fetches
 reference pages from this repository at a fixed commit. No reference file is
 installed with it, so it needs network access.
 
-The canonical skill is this repository. The remote edition is generated from
+The canonical skill is this repository. The remote edition is a filtered copy of
 `SKILL.md`; update it when this file changes.
