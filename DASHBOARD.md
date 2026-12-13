@@ -159,7 +159,7 @@ lifecycle and maintenance.
 | New pages claim benchmark, latency or memory numbers | No |
 | New pages claim production testing | No |
 | Existing verified pages prove this batch | No — verified status is page-specific and historical |
-| Account skill contains the new pages | No — remote edition remains pinned to the pre-batch tree until a published commit exists |
+| Account skill contains the new pages | No — the repository edition is rebuilt at the published commit; upload it to update the account copy |
 
 ## Platforms and tools
 
@@ -178,13 +178,13 @@ lifecycle and maintenance.
 
 | Property | Value |
 | --- | --- |
-| Active pin | `5bf104612637df6c35dc6d1203ec80eae71bd63e` |
+| Active pin | `25aaf89ec8f4f2bb63cb87349814d7dbe4177c7b` |
 | Layout | `technology-first` |
-| Remote paths | 184 (account pin) |
-| Remote corpus | 205 pages; the 84 expansion pages are not in the account copy |
-| Account copy | Not updated by this repository |
-| Local remote-edition dry run | 46,066 bytes, 262 paths, 0 missing; not written |
-| Rebuild trigger | After an approved commit is pushed to `origin/main` |
+| Remote paths | 262; all verified against the pin |
+| Remote corpus | 289 pages |
+| Account copy | Previous 205-page pin; upload the rebuilt file to update it |
+| Rebuilt remote skill | 46,066 bytes, 262 paths, 0 missing |
+| Rebuild trigger | None pending; rebuild after the next corpus push |
 
 ## Missing or partial
 

@@ -264,9 +264,9 @@ Claude Code documentation: <https://code.claude.com/docs/en/skills>
 
 Upload `remote-edition/SKILL.md` in **Settings -> Skills -> Upload**. It is one
 file, under 50 KB, inside the 100-file and 2.5 MB limits. The repository copy is
-switched to the published technology-first layout. Its active pin, layout and
-size are recorded in `remote-edition/pin.json`; the account pin has 184 paths.
-The local working tree now has 262 paths and a 46,066-byte remote dry run.
+rebuilt at the published technology-first commit. Its pin, layout, size and 262
+references are recorded in `remote-edition/pin.json` and checked against GitHub.
+The account copy keeps the older pin until you upload the rebuilt file.
 
 The account copy is not changed by this repository. Upload this file again to
 replace the copy in your account. The repository cannot verify the account copy.

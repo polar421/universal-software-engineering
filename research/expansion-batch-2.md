@@ -153,17 +153,18 @@ The final checks covered:
 - language, framework and application index targets;
 - `related` targets across the corpus;
 - `SKILL.md` path existence and the 50,000-byte limit;
-- the remote-edition local dry run.
+- the remote edition rebuilt against a published commit.
 
-The local `SKILL.md` is 45,105 bytes and references 262 paths. The remote local
-dry run wrote 46,066 bytes with 262 paths against the existing pin. The account
-edition was not replaced because no commit was published.
+The local `SKILL.md` is 45,105 bytes and references 262 paths. The remote edition
+was rebuilt at commit `25aaf89ec8f4f2bb63cb87349814d7dbe4177c7b` and all 262 paths
+were verified against its GitHub tree; the file is 46,066 bytes. The account
+edition needs a manual upload, so the live account copy keeps the pre-batch tree.
 
 ### What was not checked
 
 - No example was compiled, executed or benchmarked.
 - No native Windows, macOS, mobile, GPU or embedded run was performed.
-- The account edition still contains the pre-batch tree.
+- The live account edition was not re-uploaded; this repository cannot verify it.
 - The 403 source was not independently read through a second client.
 - Framework and library APIs remain version-sensitive; the installed version
   is authoritative.

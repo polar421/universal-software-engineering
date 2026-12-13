@@ -10,11 +10,10 @@ The active pin, layout, byte count, description length and path count are in
 [`pin.json`](pin.json). This file is the single status record. Do not copy
 those values into other documents.
 
-The pin is the **pre-batch** tree: 205 corpus pages and 184 referenced paths.
-The local root `SKILL.md` now covers 289 corpus pages and 262 paths. A local
-dry-run rebuilt this edition at 46,066 bytes with 262 paths present, but the
-committed file was not replaced because the new tree has not been published.
-Rebuild with `--pin` after the batch commit is pushed.
+The pin is the published expansion commit, which contains 289 corpus pages.
+The rebuilt skill has 262 path references, and every path was checked against
+that commit on GitHub. The repository copy is current. **The account copy still
+has the previous 205-page pin until you upload the rebuilt file.**
 
 Check that the skill matches the pin and that every path exists:
 
@@ -24,8 +23,8 @@ node remote-edition/rebuild.mjs --verify
 ```
 
 The `layout` field in [`pin.json`](pin.json) says which layout is active. The
-repository copy uses the published technology-first layout at
-`5bf104612637df6c35dc6d1203ec80eae71bd63e`; its paths are checked at that pin.
+repository copy uses the published technology-first layout at the commit in
+`pin.json`; its paths are checked at that pin.
 
 The account copy changes only when you upload this file. This repository cannot
 verify the live account copy.
@@ -70,7 +69,7 @@ commit is published.
 
    ```bash
    git add remote-edition/SKILL.md remote-edition/pin.json
-   git commit -m "docs: pin the remote edition to the reorganized corpus"
+   git commit -m "docs: rebuild the remote edition for the new corpus"
    ```
 
 ## Dry run
@@ -79,8 +78,9 @@ Use the local tree to test the new-layout build without touching the uploaded
 file. `--local` requires an output path outside `remote-edition/SKILL.md`.
 
 ```bash
+PIN=$(git rev-parse origin/main)
 node remote-edition/rebuild.mjs \
-  --pin 5bf104612637df6c35dc6d1203ec80eae71bd63e \
+  --pin "$PIN" \
   --local --output /tmp/remote-new.md
 ```
 
@@ -109,7 +109,7 @@ rebuilt file.
 ## Limits and failure behaviour
 
 - One file, under 50 KB.
-- 184 path references; all must exist at the pin.
+- 262 path references; all must exist at the pin.
 - Node.js 18 or later is required for the builder.
 - The builder makes one GitHub tree request. Set `GITHUB_TOKEN` if the
   unauthenticated rate limit is a problem.

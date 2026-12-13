@@ -4,9 +4,9 @@ description: "Professional software engineering across Linux (Arch, CachyOS, Deb
 compatibility: "No runtime dependencies. References are plain Markdown."
 license: "Provided for use with Freebuff. Third-party documentation remains under its own licence."
 metadata:
-  version: "3.0.0"
+  version: "3.1.0"
   built: "2026-12-13"
-  reference_count: "205"
+  reference_count: "289"
   template_count: "34"
   scope: "technology-oriented knowledge base: languages, frameworks, libraries, platforms, application types, engineering disciplines, production delivery, operations, databases, security, quality and agentic AI"
   maintainer: "Freebuff"
@@ -31,11 +31,11 @@ read them there and ignore this section. Otherwise, every path this skill names
 under `references/`, `indexes/`, `templates/` or `research/` is in the public
 repository at this commit. Prefix the path with this base URL and fetch it:
 
-https://raw.githubusercontent.com/polar421/universal-software-engineering/5bf104612637df6c35dc6d1203ec80eae71bd63e/
+https://raw.githubusercontent.com/polar421/universal-software-engineering/25aaf89ec8f4f2bb63cb87349814d7dbe4177c7b/
 
 Use the URL tool, or `curl -fsSL <base><path>`. If raw.githubusercontent.com is
 blocked, use the fallback:
-https://github.com/polar421/universal-software-engineering/raw/5bf104612637df6c35dc6d1203ec80eae71bd63e/<path>
+https://github.com/polar421/universal-software-engineering/raw/25aaf89ec8f4f2bb63cb87349814d7dbe4177c7b/<path>
 
 Every path in this file was checked against that commit before the file was
 written. The paths use the technology-first layout published at this commit.
@@ -136,23 +136,40 @@ genuinely spans two areas; do not preload a shelf of pages.
 | C++: RAII, move semantics, templates/concepts, STL, ABI, CMake, sanitizers | `references/languages/cpp/cpp.md` |
 | C# and .NET: CLR, async, LINQ, ASP.NET Core, WPF/WinForms, AOT, packaging | `references/languages/csharp/csharp-dotnet.md` |
 | .NET platform: CLR, C#/F#/VB/C++/CLI, Roslyn, ASP.NET Core, UI stacks, AOT, deployment | `references/libraries/dotnet/dotnet.md` |
-| Java and Kotlin: JVM, GC, virtual threads, coroutines, Spring, Android, Gradle | `references/languages/families/java-kotlin.md` |
+| Java: type model, generics, exceptions, virtual threads, JVM deployment, native interop | `references/languages/java/java.md` |
+| Kotlin: nullability, coroutines/Flow, multiplatform boundaries, Gradle, Android/server | `references/languages/kotlin/kotlin.md` |
 | JVM ecosystem: bytecode, JIT/GC, JVM languages, Gradle/Maven, Spring/Quarkus, JavaFX, GraalVM, packaging | `references/libraries/jvm/jvm.md` |
 | Cross-language boundaries: C ABI, Rust FFI, JNI/JNA, Python extensions, P/Invoke, COM, WASM | `references/languages/families/interoperability.md` |
-| Scala and Groovy: functional JVM, sbt, Gradle, interoperability | `references/languages/families/jvm-scala-groovy.md` |
-| Swift and Objective-C: SwiftUI, UIKit, AppKit, SwiftPM, Xcode, interop | `references/languages/families/swift-objective-c.md` |
+| Scala: type system, givens, collections, sbt, JVM interop, Scala.js/Native | `references/languages/scala/scala.md` |
+| Groovy: dynamic JVM scripting and Gradle build logic | `references/languages/families/jvm-scala-groovy.md` |
+| Swift: ownership/ARC, concurrency, SwiftPM, Apple delivery, C interop | `references/languages/swift/swift.md` |
+| Objective-C: Apple interop history, runtime and C/Objective-C boundaries | `references/languages/families/swift-objective-c.md` |
 | Go: goroutines, channels, context, modules, race detector, cgo, cross-builds | `references/languages/go/go.md` |
 | Python: packaging, wheels, typing, GIL/free-threading, native extensions, async | `references/languages/python/python.md` |
-| JavaScript and TypeScript: event loop, modules, strictness, bundling, runtime targets | `references/languages/families/javascript-typescript.md` |
-| PHP and Ruby: Composer, Bundler, Laravel, Rails, PHP-FPM, deployment | `references/languages/families/php-ruby.md` |
-| Zig, D, Odin, Nim, V, Crystal, Carbon, Ada, Fortran, Assembly | `references/languages/families/systems-niche.md` |
+| JavaScript: event loop, modules, prototypes, async, runtime targets, supply chain | `references/languages/javascript/javascript.md` |
+| TypeScript: structural types, narrowing, generics, strictness, emit boundary | `references/languages/typescript/typescript.md` |
+| PHP: request lifecycle, Composer, PSR, PHP-FPM, Laravel/Symfony, deployment | `references/languages/php/php.md` |
+| Ruby: object model, Bundler, Rails, native extensions, deployment | `references/languages/ruby/ruby.md` |
+| Nim: macros, ARC/ORC memory, async, Nimble, C/C++/JS backends, packaging | `references/languages/nim/nim.md` |
+| Crystal: Ruby-like syntax, type inference, fibers, GC, shards, C bindings | `references/languages/crystal/crystal.md` |
+| Assembly: ISA families, calling conventions, gas/nasm, linking, debugging, intrinsics | `references/languages/assembly/assembly.md` |
+| Zig, D, Odin, V, Carbon, Ada, Fortran | `references/languages/families/systems-niche.md` |
 | Frontier systems: Carbon, Vale, Jai, Hylo, Hare, C3, Pony, Modula, Oberon, ATS, Chapel, Terra, ISPC | `references/languages/families/systems-frontier.md` |
-| Haskell, OCaml, SML, Clojure, Lisp, Scheme, Racket, Elm, PureScript, F#, Reason, ReScript, Gleam, Roc | `references/languages/families/functional.md` |
-| Bash, Fish, Zsh, PowerShell, Lua, Perl, Tcl, AWK, AutoHotkey | `references/languages/families/scripting.md` |
-| R, Julia, MATLAB, Octave, SAS, Stata, Wolfram Language | `references/languages/families/data-scientific.md` |
+| Haskell: laziness, type classes, monads, GHC, Cabal/Stack, profiling, FFI | `references/languages/haskell/haskell.md` |
+| OCaml: modules/functors, variants, effects, dune/opam, native code, C interop | `references/languages/ocaml/ocaml.md` |
+| F#: .NET type inference, computation expressions, async, FCS, packaging | `references/languages/fsharp/fsharp.md` |
+| SML, Clojure, Lisp, Scheme, Racket, Elm, PureScript, Reason, ReScript, Gleam, Roc | `references/languages/families/functional.md` |
+| Bash: expansion, strict-mode limits, arrays, pipelines, traps, testing, security | `references/languages/bash/bash.md` |
+| PowerShell: pipelines/objects, remoting, modules, DSC, error handling, signing | `references/languages/powershell/powershell.md` |
+| Fish, Zsh, Perl, Tcl, AWK, AutoHotkey | `references/languages/families/scripting.md` |
+| Lua: tables, embedding, C API and sandbox boundaries | `references/languages/lua/lua.md` |
+| R: vectors/factors, tidyverse, environments, S3/S4/R6, packages, reproducibility | `references/languages/r/r.md` |
+| Julia, MATLAB, Octave, SAS, Stata, Wolfram Language | `references/languages/families/data-scientific.md` |
+| Runtime/compiler internals: Swift ABI, Kotlin IR, Ruby GC, PHP OPcache, Dart VM, Lua GC, Scala TASTy, Julia compiler | `references/languages/swift/swift-runtime-and-abi.md`, `references/languages/kotlin/kotlin-compiler-and-ir.md`, `references/languages/ruby/ruby-vm-and-gc.md`, `references/languages/php/php-engine-and-opcache.md`, `references/languages/dart/dart-vm-and-compiler.md`, `references/languages/lua/lua-vm-and-gc.md`, `references/languages/scala/scala-compiler-and-tasty.md`, `references/languages/julia/julia-compiler-and-runtime.md` |
 | Embedded C/C++/Rust, MicroPython, CircuitPython, Verilog, SystemVerilog, VHDL | `references/languages/families/embedded-hardware.md` |
 | Solidity, Vyper, Move, Cairo | `references/languages/families/blockchain.md` |
-| SQL dialects, GraphQL, SPARQL, Cypher, MongoDB query language | `references/languages/families/query-languages.md` |
+| SQL: schema, NULL, constraints, transactions, migrations, dialect boundaries | `references/languages/sql/sql.md` |
+| GraphQL, SPARQL, Cypher, MongoDB query language | `references/languages/families/query-languages.md` |
 | Delphi, Object Pascal, COBOL, APL, Forth, Smalltalk, Mojo and emerging languages | `references/languages/families/legacy-emerging.md` |
 | Enterprise legacy: RPG, PL/I, ABAP, Apex, MUMPS, FoxPro, OpenEdge ABL, PowerBuilder, CFML, Classic ASP | `references/languages/families/enterprise-maintenance.md` |
 | GPU/accelerator languages: CUDA, HIP, SYCL, OpenCL, ISPC, eBPF, GLSL/HLSL/WGSL/MSL/Slang | `references/languages/families/gpu-and-accelerator.md` |
@@ -166,6 +183,16 @@ genuinely spans two areas; do not preload a shelf of pages.
 | Android, iOS, Flutter, React Native, MAUI, KMP, Capacitor, signing, stores | `references/application-types/mobile/mobile.md` |
 | Android deep dive: SDK/Gradle, Compose/Views, lifecycle, NDK/JNI, Rust, signing, Play | `references/application-types/mobile/android.md` |
 | Apple deep dive: Xcode/SwiftPM, SwiftUI/UIKit, entitlements, signing, TestFlight, App Store | `references/application-types/mobile/apple.md` |
+| Choose a framework implementation guide | `references/frameworks/README.md`, `indexes/frameworks.md` |
+| React, Vue, Svelte, Next.js or Angular: rendering, state, server boundaries and deployment | `references/frameworks/react/react.md`, `references/frameworks/vue/vue.md`, `references/frameworks/svelte/svelte.md`, `references/frameworks/nextjs/nextjs.md`, `references/frameworks/angular/angular.md` |
+| FastAPI, Django, Axum, Spring Boot, NestJS, ASP.NET Core or Laravel | `references/frameworks/fastapi/fastapi.md`, `references/frameworks/django/django.md`, `references/frameworks/axum/axum.md`, `references/frameworks/spring-boot/spring-boot.md`, `references/frameworks/nestjs/nestjs.md`, `references/frameworks/aspnet-core/aspnet-core.md`, `references/frameworks/laravel/laravel.md` |
+| Tauri, Electron, Qt, Flutter, Godot or Unity: runtime, IPC, packaging and updates | `references/frameworks/tauri/tauri.md`, `references/frameworks/electron/electron.md`, `references/frameworks/qt/qt.md`, `references/frameworks/flutter/flutter.md`, `references/frameworks/godot/godot.md`, `references/frameworks/unity/unity.md` |
+| NumPy, Pandas, Pydantic, SQLAlchemy, HTTPX, Zod, OpenSSL, SDL2, reqwest, EF Core | `references/libraries/python/numpy.md`, `references/libraries/python/pandas.md`, `references/libraries/python/pydantic.md`, `references/libraries/python/sqlalchemy.md`, `references/libraries/python/httpx.md`, `references/libraries/javascript/zod.md`, `references/libraries/cpp/openssl.md`, `references/libraries/cpp/sdl2.md`, `references/libraries/rust/reqwest.md`, `references/libraries/dotnet/entity-framework-core.md` |
+| Tokio, Serde, SQLx, React Query, Three.js or OpenCV | `references/libraries/rust/tokio.md`, `references/libraries/rust/serde.md`, `references/libraries/rust/sqlx.md`, `references/libraries/javascript/react-query.md`, `references/libraries/javascript/threejs.md`, `references/libraries/cpp/opencv.md` |
+| Discord bots/plugins, game mods, developer tools, database apps, automation or GraphQL | `references/application-types/discord/discord-clients-and-plugins.md`, `references/application-types/game-mods/game-mods.md`, `references/application-types/developer-tools/developer-tools.md`, `references/application-types/database-applications/database-applications.md`, `references/application-types/automation/automation-tools.md`, `references/application-types/graphql/graphql-services.md` |
+| Communication, synchronization, embedded or real-time web applications | `references/application-types/communication/communication-applications.md`, `references/application-types/synchronization/synchronization-tools.md`, `references/application-types/embedded/embedded-applications.md`, `references/application-types/web/real-time-web-applications.md` |
+| Application lifecycle, configuration/secrets, state management or caching | `references/engineering/architecture/application-lifecycle.md`, `references/engineering/design/application-configuration-and-secrets.md`, `references/engineering/design/application-state-management.md`, `references/engineering/performance/application-caching.md` |
+| Algorithms, cryptography, reverse engineering or cloud architecture | `references/engineering/algorithms/algorithms-and-data-structures.md`, `references/engineering/cryptography/cryptography-engineering.md`, `references/engineering/reverse-engineering/reverse-engineering.md`, `references/engineering/cloud/cloud-architecture.md` |
 | Game loops, ECS, physics, netcode, asset pipelines, Godot, Unity, Unreal, Bevy, SDL, raylib | `references/application-types/games/game-development.md` |
 | Game engines compared: Godot, Unity, Unreal, Bevy, Fyrox, Defold, GameMaker, Stride, MonoGame, LibGDX | `references/application-types/games/engine-catalog.md` |
 | Graphics APIs and shaders: OpenGL, Vulkan, Direct3D, Metal, WebGPU | `references/application-types/games/graphics-apis.md` |
@@ -248,22 +275,21 @@ When a request names a language, framework or library, resolve it before writing
 code:
 
 1. Find the language row in `indexes/languages.md` and open its canonical page
-   directly. Six languages have dedicated folders; the other pages are in
+   directly. Thirty languages have dedicated folders; the other pages are in
    `languages/families/`.
 2. Find the framework or library in `indexes/frameworks.md` and open its
-   canonical page. The index owns the entries; the libraries catalog lists only
-   the .NET and JVM collections.
+   canonical page. Eighteen frameworks and eighteen library pages now have
+   implementation pages; the rest stay in the owning language or application page.
 3. Read only the 1-3 canonical pages the task needs. Add shared pages for the
    application type, build system, testing, security or packaging when the task
    actually touches them.
 4. Use category pages for navigation, never as a substitute for the canonical
    page. A catalog entry is not evidence that the technology was tested.
 
-Example: "Rust desktop app with Tauri" resolves to the Rust corpus page, the
-Rust GUI page (Tauri section), the desktop application page, build and test
-matrix, and packaging. "Python web backend with FastAPI" resolves to Python,
-the web backend page (FastAPI section), databases, testing, security and
-deployment.
+Example: "Rust desktop app with Tauri" resolves to the Rust page, the Tauri
+framework page, the desktop application page, build/test matrix and packaging.
+"Python web backend with FastAPI" resolves to Python, the FastAPI page, the
+web backend page, databases, testing, security and deployment.
 
 ### Corpus development and evidence routes
 
