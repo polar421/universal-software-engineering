@@ -56,12 +56,13 @@ commit is published.
 
 2. Upload the rebuilt `remote-edition/SKILL.md`.
 
-3. Check both fetch routes. Both must return `200`.
+3. Check both fetch routes. Both must finish at `200`; the GitHub route
+   redirects first, so use `-L`.
 
    ```bash
-   curl -fsS -o /dev/null -w '%{http_code}\n' \
+   curl -fsSL -o /dev/null -w '%{http_code}\n' \
      "https://raw.githubusercontent.com/polar421/universal-software-engineering/$PIN/references/languages/rust/rust.md"
-   curl -fsS -o /dev/null -w '%{http_code}\n' \
+   curl -fsSL -o /dev/null -w '%{http_code}\n' \
      "https://github.com/polar421/universal-software-engineering/raw/$PIN/references/languages/rust/rust.md"
    ```
 
