@@ -1,15 +1,18 @@
 # Remote edition
 
 Upload `SKILL.md` from this folder in Freebuff: **Settings -> Skills -> Upload**.
-It is one file. The limits are 1,000 characters for the description, 50,000 for
-the instructions, 100 files and 2.5 MB. This file is about 34 KB.
+It is one file, about 35 KB. The limits are 1,000 characters for the
+description, 50,000 for the instructions, 100 files and 2.5 MB.
 
-This is a filtered copy of the repository root `SKILL.md`: it keeps the
-operating rules, work loop, routing tables, cross-cutting rules and the
-verification and reporting contracts. Corpus history and maintenance scripts
-are removed. Reference pages are fetched from the pinned commit in its text.
+This is a filtered copy of the source `SKILL.md`: it keeps the operating rules,
+work loop, routing tables, cross-cutting rules and the verification and
+reporting contracts. Corpus history and maintenance scripts are removed.
+Reference pages are fetched from the pinned commit in its text.
 
-It needs network access. If a fetch fails, it must say so and stop.
+If the full corpus is installed locally, the skill reads the local files
+instead. Otherwise it needs network access to `raw.githubusercontent.com`, with
+`github.com/.../raw/...` as the fallback. If both fail, it stops and reports the
+URL.
 
-To update: regenerate this file from the root `SKILL.md`, replace the pinned
+To update: regenerate this file from the source `SKILL.md`, replace the pinned
 commit with the new one, and upload it again.

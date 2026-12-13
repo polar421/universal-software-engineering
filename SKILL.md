@@ -1,7 +1,7 @@
 ---
 name: universal-software-engineering
 description: "Professional software engineering across Linux (Arch, CachyOS, Debian, Ubuntu, Fedora, NixOS, Alpine, WSL), Windows, macOS, BSD, ChromeOS, Android, iOS, web, games, embedded and cloud. Use for languages and frameworks, cross-platform apps, architecture, APIs, databases, UI/UX, testing, debugging, profiling, security, packaging, CI/CD, production delivery, observability, PostgreSQL, messaging and maintenance. Covers mainstream, JVM/.NET, functional, scientific, embedded, GPU, enterprise/legacy and frontier languages, interoperability, CLI/desktop/mobile/web/game/extension application types and their frameworks. Trigger whenever a task involves writing, fixing, reviewing, modernising, porting, operating, observing, optimising, packaging or shipping software in Rust, C, C++, C#, Java, Kotlin, Swift, Go, Python, TypeScript, JavaScript, COBOL, RPG, ABAP, Apex, Haskell, Nim, or any other language, even if the user never names a language or framework."
-compatibility: "No runtime dependencies. References are plain Markdown; scripts/ need Node.js 18+ (validation) and optionally Python 3 for the frontmatter cross-check."
+compatibility: "No runtime dependencies. References are plain Markdown."
 license: "Provided for use with Freebuff. Third-party documentation remains under its own licence."
 metadata:
   version: "2.10.0"
@@ -23,12 +23,6 @@ This file is the entry point and is meant to be read in full. Detailed material
 lives in `references/`; read only the pages a task needs. `indexes/` are
 lookup tables, `templates/` are output formats, and `research/` explains how
 the corpus is kept honest and extended.
-
-## Start here
-
-`QUICKSTART.md` covers installation, the first request, the context budget and
-resuming after a limit. A new application follows
-`references/method/new-project-workflow.md`. Rows below that name a Phase are corpus history.
 
 ## Operating rules
 
@@ -160,25 +154,6 @@ genuinely spans two areas; do not preload a shelf of pages.
 | PostgreSQL, SQLite, MySQL/MariaDB, SQL Server, Oracle, MongoDB, Redis, DuckDB, ClickHouse, Cassandra, search | `references/data/databases.md` |
 | ETL, batch/stream pipelines, warehouses, data quality, serialization, vector stores | `references/data/data-engineering.md` |
 | ML/DL, PyTorch, JAX, ONNX, CUDA/ROCm, inference serving, local models | `references/ai/ml-and-inference.md` |
-| Run a local LLM or embedding model, choose GGUF quantisation, serve it and measure real throughput | `references/ai/agentic-ai-systems.md`, `labs/local-llm-inference/README.md` |
-| Build a tool-using agent with planning, schema validation, permissions, approvals, retries, timeouts and citations | `references/ai/agentic-ai-systems.md`, `labs/tool-using-agent/README.md`, `labs/agent-checkpoint-recovery/README.md` |
-| Build or test an MCP server or client: tools, resources, prompts, auth and path boundaries | `references/ai/agentic-ai-systems.md`, `labs/mcp-server-engineering/README.md`, `labs/mcp-client-integration/README.md` |
-| Build a production RAG system: ingestion, chunking, hybrid retrieval, reranking, citations, evaluation and sync | `references/ai/agentic-ai-systems.md`, `labs/production-rag-system/README.md` |
-| Coordinate multiple agents: assignment, shared state, parallel/sequential runs, conflicts and independent verification | `references/ai/agentic-ai-systems.md`, `labs/multi-agent-coordination/README.md` |
-| Threat-model and test an AI system: prompt injection, secrets, tool boundaries, fabricated citations and resource limits | `references/ai/agentic-ai-systems.md`, `references/quality/security.md`, `labs/ai-security-and-evaluation/README.md` |
-| Secure a web app/API: auth, sessions, SQLi/XSS/CSRF, token authorization, uploads, rate limits, errors and audit | `references/security/application-security.md`, `labs/secure-web-application/README.md`, `labs/api-authentication-and-authorization/README.md` |
-| Harden filesystem/process boundaries or secrets/privacy: traversal, symlinks, argv/env, retention, redaction and backups | `references/security/infrastructure-and-supply-chain-security.md`, `references/security/privacy-engineering.md`, `labs/filesystem-and-process-security/README.md`, `labs/secrets-and-privacy-engineering/README.md` |
-| Verify a software supply chain: pins, hashes, SBOM, signatures, provenance, reproducible builds and policy failures | `references/security/infrastructure-and-supply-chain-security.md`, `labs/software-supply-chain-security/README.md` |
-| Secure an AI agent or MCP server: prompt injection, tool permissions, approvals, checkpoints, budgets and remote boundaries | `references/security/ai-agent-security.md`, `labs/ai-agent-and-mcp-security/README.md` |
-| Add fuzzing, property, mutation, differential or adversarial quality tests and incident recovery exercises | `references/security/software-quality-and-adversarial-testing.md`, `references/security/incident-response-and-recovery.md`, `labs/fuzzing-and-adversarial-quality/README.md`, `labs/security-incident-and-recovery/README.md` |
-| Plan a project: requirements, acceptance criteria, decomposition, dependency graph, critical path, risks, milestones and verification plan | `references/project-lifecycle/project-planning.md`, `labs/project-requirements-and-planning/README.md` |
-| Manage a repository and its issues: real Git history, triage, duplicates, blockers, assignment and review policy | `references/project-lifecycle/repository-and-issues.md`, `labs/repository-and-issue-management/README.md` |
-| Run a project across process restarts: durable checkpoints, dependency-aware tasks, evidence-gated completion and fresh-process recovery | `references/project-lifecycle/autonomous-execution.md`, `labs/long-running-project-execution/README.md` |
-| Build local CI/CD: stages, build/test/static/security jobs, caching, parallelism, retries, artifacts, approval gates and reproducibility | `references/project-lifecycle/cicd-engineering.md`, `labs/local-cicd-engineering/README.md` |
-| Release an artifact: SemVer, changelog, SBOM, hashes, signing and trust, install, upgrade, failed upgrade and rollback | `references/project-lifecycle/release-engineering.md`, `labs/release-and-artifact-management/README.md` |
-| Deploy on Linux and roll back: blue/green, canary, rolling, migrations, backup/restore, configuration rollback and recovery | `references/project-lifecycle/deployment-and-operations.md`, `labs/linux-deployment-and-rollback/README.md` |
-| Operate a service: logs, metrics, traces, SLIs/SLOs, error budgets, alerts, incidents and dashboards | `references/project-lifecycle/observability-and-operations.md`, `labs/observability-and-operations/README.md` |
-| Maintain dependencies: inventory, advisories with evidence, licences, abandonment, upgrade testing and debt | `references/project-lifecycle/maintenance-and-dependencies.md`, `labs/maintenance-and-dependency-lifecycle/README.md` |
 | Separate native, cross-compiled, static-analysis, documented-only and unverified platform delivery | `references/project-lifecycle/cross-platform-delivery.md` |
 | Constrain an AI project manager: tool permissions, approvals, deterministic plans and a verification gate it cannot bypass | `references/project-lifecycle/ai-project-execution.md`, `references/project-lifecycle/application-and-security.md` |
 | Test strategy, unit/integration/e2e, property/mutation/fuzz, GUI and cross-platform testing | `references/quality/testing.md` |
@@ -203,7 +178,6 @@ genuinely spans two areas; do not preload a shelf of pages.
 | Specialist security, performance, debugging or release work | `references/advanced/security.md`, `performance.md`, `debugging.md`, `build-release.md` |
 | Modernise a legacy system incrementally | `references/advanced/modernization.md` |
 | Work on an existing repository end to end: recon, baseline, change, review, commit | `references/engineering/index.md`, `repository-analysis.md`, `change-workflow.md` |
-| Build and verify a complete desktop, web, backend or mobile application, including packaging and runtime evidence | `references/engineering/real-world-repository-and-application-engineering.md`, `labs/README.md` |
 | Refactor or modernise legacy code, migrate a framework or manage debt | `references/engineering/legacy-modernization.md`, `technical-debt.md` |
 | Evolve APIs, schemas or dependencies without breaking consumers | `references/engineering/api-evolution.md`, `schema-migrations.md`, `dependency-engineering.md` |
 | Diagnose races, deadlocks, leaks, slow paths or production incidents | `references/engineering/concurrency-memory.md`, `performance-engineering.md`, `observability-reliability.md` |
@@ -256,47 +230,26 @@ outside this repository does not need them.
 | Task or question | Reference |
 | --- | --- |
 | Validate whether capability generalizes beyond authored fixtures: clean context, blind tasks, multiple languages and repositories | `references/autonomy/validation-and-generalization.md` |
-| Run the Phase 14 local inference, agent, MCP, RAG, multi-agent and AI security labs | `labs/README.md`, `evaluations/phase-14/tasks.json`, `reports/phase-14-final-report.md` |
-| Run or audit the Phase 15 security labs and evidence | `references/security/index.md`, `evaluations/phase-15/tasks.json`, `scripts/check-phase15.mjs`, `labs/README.md` |
-| Run or audit Phase 16 project-lifecycle labs and evidence | `evaluations/phase-16/tasks.json`, `reports/phase-16-final-report.md`, `scripts/check-phase16.mjs`, `labs/README.md` |
-| Run or audit the Phase 17 Allplus integration, benchmarks and evidence | `evaluations/phase-17/tasks.json`, `reports/phase-17-final-report.md`, `reports/phase-17-clean-context-results.md`, `scripts/check-phase17.mjs` |
-| Connect every capability through the Allplus request router and the nineteen-stage lifecycle | `evaluations/phase-17/workbench/router.py`, `evaluations/phase-17/workbench/lifecycle.py`, `labs/allplus-capability-integration/README.md` |
-| Run an independent clean-context task through hidden verifiers without leaking expected answers | `evaluations/phase-17/benchmarks/README.md`, `labs/independent-clean-context-evaluation/README.md` |
-| Demonstrate a change in a pinned real repository across Rust, C or Python | `evaluations/phase-17/workbench/repos.py`, `reports/phase-17-final-report.md`, `labs/real-world-repository-benchmark/README.md` |
-| Compare the same contract in Python, JavaScript, Rust, C, Java and C# | `evaluations/phase-17/workbench/multilang.py`, `labs/multi-language-engineering-benchmark/README.md` |
-| Deliver and operate the complete Allplus engineering centre | `applications/allplus-engineering-center/README.md`, `labs/complete-application-delivery/README.md` |
-| Modify a pinned existing repository across C, Go, Python, JavaScript, Java, C# or Rust, then prove the change from a fresh export | `references/engineering/real-world-repository-and-application-engineering.md`, `evaluations/phase-13/tasks.json` |
-| Run the Phase 5 repository-engineering labs and evidence evaluation | `labs/README.md`, `evaluations/phase-5/suite.md` |
-| Run the Phase 6 production labs and nine-dimension evidence evaluation | `labs/README.md`, `evaluations/phase-6/suite.md`, `reports/phase-6-capability-matrix.md`, `reports/phase-6-final-report.md` |
-| Run the Phase 7 Linux-first labs and thirteen-dimension evidence evaluation | `labs/README.md`, `evaluations/phase-7/suite.md`, `reports/phase-7-capability-matrix.md`, `reports/phase-7-final-report.md` |
-| Run the Phase 8 Linux production labs and thirteen-dimension evidence evaluation | `labs/README.md`, `evaluations/phase-8/suite.md`, `reports/phase-8-capability-matrix.md`, `reports/phase-8-final-report.md` |
-| Run the Phase 9 infrastructure labs and fifteen-dimension evidence evaluation | `labs/README.md`, `evaluations/phase-9/suite.md`, `reports/phase-9-capability-matrix.md`, `reports/phase-9-final-report.md` |
-| Run the Phase 10 production-scale labs and eighteen-dimension evidence evaluation | `labs/README.md`, `evaluations/phase-10/tasks.json`, `reports/phase-10-capability-matrix.md`, `reports/phase-10-final-report.md` |
-| See Phase 4 tasks, results and L1-L4 coverage | `evaluations/phase-4/suite.md`, `reports/phase-4-capability-matrix.md` |
-| Check this corpus itself, run its evaluations or cite its executable labs | `evaluations/harness/README.md`, `labs/README.md` |
-| Verify a release, install, upgrade, roll back, back up and recover with the project's own evidence | `labs/end-to-end-release-and-recovery/README.md`, `reports/allplus-final-capability-report.md` |
-| Integrate AI with grounding, guards, approvals, checkpoints and evidence-gated completion | `evaluations/phase-17/workbench/ai.py`, `labs/integrated-ai-engineering/README.md` |
-| Track eighteen production-scale evidence dimensions without substitution | `references/scale/evidence-at-scale.md`, `reports/phase-10-capability-matrix.md` |
 
 ## Route by platform
 
 | Target | Start with | Then |
 | --- | --- | --- |
-| Arch, CachyOS, EndeavourOS, Manjaro | `operating-systems/linux-distributions.md` | `linux/packaging.md`, `linux/desktop-frameworks.md` |
-| Ubuntu, Debian, Mint | `operating-systems/linux-distributions.md` | `linux/packaging.md` |
-| Fedora, openSUSE, NixOS, Alpine, Gentoo | `operating-systems/linux-distributions.md` | `operating-systems/linux.md` |
-| Linux desktop app | `linux/desktop-frameworks.md` | `linux/desktop-integration.md`, `linux/packaging.md`, `linux-first/linux-desktop-runtime.md` |
-| Windows desktop app | `windows/application-frameworks.md` | `windows/packaging-distribution.md` |
-| Windows service or driver-adjacent tool | `operating-systems/windows.md` | `windows/application-frameworks.md`, `linux-first/windows-compatibility.md` |
-| Linux + Windows from one codebase | `cross-platform/strategy-and-abstraction.md` | `cross-platform/build-and-test-matrix.md`, `linux-first/windows-cross-build.md` |
-| macOS from a Linux-first team | `linux-first/macos-compatibility.md` | `linux-first/macos-cross-inspection.md`, `cross-platform/build-and-test-matrix.md` |
-| macOS or iOS native | `operating-systems/macos-bsd-chromeos.md` | `languages/swift-objective-c.md`, `mobile/mobile.md` |
-| Android | `mobile/mobile.md` | `languages/java-kotlin.md` |
-| Browser or PWA | `web/frontend.md` | `web/frameworks.md`, `design/accessibility-i18n.md` |
-| Server, API or distributed service | `web/backend.md` | `backend/apis-and-networking.md`, `backend/distributed-systems.md` |
-| Game | `games/game-development.md` | `games/graphics-apis.md`, `quality/performance.md` |
-| Embedded or real-time device | `operating-systems/embedded-and-cloud.md` | `languages/embedded-hardware.md` |
-| WSL-based development | `operating-systems/wsl-and-containers.md` | `operating-systems/linux-distributions.md` |
+| Arch, CachyOS, EndeavourOS, Manjaro | `references/operating-systems/linux-distributions.md` | `references/linux/packaging.md`, `references/linux/desktop-frameworks.md` |
+| Ubuntu, Debian, Mint | `references/operating-systems/linux-distributions.md` | `references/linux/packaging.md` |
+| Fedora, openSUSE, NixOS, Alpine, Gentoo | `references/operating-systems/linux-distributions.md` | `references/operating-systems/linux.md` |
+| Linux desktop app | `references/linux/desktop-frameworks.md` | `references/linux/desktop-integration.md`, `references/linux/packaging.md`, `references/linux-first/linux-desktop-runtime.md` |
+| Windows desktop app | `references/windows/application-frameworks.md` | `references/windows/packaging-distribution.md` |
+| Windows service or driver-adjacent tool | `references/operating-systems/windows.md` | `references/windows/application-frameworks.md`, `references/linux-first/windows-compatibility.md` |
+| Linux + Windows from one codebase | `references/cross-platform/strategy-and-abstraction.md` | `references/cross-platform/build-and-test-matrix.md`, `references/linux-first/windows-cross-build.md` |
+| macOS from a Linux-first team | `references/linux-first/macos-compatibility.md` | `references/linux-first/macos-cross-inspection.md`, `references/cross-platform/build-and-test-matrix.md` |
+| macOS or iOS native | `references/operating-systems/macos-bsd-chromeos.md` | `references/languages/swift-objective-c.md`, `references/mobile/mobile.md` |
+| Android | `references/mobile/mobile.md` | `references/languages/java-kotlin.md` |
+| Browser or PWA | `references/web/frontend.md` | `references/web/frameworks.md`, `references/design/accessibility-i18n.md` |
+| Server, API or distributed service | `references/web/backend.md` | `references/backend/apis-and-networking.md`, `references/backend/distributed-systems.md` |
+| Game | `references/games/game-development.md` | `references/games/graphics-apis.md`, `references/quality/performance.md` |
+| Embedded or real-time device | `references/operating-systems/embedded-and-cloud.md` | `references/languages/embedded-hardware.md` |
+| WSL-based development | `references/operating-systems/wsl-and-containers.md` | `references/operating-systems/linux-distributions.md` |
 
 ## Choose a stack without ceremony
 
@@ -395,104 +348,10 @@ Follow-ups / rollback notes:
 Keep it factual. A plan is not an accomplishment, and a green build is not a
 working feature.
 
-## Corpus map
-
-```text
-universal-software-engineering/
-├── SKILL.md                  entry point, routing, operating rules (this file)
-├── README.md                 orientation, installation, design principles
-├── INDEX.md                  generated inventory of every page
-├── manifest.yaml             generated machine-readable inventory
-├── CHANGELOG.md              corpus history
-├── references/               deep material, grouped by domain
-│   ├── method/               workflow, repository analysis, architecture, evidence
-│   ├── operating-systems/    Linux, distributions, desktop, Windows, macOS/BSD, WSL, embedded/cloud
-│   ├── linux/                desktop frameworks, integration, packaging
-│   ├── windows/              application frameworks, packaging and distribution
-│   ├── cross-platform/       strategy and abstraction, build and test matrix
-│   ├── ecosystems/           JVM and .NET platform references
-│   ├── application-types/    application catalog, CLI, extensions, media/system tools
-│   ├── languages/            per-language, family, interop and frontier references
-│   ├── web/                  frontend, backend, framework and component-language selection
-│   ├── mobile/  games/       platform and domain references
-│   ├── backend/ data/ ai/    APIs, distributed systems, storage, ML, agentic AI
-│   ├── quality/              testing, debugging, performance, security
-│   ├── tooling/              build systems, compilers, runtimes, editors
-│   ├── delivery/             CI/CD, packaging and updates, documentation
-│   ├── design/               UI/UX, accessibility and i18n
-│   ├── advanced/             Phase 4 production mechanism, internals and measurement
-│   ├── engineering/          Phase 5 repository-scale procedure, migrations and operations
-│   ├── production/           Phase 6 CI/CD, telemetry, security, databases and maintenance
-│   ├── project-lifecycle/    Phase 16 planning, execution, CI/CD, release, deployment, operations, maintenance and AI PM
-│   └── autonomy/             Phase 17 validation, clean-context evaluation and generalization
-├── indexes/                  languages, frameworks, operating systems, tools, technologies
-├── templates/                project analysis, plan, review, debug, test, release, ADR, audit, migration, incident
-├── research/                 authoring guide, source policy, ledgers, research procedure
-├── evaluations/              routing rubric, executable harness, Phase 4/5/6 suites, results
-├── labs/                     executable application and production labs, each with lab.json and a README
-├── reports/                  knowledge inventory, capability matrix, progress and results
-├── DASHBOARD.md              generated coverage and evidence snapshot
-└── scripts/                  validate, build-index, run-labs, build/check-phase4 through phase14
-```
-
-The corpus keeps its Phase 4 to 20 evidence and reports in `reports/`
-and `evaluations/`. They are project history, not prerequisites for using the
-skill. `README.md` summarises them; `reports/skill-readiness-report.md` states
-what the reusable skill covers.
-
-`INDEX.md` lists every page with its scope and verification state. `indexes/`
-answer "which page covers X" for a named language, framework, OS or tool.
-`references/languages/language-catalog.md` is the long tail: it names many more
-languages than have dedicated pages and explains how to add one properly.
-
-## Extending this corpus
-
-Add a language page only when it can carry real mechanism, toolchain, platform
-and failure-mode content; otherwise add a row to the catalog. Follow
-`research/authoring-guide.md`, link new pages from `SKILL.md` and the relevant
-index, then run. The Phase 14 gate is `scripts/check-phase14.mjs`; its builder
-is `scripts/build-phase14.mjs`, and both read `evaluations/phase-14/tasks.json`:
-
-```bash
-node scripts/build-index.mjs      # regenerate INDEX.md and manifest.yaml
-node scripts/validate.mjs         # frontmatter, links, fences, placeholders, coverage
-node scripts/run-labs.mjs         # rebuild and re-run every executable lab
-node scripts/build-phase4.mjs     # regenerate the frozen Phase 4 matrix, results and reports
-node scripts/check-phase4.mjs     # fail on stale Phase 4 coverage claims or missing lab evidence
-node scripts/build-phase5.mjs     # derive Phase 5 results, matrix and reports from the run
-node scripts/check-phase5.mjs     # fail on stale evidence, task, route, audit or inventory claims
-node scripts/build-phase6.mjs     # derive Phase 6 production results, matrix and reports
-node scripts/check-phase6.mjs     # fail on stale real-service, platform, task or audit claims
-node scripts/build-phase13.mjs    # derive Phase 13 repository, application, debugging and performance evidence
-node scripts/check-phase13.mjs    # fail on missing pins, apps, runtime evidence, audits or clean-context claims
-node scripts/build-phase14.mjs    # derive Phase 14 inference, agent, MCP, RAG, multi-agent and security evidence
-node scripts/check-phase14.mjs    # fail on missing local inference, labs, tasks, audits or capability separation
-node scripts/build-phase15.mjs    # derive Phase 15 security results, matrix and evaluation report
-node scripts/check-phase15.mjs    # fail on missing security evidence, audits, app checks or preserved history
-node scripts/build-phase16.mjs    # derive Phase 16 lifecycle results, matrix and evaluation report
-node scripts/check-phase16.mjs    # fail on missing lifecycle evidence, audits, app checks or preserved history
-node scripts/build-phase17.mjs    # derive Phase 17 integration, benchmark, evidence, matrix and report set
-node scripts/check-phase17.mjs    # fail on missing tasks, labs, audits, app tests, package or clean-context honesty
-```
-
-A lab is evidence only when its steps ran on the host recorded in
-`labs/results.json`. `partial` is a truthful result for a platform this host
-cannot execute; it is not a pass for that platform. Read `labs/README.md` before
-citing a lab, and quote its **Known limitations** when the claim matters.
-
 ## Known limits
 
-- This is broad coverage of actively used technology, not a complete account of
-  every language or framework that exists. The catalog is explicit about which
-  entries are summaries.
-- Version-specific behaviour changes. Pages describe durable mechanisms and
-  point at official documentation; only `research/version-ledger.md` records
-  versions verified on a date.
-- Phase 17 does not claim independent clean-context agent success, hosted CI, production traffic, native Windows/macOS/Android execution, an independent publisher signature or model quality; those surfaces are recorded as unavailable or not executed.
-- No page substitutes for the repository in front of you. When a reference and
-  the checked-out code disagree, the code wins; update the reference later.
-- Executed coverage is broad but not universal. `DASHBOARD.md` and
-  `research/verification-ledger.md` separate what ran from what was only read;
-  macOS, real Windows, mobile devices and Flatpak SDK builds remain unexecuted.
-- Security material is defensive. It explains how to build and review safely,
-  not how to attack systems you do not own.
+- This is broad coverage of actively used technology, not a complete account of every language or framework that exists.
+- Version-specific behaviour changes. Pages describe durable mechanisms and point at official documentation; `research/version-ledger.md` records versions verified on a date.
+- No page substitutes for the repository in front of you. When a reference and the checked-out code disagree, the code wins.
+- Executed coverage is broad but not universal. macOS, real Windows, mobile devices and Flatpak SDK builds remain unexecuted in this corpus.
+- Security material is defensive. It explains how to build and review safely, not how to attack systems you do not own.
