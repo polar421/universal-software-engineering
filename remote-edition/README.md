@@ -14,5 +14,6 @@ instead. Otherwise it needs network access to `raw.githubusercontent.com`, with
 `github.com/.../raw/...` as the fallback. If both fail, it stops and reports the
 URL.
 
-To update: regenerate this file from the source `SKILL.md`, replace the pinned
-commit with the new one, and upload it again.
+To update: rebuild this file from the source `SKILL.md`. Keep the pinned commit
+unless the reference pages change. Check every route path at that commit, then
+upload the file again.
