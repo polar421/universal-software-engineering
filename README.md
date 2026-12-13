@@ -38,20 +38,21 @@ app and start a new chat.
 ## Use with Codex
 
 Codex reads the same `.agents/skills` folder, in the working folder and its
-parents up to the repository root, and `~/.agents/skills` for every project. The Freebuff install above
-also works in Codex; do not make a second copy.
+parents up to the repository root, and `~/.agents/skills` for every project.
+The Freebuff install above also works in Codex; do not make a second copy.
 
-Start Codex in the project root. Run `/skills`, or type
-`$universal-software-engineering` to select the skill. Codex can also choose it
-when the request matches the description. It reads `SKILL.md` when it selects
-the skill and reads the reference pages on demand.
+Start Codex in the project root. Run `/skills` to confirm the skill appears,
+then type `$universal-software-engineering` to select it. Codex can also choose
+it when the request matches the description. If it does not appear, restart
+Codex.
 
 For every project, copy the folder to `~/.agents/skills/`:
 
 ```bash
-cd universal-software-engineering
+SKILL=/path/to/universal-software-engineering
 mkdir -p ~/.agents/skills/universal-software-engineering
-cp -r SKILL.md references indexes templates research \
+cp -r "$SKILL"/SKILL.md "$SKILL"/references "$SKILL"/indexes \
+  "$SKILL"/templates "$SKILL"/research \
   ~/.agents/skills/universal-software-engineering/
 ```
 
@@ -64,17 +65,18 @@ every project. It does not read `.agents/skills`, so make a second copy in its
 own folder:
 
 ```bash
-cd universal-software-engineering
+SKILL=/path/to/universal-software-engineering
 mkdir -p /path/to/project/.claude/skills/universal-software-engineering
-cp -r SKILL.md references indexes templates research \
+cp -r "$SKILL"/SKILL.md "$SKILL"/references "$SKILL"/indexes \
+  "$SKILL"/templates "$SKILL"/research \
   /path/to/project/.claude/skills/universal-software-engineering/
 ```
 
 For every project, use `~/.claude/skills/universal-software-engineering/` as
 the destination. Start Claude Code in the project, then run
 `/universal-software-engineering`, or describe the task and let it select the
-skill. Use the full folder, not the one-file account edition, so the reference
-pages are on disk.
+skill. Run `/skills` to confirm it appears. Use the full folder, not the
+one-file account edition, so the reference pages are on disk.
 
 Claude Code documentation: <https://code.claude.com/docs/en/skills>
 
