@@ -341,12 +341,13 @@ the Linux and Windows folder indexes.
 
 ## Remote edition
 
-The remote edition is switched to the published technology-first layout at
-`5bf104612637df6c35dc6d1203ec80eae71bd63e`. Its active pin, layout, size and path
-count are recorded in `remote-edition/pin.json`; all 184 paths were verified
-against that commit's GitHub tree.
+The repository remote edition is switched to the published technology-first
+layout at `5bf104612637df6c35dc6d1203ec80eae71bd63e`. Its active pin, layout, size
+and path count are recorded in `remote-edition/pin.json`; all 184 paths were
+verified against that commit's GitHub tree.
 
-The exact re-upload, HTTP 200 check and rollback procedure is in
+The account copy needs a manual re-upload; this repository cannot verify the
+live account copy. The upload, HTTP 200 check and rollback procedure is in
 [`remote-edition/README.md`](remote-edition/README.md). The builder checks every
 path at a new pin and refuses to write on a missing path.
 
@@ -356,8 +357,8 @@ The reorganization is committed and pushed.
 
 | Git state | Value |
 | --- | --- |
-| Commit | `5bf104612637df6c35dc6d1203ec80eae71bd63e` |
+| Reorganization commit | `5bf104612637df6c35dc6d1203ec80eae71bd63e` |
 | Parent | `53ac4c35498d240ecfe281a9cbe1d19b8919f95c` |
 | Branch | `main` |
 | Remote | `origin/main` contains this commit |
-| Working tree | clean |
+| Working tree after the switch | clean |

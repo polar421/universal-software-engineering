@@ -199,10 +199,14 @@ Claude Code documentation: <https://code.claude.com/docs/en/skills>
 ## Use in every chat
 
 Upload `remote-edition/SKILL.md` in **Settings -> Skills -> Upload**. It is one
-file, under 50 KB, inside the 100-file and 2.5 MB limits. It is switched to the
-published technology-first layout. Its active pin, layout and size are recorded
-in `remote-edition/pin.json`; all 184 paths are checked against that pin. See
-`remote-edition/README.md` for re-upload and later pin changes.
+file, under 50 KB, inside the 100-file and 2.5 MB limits. The repository copy is
+switched to the published technology-first layout. Its active pin, layout and
+size are recorded in `remote-edition/pin.json`; all 184 paths are checked
+against that pin.
+
+The account copy is not changed by this repository. Upload this file again to
+replace the copy in your account. The repository cannot verify the account copy.
+See `remote-edition/README.md` for upload and later pin changes.
 
 ## Licence
 

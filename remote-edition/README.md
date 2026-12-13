@@ -18,12 +18,15 @@ node remote-edition/rebuild.mjs --verify
 ```
 
 The `layout` field in [`pin.json`](pin.json) says which layout is active. The
-current remote edition uses the published technology-first layout at
+repository copy uses the published technology-first layout at
 `5bf104612637df6c35dc6d1203ec80eae71bd63e`; its paths are checked at that pin.
+
+The account copy changes only when you upload this file. This repository cannot
+verify the live account copy.
 
 ## Switch to a newer pin
 
-The current edition is already switched. Use this procedure when a newer corpus
+The repository copy is already switched. Use this procedure when a newer corpus
 commit is published.
 
 1. Confirm the pushed commit and rebuild the remote edition and its status file.
@@ -93,9 +96,9 @@ node remote-edition/rebuild.mjs --verify
 
 ## Why the remote edition is pinned
 
-A pinned commit makes the fetched bytes repeatable. The new layout is published
-on `main`, but the remote edition stays on its verified legacy pin until the
-builder checks the new commit and you upload the rebuilt file.
+A pinned commit makes the fetched bytes repeatable. The repository copy points
+at a verified pinned commit. The account copy updates only when you upload the
+rebuilt file.
 
 ## Limits and failure behaviour
 
