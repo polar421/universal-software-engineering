@@ -49,7 +49,7 @@ A language deserves its own page when at least three of these are true:
 - It has a memory, concurrency or type model that changes how code is designed.
 - The corpus already gets questions about it.
 
-Otherwise add a row to `references/languages/language-catalog.md` with a link to
+Otherwise add a row to `references/languages/catalog/language-catalog.md` with a link to
 the official documentation. That is honest coverage, not a gap to hide.
 
 Page outline for a language (adapt, do not pad):

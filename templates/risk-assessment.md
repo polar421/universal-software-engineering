@@ -7,7 +7,7 @@ last_verified: 2026-12-06
 confidence: high
 sources: []
 related:
-  - references/autonomy/requirements-and-planning.md
+  - references/engineering/autonomy/requirements-and-planning.md
   - templates/change-impact-analysis.md
 ---
 

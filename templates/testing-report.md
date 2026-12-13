@@ -7,7 +7,7 @@ last_verified: 2026-12-04
 confidence: high
 sources: []
 related:
-  - references/quality/testing.md
+  - references/engineering/testing/testing.md
 ---
 
 # Testing report

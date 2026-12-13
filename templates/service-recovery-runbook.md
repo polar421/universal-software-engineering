@@ -12,8 +12,8 @@ sources:
   - https://www.rabbitmq.com/docs/
   - https://kafka.apache.org/documentation/
 related:
-  - references/linux-production/reliability-recovery.md
-  - references/production/database-production.md
+  - references/platforms/linux/production-reliability-recovery.md
+  - references/engineering/production/database-production.md
   - labs/linux-service-recovery/README.md
 ---
 

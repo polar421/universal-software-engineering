@@ -32,7 +32,7 @@ confidence: high
 sources:
   - https://example.org/official-docs
 related:
-  - references/method/engineering-workflow.md
+  - references/engineering/method/engineering-workflow.md
 ---
 ```
 

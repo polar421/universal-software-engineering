@@ -7,8 +7,8 @@ last_verified: 2026-12-05
 confidence: high
 sources: []
 related:
-  - references/engineering/observability-reliability.md
-  - references/engineering/ci-cd-release.md
+  - references/engineering/repository/observability-reliability.md
+  - references/engineering/repository/ci-cd-release.md
   - templates/debugging-report.md
 ---
 

@@ -10,8 +10,8 @@ sources:
   - https://docs.github.com/en/actions/security-guides/security-hardening-for-github-actions
   - https://www.gnu.org/software/tar/manual/html_node/Reproducibility.html
 related:
-  - references/scale/hosted-ci-provenance.md
-  - references/linux-infrastructure/ci-provenance.md
+  - references/engineering/deployment/hosted-ci-provenance.md
+  - references/engineering/deployment/ci-provenance.md
   - labs/hosted-ci-provenance/README.md
 ---
 

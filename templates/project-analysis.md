@@ -7,7 +7,7 @@ last_verified: 2026-12-04
 confidence: high
 sources: []
 related:
-  - references/method/repository-analysis.md
+  - references/engineering/method/repository-analysis.md
 ---
 
 # Project analysis

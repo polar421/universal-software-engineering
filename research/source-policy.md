@@ -7,7 +7,7 @@ last_verified: 2026-12-04
 confidence: high
 sources: []
 related:
-  - references/method/evidence-and-reporting.md
+  - references/engineering/method/evidence-and-reporting.md
   - research/version-ledger.md
 ---
 

@@ -11,7 +11,7 @@ sources:
   - https://redis.io/docs/latest/develop/data-types/streams/
   - https://docs.nats.io/nats-concepts/jetstream
 related:
-  - references/linux-infrastructure/messaging-brokers.md
+  - references/engineering/networking/messaging-brokers.md
 ---
 
 # Broker integration test template
@@ -88,5 +88,5 @@ pass/fail boolean without the numbers that support it.
 - A graceful restart is not a crash test. Say which one you ran.
 - A single-node broker does not prove clustering, failover or replication.
 
-See `references/linux-infrastructure/messaging-brokers.md` for the semantics and
+See `references/engineering/networking/messaging-brokers.md` for the semantics and
 the lab's observed values.

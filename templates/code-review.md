@@ -7,8 +7,8 @@ last_verified: 2026-12-04
 confidence: high
 sources: []
 related:
-  - references/method/engineering-workflow.md
-  - references/quality/security.md
+  - references/engineering/method/engineering-workflow.md
+  - references/engineering/security/quality-security.md
 ---
 
 # Code review

@@ -7,8 +7,8 @@ last_verified: 2026-12-05
 confidence: high
 sources: []
 related:
-  - references/linux-first/index.md
-  - references/method/evidence-and-reporting.md
+  - references/platforms/linux/linux-first-index.md
+  - references/engineering/method/evidence-and-reporting.md
   - evaluations/phase-7/suite.md
 ---
 

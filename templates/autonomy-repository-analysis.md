@@ -7,7 +7,7 @@ last_verified: 2026-12-06
 confidence: high
 sources: []
 related:
-  - references/autonomy/repository-intelligence.md
+  - references/engineering/autonomy/repository-intelligence.md
   - templates/project-analysis.md
 ---
 

@@ -7,9 +7,9 @@ last_verified: 2026-12-05
 confidence: high
 sources: []
 related:
-  - references/production/deployment-strategies.md
-  - references/production/telemetry-stack.md
-  - references/production/alerting-incident-response.md
+  - references/engineering/production/deployment-strategies.md
+  - references/engineering/production/telemetry-stack.md
+  - references/engineering/production/alerting-incident-response.md
 ---
 
 # Production readiness review

@@ -7,9 +7,9 @@ last_verified: 2026-12-05
 confidence: high
 sources: []
 related:
-  - references/production/build-artifacts-provenance.md
-  - references/production/supply-chain-security.md
-  - references/production/deployment-strategies.md
+  - references/engineering/production/build-artifacts-provenance.md
+  - references/engineering/production/supply-chain-security.md
+  - references/engineering/production/deployment-strategies.md
 ---
 
 # Release provenance record

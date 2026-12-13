@@ -7,9 +7,9 @@ last_verified: 2026-12-05
 confidence: high
 sources: []
 related:
-  - references/engineering/schema-migrations.md
-  - references/engineering/api-evolution.md
-  - references/engineering/legacy-modernization.md
+  - references/engineering/repository/schema-migrations.md
+  - references/engineering/repository/api-evolution.md
+  - references/engineering/repository/legacy-modernization.md
   - templates/implementation-plan.md
 ---
 

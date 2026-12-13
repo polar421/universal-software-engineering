@@ -7,7 +7,7 @@ last_verified: 2026-12-06
 confidence: high
 sources: []
 related:
-  - references/autonomy/delivery-and-release.md
+  - references/engineering/autonomy/delivery-and-release.md
   - templates/release-checklist.md
 ---
 

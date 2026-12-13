@@ -7,8 +7,8 @@ last_verified: 2026-12-04
 confidence: high
 sources: []
 related:
-  - references/delivery/packaging-and-updates.md
-  - references/delivery/ci-cd-and-release.md
+  - references/engineering/deployment/packaging-and-updates.md
+  - references/engineering/deployment/ci-cd-and-release.md
 ---
 
 # Release checklist

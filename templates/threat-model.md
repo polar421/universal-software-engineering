@@ -7,8 +7,8 @@ last_verified: 2026-12-05
 confidence: high
 sources: []
 related:
-  - references/production/application-security.md
-  - references/production/supply-chain-security.md
+  - references/engineering/production/application-security.md
+  - references/engineering/production/supply-chain-security.md
 ---
 
 # Threat model and authorization matrix

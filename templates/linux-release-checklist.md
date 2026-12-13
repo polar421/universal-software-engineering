@@ -7,9 +7,9 @@ last_verified: 2026-12-05
 confidence: high
 sources: []
 related:
-  - references/linux-first/linux-native-testing.md
-  - references/linux-first/linux-packaging.md
-  - references/linux-first/linux-desktop-runtime.md
+  - references/platforms/linux/linux-first-linux-native-testing.md
+  - references/platforms/linux/linux-first-linux-packaging.md
+  - references/platforms/linux/linux-first-linux-desktop-runtime.md
 ---
 
 # Linux release checklist

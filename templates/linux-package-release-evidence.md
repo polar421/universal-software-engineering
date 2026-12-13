@@ -12,8 +12,8 @@ sources:
   - https://docs.flatpak.org/
   - https://docs.appimage.org/
 related:
-  - references/linux-production/packaging-lifecycle.md
-  - references/linux-production/distro-compatibility.md
+  - references/platforms/linux/production-packaging-lifecycle.md
+  - references/platforms/linux/production-distro-compatibility.md
   - labs/linux-package-lifecycle/README.md
 ---
 

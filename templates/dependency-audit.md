@@ -7,9 +7,9 @@ last_verified: 2026-12-05
 confidence: high
 sources: []
 related:
-  - references/engineering/dependency-engineering.md
-  - references/advanced/security.md
-  - references/advanced/build-release.md
+  - references/engineering/repository/dependency-engineering.md
+  - references/engineering/security/advanced-security.md
+  - references/engineering/deployment/advanced-build-release.md
 ---
 
 # Dependency and supply-chain audit

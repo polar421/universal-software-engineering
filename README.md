@@ -8,19 +8,135 @@ contracts.
 **Account skill:** upload `remote-edition/SKILL.md`, not the root `SKILL.md`.
 The root file is the local edition for project installs.
 
-## Contents
+## Browse by language
 
-- `SKILL.md` — local edition; every path is relative to this repository.
-- `references/` — 205 pages: method, languages, operating systems, application
-  types, web, backend, data, AI, quality, delivery and operations.
-- `indexes/` — lookup tables for languages, frameworks, systems and tools.
-- `templates/` — output formats for plans, reviews, tests, releases and reports.
-- `research/` — authoring policy, source policy and verification ledgers.
-- `remote-edition/SKILL.md` — one-file account edition.
+The language catalog lists all 153 languages with one canonical page each. Folders
+exist only for the six languages with dedicated reference pages. Multi-language
+pages stay at one canonical location in `languages/families/`; there are no
+generated per-language landing pages.
 
-The `labs/`, `evaluations/`, `reports/`, `scripts/` and `DASHBOARD.md` paths
-named inside the corpus are history from the source repository. They are not
-published here.
+| Language | Canonical page | Language | Canonical page |
+| --- | --- | --- | --- |
+| Python | [python](references/languages/python/python.md) | Rust | [rust](references/languages/rust/rust.md) |
+| C | [c](references/languages/c/c.md) | C++ | [cpp](references/languages/cpp/cpp.md) |
+| C# | [csharp-dotnet](references/languages/csharp/csharp-dotnet.md) | Go | [go](references/languages/go/go.md) |
+| Java | [java-kotlin](references/languages/families/java-kotlin.md) | Kotlin | [java-kotlin](references/languages/families/java-kotlin.md) |
+| JavaScript | [javascript-typescript](references/languages/families/javascript-typescript.md) | TypeScript | [javascript-typescript](references/languages/families/javascript-typescript.md) |
+| PHP | [php-ruby](references/languages/families/php-ruby.md) | Ruby | [php-ruby](references/languages/families/php-ruby.md) |
+| Swift | [swift-objective-c](references/languages/families/swift-objective-c.md) | Objective-C | [swift-objective-c](references/languages/families/swift-objective-c.md) |
+
+[All 153 languages](indexes/languages.md).
+
+## Browse by framework
+
+The index lists 130 unique framework and library entries. Framework guidance
+lives inside the language or application page that owns it; no framework has a
+separate folder or a generated summary page.
+
+[Framework and library index](indexes/frameworks.md).
+
+## Browse by library ecosystem
+
+Libraries are documented inside their language or platform page. The .NET and JVM
+collections have dedicated folders; other ecosystems are catalogued in the index.
+
+[.NET](references/libraries/dotnet/dotnet.md) ·
+[JVM](references/libraries/jvm/jvm.md) ·
+[Library catalog](references/libraries/README.md) ·
+[Framework and library index](indexes/frameworks.md).
+
+## Browse by platform
+
+[Linux](references/platforms/linux/linux.md) ·
+[Windows](references/platforms/windows/windows.md) ·
+[macOS](references/platforms/macos/macos-compatibility.md) ·
+[Mobile](references/application-types/mobile/mobile.md) ·
+[Cross-platform](references/platforms/cross-platform/strategy-and-abstraction.md) ·
+[Embedded and cloud](references/platforms/embedded-cloud/embedded-and-cloud.md) ·
+[WSL and containers](references/platforms/wsl-containers/wsl-and-containers.md)
+
+[Platform catalog](references/platforms/README.md) ·
+[Operating system index](indexes/operating-systems.md).
+
+## Browse by application type
+
+[Backend services](references/application-types/backend-services/apis-and-networking.md) ·
+[Web](references/application-types/web/frontend.md) ·
+[Mobile](references/application-types/mobile/mobile.md) ·
+[Desktop](references/application-types/desktop/advanced-desktop.md) ·
+[Games](references/application-types/games/game-development.md) ·
+[Plugins and extensions](references/application-types/plugins/browser-extensions-and-plugins.md) ·
+[CLI](references/application-types/cli/cli-applications.md) ·
+[Media and system tools](references/application-types/media/media-and-system-applications.md) ·
+[Application catalog](references/application-types/catalog/application-catalog.md)
+
+[Application-type catalog](references/application-types/README.md) ·
+[Application-type index](indexes/application-types.md).
+
+## Browse by engineering topic
+
+[Method](references/engineering/method/engineering-workflow.md) ·
+[Repository engineering](references/engineering/repository/index.md) ·
+[Autonomous execution](references/engineering/autonomy/index.md) ·
+[Project lifecycle](references/engineering/project-lifecycle/index.md) ·
+[Architecture](references/engineering/architecture/advanced-architecture.md) ·
+[Design](references/engineering/design/ui-ux.md) ·
+[Production](references/engineering/production/index.md) ·
+[Security](references/engineering/security/quality-security.md) ·
+[Testing](references/engineering/testing/testing.md) ·
+[Debugging](references/engineering/debugging/debugging.md) ·
+[Performance](references/engineering/performance/performance.md) ·
+[Databases](references/engineering/databases/databases.md) ·
+[Networking](references/engineering/networking/advanced-networking.md) ·
+[Deployment](references/engineering/deployment/ci-cd-and-release.md) ·
+[Operations](references/engineering/operations/observability-and-incidents.md) ·
+[Tooling](references/engineering/tooling/build-systems.md) ·
+[AI](references/engineering/ai/ml-and-inference.md)
+
+[Engineering catalog](references/engineering/README.md) ·
+[Tool index](indexes/tools.md).
+
+## Browse by development tool
+
+Build systems, compilers, debuggers, test runners, packaging tools, CI systems
+and editors are indexed by task:
+
+- [Tool index](indexes/tools.md)
+- [Build systems](references/engineering/tooling/build-systems.md)
+- [Compilers and linking](references/engineering/tooling/compilers-and-linking.md)
+- [Editors and toolchains](references/engineering/tooling/editors-and-toolchains.md)
+- [Technology index](indexes/technologies.md)
+
+## Complete catalog
+
+- [INDEX.md](INDEX.md) — every one of the 205 corpus pages, by category and folder.
+- [DASHBOARD.md](DASHBOARD.md) — counts and coverage states.
+- [MIGRATION.md](MIGRATION.md) — complete old-path-to-new-path map.
+- [manifest.yaml](manifest.yaml) — paths, counts and metadata.
+
+## Repository contents
+
+```text
+SKILL.md       local edition; paths are relative to this repository
+INDEX.md       complete page catalog
+DASHBOARD.md   technology coverage dashboard
+MIGRATION.md   old-to-new migration map
+manifest.yaml  machine-readable inventory
+references/    205 corpus pages + 7 navigation pages
+├── languages/         6 dedicated folders, families, catalog
+├── libraries/         2 platform collections and a catalog
+├── platforms/         7 platform folders
+├── application-types/ 9 application categories
+└── engineering/       19 engineering disciplines
+indexes/       lookup tables for languages, frameworks, systems and tools
+templates/     34 output formats for plans, reviews, tests and releases
+research/      authoring policy, source policy and verification ledgers
+remote-edition/ one-file account edition + verified pin builder
+```
+
+The `labs/`, `evaluations/`, `reports/` and `scripts/` paths named inside older
+corpus pages are history from the source repository. The published dashboard is
+`DASHBOARD.md` above.
 
 ## Use with Freebuff
 
@@ -83,10 +199,11 @@ Claude Code documentation: <https://code.claude.com/docs/en/skills>
 ## Use in every chat
 
 Upload `remote-edition/SKILL.md` in **Settings -> Skills -> Upload**. It is one
-file, about 36 KB, inside the 100-file and 2.5 MB limits. It keeps the method
-and fetches pages from the pinned commit when a task needs them, so it needs
-network access. If a fetch fails, it stops and reports the URL. See
-`remote-edition/README.md`.
+file, under 50 KB, inside the 100-file and 2.5 MB limits. Its active pin and
+layout are recorded in `remote-edition/pin.json`; all 184 paths are checked
+against that pin. The local edition uses the new layout. After you publish the
+reorganization, run `node remote-edition/rebuild.mjs --pin <full-new-sha>` to
+rebuild and verify the remote file. See `remote-edition/README.md`.
 
 ## Licence
 

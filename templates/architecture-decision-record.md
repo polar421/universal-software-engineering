@@ -7,7 +7,7 @@ last_verified: 2026-12-04
 confidence: high
 sources: []
 related:
-  - references/method/architecture-selection.md
+  - references/engineering/method/architecture-selection.md
 ---
 
 # Architecture decision record

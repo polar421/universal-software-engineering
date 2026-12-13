@@ -11,8 +11,8 @@ sources:
   - https://www.postgresql.org/docs/17/app-pgbasebackup.html
   - https://www.haproxy.org/download/3.2/doc/configuration.txt
 related:
-  - references/scale/distributed-databases.md
-  - references/production/database-production.md
+  - references/engineering/databases/distributed-databases.md
+  - references/engineering/production/database-production.md
   - labs/postgres-cluster-failover/README.md
 ---
 
@@ -76,4 +76,4 @@ one standby and the commit completes. This is the exercise the
 
 For a lab that measures PITR, failover, rejoin and switchover, see
 `labs/postgres-cluster-failover`. For the production checklist, see
-`references/production/database-production.md`.
+`references/engineering/production/database-production.md`.

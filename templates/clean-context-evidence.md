@@ -7,7 +7,7 @@ last_verified: 2026-12-06
 confidence: high
 sources: []
 related:
-  - references/autonomy/validation-and-generalization.md
+  - references/engineering/autonomy/validation-and-generalization.md
 ---
 
 # Clean-context evaluation evidence

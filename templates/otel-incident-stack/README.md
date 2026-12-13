@@ -12,8 +12,8 @@ sources:
   - https://prometheus.io/docs/alerting/latest/alertmanager/
   - https://grafana.com/docs/loki/latest/
 related:
-  - references/scale/observability-and-incidents.md
-  - references/scale/reliability-engineering.md
+  - references/engineering/operations/observability-and-incidents.md
+  - references/engineering/operations/reliability-engineering.md
   - labs/incident-disaster-recovery/README.md
 ---
 

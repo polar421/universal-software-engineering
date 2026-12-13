@@ -9,7 +9,7 @@ sources:
   - https://www.qemu.org/docs/master/system/
   - https://cloud-init.io/
 related:
-  - references/linux-infrastructure/booted-vm-testing.md
+  - references/engineering/testing/booted-vm-testing.md
 ---
 
 # Booted VM harness template
@@ -99,5 +99,5 @@ and must not label the result `vm-tested`. If the guest reboots, compare
 - The base image is cached and reused. Update the SHA-256 deliberately when the
   distribution publishes a new image; a mismatch must fail closed.
 
-See `references/linux-infrastructure/booted-vm-testing.md` for the engineering
+See `references/engineering/testing/booted-vm-testing.md` for the engineering
 rationale and failure diagnosis.

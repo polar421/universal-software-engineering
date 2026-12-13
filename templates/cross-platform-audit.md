@@ -7,8 +7,8 @@ last_verified: 2026-12-04
 confidence: high
 sources: []
 related:
-  - references/cross-platform/strategy-and-abstraction.md
-  - references/cross-platform/build-and-test-matrix.md
+  - references/platforms/cross-platform/strategy-and-abstraction.md
+  - references/platforms/cross-platform/build-and-test-matrix.md
 ---
 
 # Cross-platform audit

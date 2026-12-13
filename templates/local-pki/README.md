@@ -9,7 +9,7 @@ sources:
   - https://docs.openssl.org/master/man1/openssl-ca/
   - https://www.rfc-editor.org/rfc/rfc5280
 related:
-  - references/linux-infrastructure/pki-tls-lifecycle.md
+  - references/engineering/security/pki-tls-lifecycle.md
 ---
 
 # Local PKI template
@@ -90,5 +90,5 @@ rollback path; a single `s_server` restart is not zero downtime.
 - The CA database (`ca/index.txt`, `serial`, `crlnumber`) is state. Deleting it
   breaks revocation and serial continuity.
 
-See `references/linux-infrastructure/pki-tls-lifecycle.md` for the failure cases,
+See `references/engineering/security/pki-tls-lifecycle.md` for the failure cases,
 rotation design and production gaps.

@@ -7,8 +7,8 @@ last_verified: 2026-12-04
 confidence: high
 sources: []
 related:
-  - references/tooling/build-systems.md
-  - references/quality/debugging.md
+  - references/engineering/tooling/build-systems.md
+  - references/engineering/debugging/debugging.md
 ---
 
 # Tool index
@@ -17,127 +17,127 @@ related:
 
 | Tool | Use | Page |
 | --- | --- | --- |
-| Cargo | Rust build, tests, dependencies | `references/tooling/build-systems.md` |
-| rustup | Rust toolchains and targets | `references/languages/rust.md` |
-| CMake | C/C++ build generation | `references/tooling/build-systems.md` |
-| Meson | C/C++ build definition | `references/tooling/build-systems.md` |
-| Ninja | Fast build executor | `references/tooling/build-systems.md` |
-| Make | Generic build automation | `references/tooling/build-systems.md` |
-| Bazel | Hermetic multi-language builds | `references/tooling/build-systems.md` |
-| Gradle | JVM/Android builds | `references/tooling/build-systems.md` |
-| Maven | JVM builds | `references/tooling/build-systems.md` |
-| MSBuild / dotnet CLI | .NET builds | `references/tooling/build-systems.md` |
-| SCons | Python-based builds | `references/tooling/build-systems.md` |
-| Just / Task | Command runners | `references/tooling/build-systems.md` |
-| Nix / flakes | Reproducible environments | `references/tooling/build-systems.md` |
-| ccache / sccache | Compiler caching | `references/tooling/build-systems.md` |
-| vcpkg / Conan | C++ package managers | `references/tooling/build-systems.md` |
-| pkg-config | Native library discovery | `references/tooling/compilers-and-linking.md` |
-| pnpm / npm / yarn / Bun | JS package managers | `references/languages/javascript-typescript.md` |
-| uv / pip / poetry | Python environments | `references/languages/python.md` |
-| Go modules | Go dependencies | `references/languages/go.md` |
-| NuGet | .NET packages | `references/languages/csharp-dotnet.md` |
+| Cargo | Rust build, tests, dependencies | `references/engineering/tooling/build-systems.md` |
+| rustup | Rust toolchains and targets | `references/languages/rust/rust.md` |
+| CMake | C/C++ build generation | `references/engineering/tooling/build-systems.md` |
+| Meson | C/C++ build definition | `references/engineering/tooling/build-systems.md` |
+| Ninja | Fast build executor | `references/engineering/tooling/build-systems.md` |
+| Make | Generic build automation | `references/engineering/tooling/build-systems.md` |
+| Bazel | Hermetic multi-language builds | `references/engineering/tooling/build-systems.md` |
+| Gradle | JVM/Android builds | `references/engineering/tooling/build-systems.md` |
+| Maven | JVM builds | `references/engineering/tooling/build-systems.md` |
+| MSBuild / dotnet CLI | .NET builds | `references/engineering/tooling/build-systems.md` |
+| SCons | Python-based builds | `references/engineering/tooling/build-systems.md` |
+| Just / Task | Command runners | `references/engineering/tooling/build-systems.md` |
+| Nix / flakes | Reproducible environments | `references/engineering/tooling/build-systems.md` |
+| ccache / sccache | Compiler caching | `references/engineering/tooling/build-systems.md` |
+| vcpkg / Conan | C++ package managers | `references/engineering/tooling/build-systems.md` |
+| pkg-config | Native library discovery | `references/engineering/tooling/compilers-and-linking.md` |
+| pnpm / npm / yarn / Bun | JS package managers | `references/languages/families/javascript-typescript.md` |
+| uv / pip / poetry | Python environments | `references/languages/python/python.md` |
+| Go modules | Go dependencies | `references/languages/go/go.md` |
+| NuGet | .NET packages | `references/languages/csharp/csharp-dotnet.md` |
 
 ## Compilers and linkers
 
 | Tool | Use | Page |
 | --- | --- | --- |
-| gcc / g++ | C/C++ compilation | `references/tooling/compilers-and-linking.md` |
-| clang / clang++ | C/C++/Objective-C | `references/tooling/compilers-and-linking.md` |
-| MSVC (cl.exe) | Windows C/C++ | `references/tooling/compilers-and-linking.md` |
-| lld / ld.gold / mold | Fast linkers | `references/tooling/compilers-and-linking.md` |
-| MinGW-w64 | Windows GNU toolchain | `references/cross-platform/build-and-test-matrix.md` |
-| zig cc | Cross-compiling C/C++ | `references/languages/systems-niche.md` |
-| LLVM tools (llvm-objdump, llvm-readelf) | Binary inspection | `references/tooling/compilers-and-linking.md` |
-| pkgconf | Library flags | `references/tooling/compilers-and-linking.md` |
+| gcc / g++ | C/C++ compilation | `references/engineering/tooling/compilers-and-linking.md` |
+| clang / clang++ | C/C++/Objective-C | `references/engineering/tooling/compilers-and-linking.md` |
+| MSVC (cl.exe) | Windows C/C++ | `references/engineering/tooling/compilers-and-linking.md` |
+| lld / ld.gold / mold | Fast linkers | `references/engineering/tooling/compilers-and-linking.md` |
+| MinGW-w64 | Windows GNU toolchain | `references/platforms/cross-platform/build-and-test-matrix.md` |
+| zig cc | Cross-compiling C/C++ | `references/languages/families/systems-niche.md` |
+| LLVM tools (llvm-objdump, llvm-readelf) | Binary inspection | `references/engineering/tooling/compilers-and-linking.md` |
+| pkgconf | Library flags | `references/engineering/tooling/compilers-and-linking.md` |
 
 ## Debugging
 
 | Tool | Platform | Use | Page |
 | --- | --- | --- | --- |
-| GDB | Linux | Native debugging, cores | `references/quality/debugging.md` |
-| LLDB | Linux/macOS | Native debugging | `references/quality/debugging.md` |
-| WinDbg | Windows | Kernel/user dumps | `references/quality/debugging.md` |
-| Visual Studio debugger | Windows | .NET/native | `references/quality/debugging.md` |
-| ProcDump | Windows | Crash/hang dumps | `references/quality/debugging.md` |
-| strace / ltrace | Linux | Syscall/library tracing | `references/quality/debugging.md` |
-| perf | Linux | CPU profiling | `references/quality/performance.md` |
-| bpftrace / eBPF | Linux | Dynamic tracing | `references/quality/debugging.md` |
-| Valgrind | Linux | Memory/leaks/races | `references/quality/debugging.md` |
-| AddressSanitizer | cross | Memory errors | `references/quality/debugging.md` |
-| ThreadSanitizer | cross | Data races | `references/quality/debugging.md` |
-| Miri | Rust | Undefined behaviour in unsafe | `references/languages/rust-async-and-ffi.md` |
-| RenderDoc | cross | Graphics frames | `references/games/graphics-apis.md` |
-| Tracy | cross | Frame profiler | `references/quality/performance.md` |
-| PerfView / WPA | Windows | ETW analysis | `references/quality/performance.md` |
-| JFR / async-profiler | JVM | CPU/alloc/latency | `references/languages/java-kotlin.md` |
-| py-spy | Python | Sampling profiler | `references/languages/python.md` |
-| pprof | Go | CPU/heap/goroutine | `references/languages/go.md` |
+| GDB | Linux | Native debugging, cores | `references/engineering/debugging/debugging.md` |
+| LLDB | Linux/macOS | Native debugging | `references/engineering/debugging/debugging.md` |
+| WinDbg | Windows | Kernel/user dumps | `references/engineering/debugging/debugging.md` |
+| Visual Studio debugger | Windows | .NET/native | `references/engineering/debugging/debugging.md` |
+| ProcDump | Windows | Crash/hang dumps | `references/engineering/debugging/debugging.md` |
+| strace / ltrace | Linux | Syscall/library tracing | `references/engineering/debugging/debugging.md` |
+| perf | Linux | CPU profiling | `references/engineering/performance/performance.md` |
+| bpftrace / eBPF | Linux | Dynamic tracing | `references/engineering/debugging/debugging.md` |
+| Valgrind | Linux | Memory/leaks/races | `references/engineering/debugging/debugging.md` |
+| AddressSanitizer | cross | Memory errors | `references/engineering/debugging/debugging.md` |
+| ThreadSanitizer | cross | Data races | `references/engineering/debugging/debugging.md` |
+| Miri | Rust | Undefined behaviour in unsafe | `references/languages/rust/rust-async-and-ffi.md` |
+| RenderDoc | cross | Graphics frames | `references/application-types/games/graphics-apis.md` |
+| Tracy | cross | Frame profiler | `references/engineering/performance/performance.md` |
+| PerfView / WPA | Windows | ETW analysis | `references/engineering/performance/performance.md` |
+| JFR / async-profiler | JVM | CPU/alloc/latency | `references/languages/families/java-kotlin.md` |
+| py-spy | Python | Sampling profiler | `references/languages/python/python.md` |
+| pprof | Go | CPU/heap/goroutine | `references/languages/go/go.md` |
 
 ## Testing
 
 | Tool | Ecosystem | Use | Page |
 | --- | --- | --- | --- |
-| cargo test / nextest | Rust | Unit/integration | `references/quality/testing.md` |
-| proptest / quickcheck | Rust | Property testing | `references/quality/testing.md` |
-| cargo-fuzz / AFL | Rust/C | Fuzzing | `references/quality/testing.md` |
-| pytest / Hypothesis | Python | Tests/property | `references/quality/testing.md` |
-| Vitest / Jest | JS/TS | Unit tests | `references/quality/testing.md` |
-| Playwright / Cypress | Web | End-to-end | `references/quality/testing.md` |
-| JUnit 5 / Testcontainers | JVM | Unit/integration | `references/quality/testing.md` |
-| xUnit / NUnit | .NET | Unit tests | `references/quality/testing.md` |
-| Go testing / fuzz | Go | Tests/fuzzing | `references/quality/testing.md` |
-| GoogleTest / Catch2 | C++ | Unit tests | `references/quality/testing.md` |
-| k6 / wrk / hey | HTTP | Load testing | `references/quality/performance.md` |
-| Criterion / JMH / BenchmarkDotNet | Rust/JVM/.NET | Microbenchmarks | `references/quality/performance.md` |
+| cargo test / nextest | Rust | Unit/integration | `references/engineering/testing/testing.md` |
+| proptest / quickcheck | Rust | Property testing | `references/engineering/testing/testing.md` |
+| cargo-fuzz / AFL | Rust/C | Fuzzing | `references/engineering/testing/testing.md` |
+| pytest / Hypothesis | Python | Tests/property | `references/engineering/testing/testing.md` |
+| Vitest / Jest | JS/TS | Unit tests | `references/engineering/testing/testing.md` |
+| Playwright / Cypress | Web | End-to-end | `references/engineering/testing/testing.md` |
+| JUnit 5 / Testcontainers | JVM | Unit/integration | `references/engineering/testing/testing.md` |
+| xUnit / NUnit | .NET | Unit tests | `references/engineering/testing/testing.md` |
+| Go testing / fuzz | Go | Tests/fuzzing | `references/engineering/testing/testing.md` |
+| GoogleTest / Catch2 | C++ | Unit tests | `references/engineering/testing/testing.md` |
+| k6 / wrk / hey | HTTP | Load testing | `references/engineering/performance/performance.md` |
+| Criterion / JMH / BenchmarkDotNet | Rust/JVM/.NET | Microbenchmarks | `references/engineering/performance/performance.md` |
 
 ## Packaging and release
 
 | Tool | Output | Page |
 | --- | --- | --- |
-| linuxdeploy / appimagetool | AppImage | `references/linux/packaging.md` |
-| flatpak-builder | Flatpak | `references/linux/packaging.md` |
-| snapcraft | Snap | `references/linux/packaging.md` |
-| dpkg-deb / debhelper | deb | `references/linux/packaging.md` |
-| rpmbuild / mock | RPM | `references/linux/packaging.md` |
-| makepkg | Arch packages | `references/linux/packaging.md` |
-| WiX Toolset | MSI | `references/windows/packaging-distribution.md` |
-| Inno Setup / NSIS | Windows installers | `references/windows/packaging-distribution.md` |
-| MSIX Packaging Tool | MSIX | `references/windows/packaging-distribution.md` |
-| winget / Chocolatey / Scoop | Windows package channels | `references/windows/packaging-distribution.md` |
-| signtool | Authenticode | `references/windows/packaging-distribution.md` |
-| codesign / notarytool | macOS signing | `references/operating-systems/macos-bsd-chromeos.md` |
-| jpackage | JVM app images | `references/languages/java-kotlin.md` |
-| PyInstaller | Python executables | `references/languages/python.md` |
-| pkg / nfpm | Cross-platform packages | `references/delivery/packaging-and-updates.md` |
+| linuxdeploy / appimagetool | AppImage | `references/platforms/linux/packaging.md` |
+| flatpak-builder | Flatpak | `references/platforms/linux/packaging.md` |
+| snapcraft | Snap | `references/platforms/linux/packaging.md` |
+| dpkg-deb / debhelper | deb | `references/platforms/linux/packaging.md` |
+| rpmbuild / mock | RPM | `references/platforms/linux/packaging.md` |
+| makepkg | Arch packages | `references/platforms/linux/packaging.md` |
+| WiX Toolset | MSI | `references/platforms/windows/packaging-distribution.md` |
+| Inno Setup / NSIS | Windows installers | `references/platforms/windows/packaging-distribution.md` |
+| MSIX Packaging Tool | MSIX | `references/platforms/windows/packaging-distribution.md` |
+| winget / Chocolatey / Scoop | Windows package channels | `references/platforms/windows/packaging-distribution.md` |
+| signtool | Authenticode | `references/platforms/windows/packaging-distribution.md` |
+| codesign / notarytool | macOS signing | `references/platforms/macos-bsd-chromeos/macos-bsd-chromeos.md` |
+| jpackage | JVM app images | `references/languages/families/java-kotlin.md` |
+| PyInstaller | Python executables | `references/languages/python/python.md` |
+| pkg / nfpm | Cross-platform packages | `references/engineering/deployment/packaging-and-updates.md` |
 
 ## CI and infrastructure
 
 | Tool | Use | Page |
 | --- | --- | --- |
-| GitHub Actions | CI/CD | `references/delivery/ci-cd-and-release.md` |
-| GitLab CI | CI/CD | `references/delivery/ci-cd-and-release.md` |
-| Jenkins | CI automation | `references/delivery/ci-cd-and-release.md` |
-| Gitea/Forgejo Actions | Self-hosted CI | `references/delivery/ci-cd-and-release.md` |
-| Docker / Podman | Containers | `references/operating-systems/wsl-and-containers.md` |
-| Terraform / OpenTofu | Infrastructure as code | `references/operating-systems/embedded-and-cloud.md` |
-| Ansible | Configuration management | `references/operating-systems/embedded-and-cloud.md` |
-| Kubernetes / Helm | Orchestration | `references/operating-systems/embedded-and-cloud.md` |
+| GitHub Actions | CI/CD | `references/engineering/deployment/ci-cd-and-release.md` |
+| GitLab CI | CI/CD | `references/engineering/deployment/ci-cd-and-release.md` |
+| Jenkins | CI automation | `references/engineering/deployment/ci-cd-and-release.md` |
+| Gitea/Forgejo Actions | Self-hosted CI | `references/engineering/deployment/ci-cd-and-release.md` |
+| Docker / Podman | Containers | `references/platforms/wsl-containers/wsl-and-containers.md` |
+| Terraform / OpenTofu | Infrastructure as code | `references/platforms/embedded-cloud/embedded-and-cloud.md` |
+| Ansible | Configuration management | `references/platforms/embedded-cloud/embedded-and-cloud.md` |
+| Kubernetes / Helm | Orchestration | `references/platforms/embedded-cloud/embedded-and-cloud.md` |
 
 ## Editors and developer tools
 
 | Tool | Use | Page |
 | --- | --- | --- |
-| VS Code | Cross-language editor | `references/tooling/editors-and-toolchains.md` |
-| Visual Studio | .NET/Windows development | `references/tooling/editors-and-toolchains.md` |
-| JetBrains IDEs | JVM, Python, C++, Rust | `references/tooling/editors-and-toolchains.md` |
-| Neovim / Vim | Terminal editing | `references/tooling/editors-and-toolchains.md` |
-| Zed | Collaborative editor | `references/tooling/editors-and-toolchains.md` |
-| Qt Creator | Qt/C++ | `references/tooling/editors-and-toolchains.md` |
-| Kate | KDE editor | `references/tooling/editors-and-toolchains.md` |
-| LSP / DAP | Language/debug protocols | `references/tooling/editors-and-toolchains.md` |
-| rust-analyzer | Rust IDE support | `references/languages/rust.md` |
-| clangd | C/C++ IDE support | `references/tooling/editors-and-toolchains.md` |
-| Git | Version control | `references/delivery/ci-cd-and-release.md` |
-| ripgrep / fd | Code search | `references/method/repository-analysis.md` |
-| hyperfine | CLI benchmarking | `references/quality/performance.md` |
+| VS Code | Cross-language editor | `references/engineering/tooling/editors-and-toolchains.md` |
+| Visual Studio | .NET/Windows development | `references/engineering/tooling/editors-and-toolchains.md` |
+| JetBrains IDEs | JVM, Python, C++, Rust | `references/engineering/tooling/editors-and-toolchains.md` |
+| Neovim / Vim | Terminal editing | `references/engineering/tooling/editors-and-toolchains.md` |
+| Zed | Collaborative editor | `references/engineering/tooling/editors-and-toolchains.md` |
+| Qt Creator | Qt/C++ | `references/engineering/tooling/editors-and-toolchains.md` |
+| Kate | KDE editor | `references/engineering/tooling/editors-and-toolchains.md` |
+| LSP / DAP | Language/debug protocols | `references/engineering/tooling/editors-and-toolchains.md` |
+| rust-analyzer | Rust IDE support | `references/languages/rust/rust.md` |
+| clangd | C/C++ IDE support | `references/engineering/tooling/editors-and-toolchains.md` |
+| Git | Version control | `references/engineering/deployment/ci-cd-and-release.md` |
+| ripgrep / fd | Code search | `references/engineering/method/repository-analysis.md` |
+| hyperfine | CLI benchmarking | `references/engineering/performance/performance.md` |

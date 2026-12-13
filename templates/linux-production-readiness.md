@@ -11,9 +11,9 @@ sources:
   - https://slsa.dev/
   - https://www.postgresql.org/docs/current/continuous-archiving.html
 related:
-  - references/linux-production/release-operations.md
-  - references/linux-production/deployment-infrastructure.md
-  - references/linux-production/reliability-recovery.md
+  - references/platforms/linux/production-release-operations.md
+  - references/platforms/linux/production-deployment-infrastructure.md
+  - references/platforms/linux/production-reliability-recovery.md
 ---
 
 # Linux production readiness review
