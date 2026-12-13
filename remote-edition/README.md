@@ -17,15 +17,14 @@ node remote-edition/rebuild.mjs --verify
 # verified <n> paths at <pin> (GitHub tree); <bytes> bytes; description <n>; pin.json agrees
 ```
 
-The `layout` field in [`pin.json`](pin.json) says which layout is active. While
-it is `legacy`, the remote edition uses only paths that exist at the pin. The
-new layout is published on `main`, but the remote edition stays on that verified
-legacy pin until you switch it.
+The `layout` field in [`pin.json`](pin.json) says which layout is active. The
+current remote edition uses the published technology-first layout at
+`5bf104612637df6c35dc6d1203ec80eae71bd63e`; its paths are checked at that pin.
 
-## Switch to the new layout
+## Switch to a newer pin
 
-The reorganized corpus is published on `main`. The remote edition still uses the
-verified legacy pin. Switch when you are ready.
+The current edition is already switched. Use this procedure when a newer corpus
+commit is published.
 
 1. Confirm the pushed commit and rebuild the remote edition and its status file.
 

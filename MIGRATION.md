@@ -341,17 +341,14 @@ the Linux and Windows folder indexes.
 
 ## Remote edition
 
-The active pin, layout and file size are recorded in
-`remote-edition/pin.json`. The remote skill still uses the published legacy
-layout; all 184 paths were verified against that commit's GitHub tree. It does
-not point at a 404 path today.
+The remote edition is switched to the published technology-first layout at
+`5bf104612637df6c35dc6d1203ec80eae71bd63e`. Its active pin, layout, size and path
+count are recorded in `remote-edition/pin.json`; all 184 paths were verified
+against that commit's GitHub tree.
 
-The new technology-first layout is published on `main` at
-`5bf104612637df6c35dc6d1203ec80eae71bd63e`. The remote edition has not been
-switched; it still uses the verified legacy pin. Switching is now a deliberate
-follow-up. The exact commands, post-upload HTTP 200 checks and rollback are in
-[`remote-edition/README.md`](remote-edition/README.md). The builder checks all
-184 paths at the new commit and refuses to write on a missing path.
+The exact re-upload, HTTP 200 check and rollback procedure is in
+[`remote-edition/README.md`](remote-edition/README.md). The builder checks every
+path at a new pin and refuses to write on a missing path.
 
 ## Git state
 

@@ -199,12 +199,10 @@ Claude Code documentation: <https://code.claude.com/docs/en/skills>
 ## Use in every chat
 
 Upload `remote-edition/SKILL.md` in **Settings -> Skills -> Upload**. It is one
-file, under 50 KB, inside the 100-file and 2.5 MB limits. Its active pin and
-layout are recorded in `remote-edition/pin.json`; all 184 paths are checked
-against that pin. The local edition uses the new layout. The reorganization is
-published on `main`, but the remote edition still uses the verified legacy pin.
-To switch it, run `node remote-edition/rebuild.mjs --pin <full-new-sha>` on the
-published commit. See `remote-edition/README.md`.
+file, under 50 KB, inside the 100-file and 2.5 MB limits. It is switched to the
+published technology-first layout. Its active pin, layout and size are recorded
+in `remote-edition/pin.json`; all 184 paths are checked against that pin. See
+`remote-edition/README.md` for re-upload and later pin changes.
 
 ## Licence
 
