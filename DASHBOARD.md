@@ -178,12 +178,11 @@ lifecycle and maintenance.
 
 | Property | Value |
 | --- | --- |
-| Active pin | `25aaf89ec8f4f2bb63cb87349814d7dbe4177c7b` |
+| Active pin, size and paths | [`remote-edition/pin.json`](remote-edition/pin.json) |
 | Layout | `technology-first` |
-| Remote paths | 262; all verified against the pin |
 | Remote corpus | 289 pages |
-| Account copy | Previous 205-page pin; upload the rebuilt file to update it |
-| Rebuilt remote skill | 46,066 bytes, 262 paths, 0 missing |
+| Account copy | Last known to use the previous 205-page pin; upload the rebuilt file to update it |
+| Rebuilt remote skill | All referenced paths verified against the pin; 0 missing |
 | Rebuild trigger | None pending; rebuild after the next corpus push |
 
 ## Missing or partial
@@ -199,7 +198,7 @@ lifecycle and maintenance.
 | Cloud | Architecture governance added; no provider deployment tested | Partial |
 | Tested examples | 0 new examples executed in this batch | Missing |
 | Native Windows/macOS/mobile runs | Not executed in this batch | Missing |
-| Account skill | Not rebuilt because no batch commit has been published | Blocked on publication |
+| Account skill | Repository edition rebuilt and pushed; account upload not done | Upload pending |
 
 ## Validation
 

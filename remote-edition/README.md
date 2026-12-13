@@ -7,13 +7,13 @@ description, 50,000 for the instructions, 100 files and 2.5 MB.
 ## Current status
 
 The active pin, layout, byte count, description length and path count are in
-[`pin.json`](pin.json). This file is the single status record. Do not copy
-those values into other documents.
+[`pin.json`](pin.json). That file is the machine record; this file is the
+procedure. Do not copy those values into other documents.
 
-The pin is the published expansion commit, which contains 289 corpus pages.
-The rebuilt skill has 262 path references, and every path was checked against
-that commit on GitHub. The repository copy is current. **The account copy still
-has the previous 205-page pin until you upload the rebuilt file.**
+The pin is the published expansion commit. The rebuilt skill was checked against
+that commit on GitHub, and `pin.json` records the result. The repository copy is
+current. **The account copy is last known to use the previous pre-batch pin
+until you upload the rebuilt file.**
 
 Check that the skill matches the pin and that every path exists:
 

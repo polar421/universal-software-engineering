@@ -156,9 +156,10 @@ The final checks covered:
 - the remote edition rebuilt against a published commit.
 
 The local `SKILL.md` is 45,105 bytes and references 262 paths. The remote edition
-was rebuilt at commit `25aaf89ec8f4f2bb63cb87349814d7dbe4177c7b` and all 262 paths
-were verified against its GitHub tree; the file is 46,066 bytes. The account
-edition needs a manual upload, so the live account copy keeps the pre-batch tree.
+was rebuilt at commit `25aaf89ec8f4f2bb63cb87349814d7dbe4177c7b`; the builder
+verified all 262 referenced paths against its GitHub tree and recorded the file
+size in `remote-edition/pin.json`. The account edition needs a manual upload, so
+the live account copy is last known to use the pre-batch tree.
 
 ### What was not checked
 
@@ -199,4 +200,4 @@ text was replaced by pointers, not lost coverage.
   grouped.
 - Most provider clients, media libraries and game-engine internals remain
   grouped in their owning pages.
-- The account edition needs a pushed commit and a rebuild at the new pin.
+- The account edition needs a manual upload of the rebuilt file.

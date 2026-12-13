@@ -10,9 +10,10 @@ reporting contracts.
 
 **Account skill:** upload `remote-edition/SKILL.md`, not the root `SKILL.md`.
 The root file is the local edition for project installs. The expansions added 84
-pages to the local edition; the account edition remains at the pre-batch
-205-page pin until this work is committed, pushed and rebuilt. Do not upload the
-old file as if it contained the batch.
+pages to the local edition, and the remote file is rebuilt at the published
+commit. The account edition is last known to use the pre-batch 205-page pin
+until you upload the rebuilt file. Do not upload the old file as if it contained
+the batch.
 
 ## Browse by language
 
@@ -264,9 +265,10 @@ Claude Code documentation: <https://code.claude.com/docs/en/skills>
 
 Upload `remote-edition/SKILL.md` in **Settings -> Skills -> Upload**. It is one
 file, under 50 KB, inside the 100-file and 2.5 MB limits. The repository copy is
-rebuilt at the published technology-first commit. Its pin, layout, size and 262
-references are recorded in `remote-edition/pin.json` and checked against GitHub.
-The account copy keeps the older pin until you upload the rebuilt file.
+rebuilt at the published technology-first commit. Its pin, layout, size and path
+count are recorded in `remote-edition/pin.json` and checked against GitHub.
+The account copy is last known to use the older pin until you upload the rebuilt
+file.
 
 The account copy is not changed by this repository. Upload this file again to
 replace the copy in your account. The repository cannot verify the account copy.
