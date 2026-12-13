@@ -1,0 +1,24 @@
+#cloud-config
+# The harness substitutes __SSH_PUBLIC_KEY__ with the generated public key.
+# Do not add passwords, private keys or production credentials to this file.
+hostname: lab-vm
+manage_etc_hosts: true
+
+users:
+  - name: lab
+    shell: /bin/bash
+    ssh_authorized_keys:
+      - __SSH_PUBLIC_KEY__
+
+ssh_pwauth: false
+disable_root: true
+
+write_files:
+  - path: /etc/sudoers.d/90-lab
+    owner: root:root
+    permissions: '0440'
+    content: |
+      lab ALL=(ALL) NOPASSWD:ALL
+
+runcmd:
+  - [ sh, -c, 'echo cloud-init=done > /var/tmp/cloud-init-ready' ]

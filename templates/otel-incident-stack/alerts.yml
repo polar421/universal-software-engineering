@@ -1,0 +1,30 @@
+groups:
+  - name: availability
+    rules:
+      - alert: ServiceDown
+        expr: up{job="checkout"} == 0
+        for: 4s
+        labels:
+          severity: page
+        annotations:
+          summary: "checkout service is not scrapeable"
+          description: "Prometheus has failed to scrape {{ $labels.instance }} for 4s."
+
+  - name: slo
+    rules:
+      # Success ratio over a 1-minute window. Replace the metric names with the
+      # counter pair your service actually exports.
+      - record: checkout:success_ratio_1m
+        expr: |
+          sum(rate(checkout_requests_total{status="ok"}[1m]))
+          /
+          clamp_min(sum(rate(checkout_requests_total[1m])), 0.001)
+
+      - alert: CheckoutSloBurn
+        expr: checkout:success_ratio_1m < 0.99
+        for: 10s
+        labels:
+          severity: page
+        annotations:
+          summary: "checkout success ratio below 99%"
+          description: "1m success ratio is {{ $value | humanizePercentage }}."

@@ -1,0 +1,92 @@
+name: p10tpl-cluster
+
+x-postgres: &postgres
+  image: postgres:17-alpine
+  restart: unless-stopped
+  environment:
+    POSTGRES_PASSWORD: template-only-not-a-secret
+    POSTGRES_DB: app
+    PGDATA: /var/lib/postgresql/data/pgdata
+    REPLICATION_USER: replicator
+    REPLICATION_PASSWORD: template-only-not-a-secret
+  healthcheck:
+    test: ["CMD-SHELL", "pg_isready -U postgres -d app"]
+    interval: 2s
+    timeout: 2s
+    retries: 30
+
+services:
+  pg-primary:
+    <<: *postgres
+    container_name: p10tpl-pg-primary
+    hostname: pg-primary
+    command:
+      - postgres
+      - -c
+      - wal_level=replica
+      - -c
+      - max_wal_senders=10
+      - -c
+      - max_replication_slots=10
+      - -c
+      - hot_standby=on
+    volumes:
+      - primary-data:/var/lib/postgresql/data
+      - ./scripts/init-primary.sh:/docker-entrypoint-initdb.d/10-replication.sh:ro
+    ports:
+      - "127.0.0.1:55432:5432"
+
+  pg-replica1:
+    <<: *postgres
+    container_name: p10tpl-pg-replica1
+    hostname: pg-replica1
+    environment:
+      POSTGRES_PASSWORD: template-only-not-a-secret
+      POSTGRES_DB: app
+      PGDATA: /var/lib/postgresql/data/pgdata
+      PRIMARY_HOST: pg-primary
+      REPLICATION_USER: replicator
+      REPLICATION_PASSWORD: template-only-not-a-secret
+    entrypoint: ["/bin/sh", "/opt/start-replica.sh"]
+    volumes:
+      - replica1-data:/var/lib/postgresql/data
+      - ./scripts/start-replica.sh:/opt/start-replica.sh:ro
+    depends_on:
+      pg-primary:
+        condition: service_healthy
+
+  pg-replica2:
+    <<: *postgres
+    container_name: p10tpl-pg-replica2
+    hostname: pg-replica2
+    environment:
+      POSTGRES_PASSWORD: template-only-not-a-secret
+      POSTGRES_DB: app
+      PGDATA: /var/lib/postgresql/data/pgdata
+      PRIMARY_HOST: pg-primary
+      REPLICATION_USER: replicator
+      REPLICATION_PASSWORD: template-only-not-a-secret
+    entrypoint: ["/bin/sh", "/opt/start-replica.sh"]
+    volumes:
+      - replica2-data:/var/lib/postgresql/data
+      - ./scripts/start-replica.sh:/opt/start-replica.sh:ro
+    depends_on:
+      pg-primary:
+        condition: service_healthy
+
+  haproxy:
+    image: haproxy:3.2-alpine
+    container_name: p10tpl-haproxy
+    volumes:
+      - ./haproxy.cfg:/usr/local/etc/haproxy/haproxy.cfg:ro
+    ports:
+      - "127.0.0.1:55433:5432"
+      - "127.0.0.1:55434:5433"
+    depends_on:
+      pg-primary:
+        condition: service_healthy
+
+volumes:
+  primary-data:
+  replica1-data:
+  replica2-data:

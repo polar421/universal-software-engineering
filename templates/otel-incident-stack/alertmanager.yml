@@ -1,0 +1,22 @@
+route:
+  receiver: local-sink
+  group_by: [alertname]
+  group_wait: 2s
+  group_interval: 5s
+  repeat_interval: 1h
+  routes:
+    - matchers:
+        - severity="page"
+      receiver: local-sink
+
+receivers:
+  - name: local-sink
+    webhook_configs:
+      - url: http://alert-sink:5001/alerts
+        send_resolved: true
+        max_alerts: 10
+
+inhibit_rules:
+  - source_matchers: [severity="page"]
+    target_matchers: [severity="page"]
+    equal: [alertname]
