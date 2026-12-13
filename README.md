@@ -11,9 +11,9 @@ reporting contracts.
 **Account skill:** upload `remote-edition/SKILL.md`, not the root `SKILL.md`.
 The root file is the local edition for project installs. The expansions added 84
 pages to the local edition, and the remote file is rebuilt at the published
-commit. The account edition is last known to use the pre-batch 205-page pin
-until you upload the rebuilt file. Do not upload the old file as if it contained
-the batch.
+commit. The account copy is current; [Use in every chat](#use-in-every-chat)
+gives its pin and counts. Do not upload the old file as if it contained the
+batch.
 
 ## Browse by language
 
@@ -267,12 +267,12 @@ Upload `remote-edition/SKILL.md` in **Settings -> Skills -> Upload**. It is one
 file, under 50 KB, inside the 100-file and 2.5 MB limits. The repository copy is
 rebuilt at the published technology-first commit. Its pin, layout, size and path
 count are recorded in `remote-edition/pin.json` and checked against GitHub.
-The account copy is last known to use the older pin until you upload the rebuilt
-file.
+The account copy was updated on 2026-12-13 and uses pin `25aaf89` with 289 pages
+and 262 path references.
 
-The account copy is not changed by this repository. Upload this file again to
-replace the copy in your account. The repository cannot verify the account copy.
-See `remote-edition/README.md` for upload and later pin changes.
+This repository cannot verify the live account copy. Upload this file again
+after a later rebuild. See `remote-edition/README.md` for upload and later pin
+changes.
 
 ## Licence
 

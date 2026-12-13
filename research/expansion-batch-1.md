@@ -168,8 +168,9 @@ The reader must resolve the installed version.
 - No security review of a real system was performed.
 - No version was pinned; the version ledger was not extended with unverified
   rows.
-- The account copy of the skill was not rebuilt. `remote-edition/SKILL.md`
-  remains at the pre-batch pin, so it does not contain the 44 new pages.
+- At the time of batch 1, the account copy of the skill was not rebuilt.
+  `remote-edition/SKILL.md` remained at the pre-batch pin, so it did not
+  contain the 44 new pages.
 - The 88 stale `related` entries were removed rather than restored; their
   evidence lives in the private source repository and is not part of the public
   payload.

@@ -8,12 +8,13 @@ description, 50,000 for the instructions, 100 files and 2.5 MB.
 
 The active pin, layout, byte count, description length and path count are in
 [`pin.json`](pin.json). That file is the machine record; this file is the
-procedure. Do not copy those values into other documents.
+procedure. The repository status pages repeat the account pin and counts; when
+the pin changes, update them from `pin.json`.
 
 The pin is the published expansion commit. The rebuilt skill was checked against
 that commit on GitHub, and `pin.json` records the result. The repository copy is
-current. **The account copy is last known to use the previous pre-batch pin
-until you upload the rebuilt file.**
+current. The account copy was updated on 2026-12-13 and uses pin `25aaf89` with
+289 pages and 262 path references.
 
 Check that the skill matches the pin and that every path exists:
 

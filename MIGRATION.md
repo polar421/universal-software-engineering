@@ -347,8 +347,9 @@ verified against that commit's GitHub tree. The later expansion commit
 `25aaf89ec8f4f2bb63cb87349814d7dbe4177c7b` moved the pin to the expanded
 corpus; `remote-edition/pin.json` holds the current path count and size.
 
-The account copy needs a manual re-upload; this repository cannot verify the
-live account copy. The upload, HTTP 200 check and rollback procedure is in
+The account copy was updated on 2026-12-13 at pin `25aaf89`; this repository
+cannot verify the live account copy. The upload, HTTP 200 check and rollback
+procedure is in
 [`remote-edition/README.md`](remote-edition/README.md). The builder checks every
 path at a new pin and refuses to write on a missing path.
 

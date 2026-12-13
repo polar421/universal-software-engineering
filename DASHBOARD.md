@@ -159,7 +159,7 @@ lifecycle and maintenance.
 | New pages claim benchmark, latency or memory numbers | No |
 | New pages claim production testing | No |
 | Existing verified pages prove this batch | No — verified status is page-specific and historical |
-| Account skill contains the new pages | No — the repository edition is rebuilt at the published commit; upload it to update the account copy |
+| Account skill contains the new pages | Yes — account copy updated on 2026-12-13; pin `25aaf89`, 289 pages, 262 path references |
 
 ## Platforms and tools
 
@@ -181,7 +181,7 @@ lifecycle and maintenance.
 | Active pin, size and paths | [`remote-edition/pin.json`](remote-edition/pin.json) |
 | Layout | `technology-first` |
 | Remote corpus | 289 pages |
-| Account copy | Last known to use the previous 205-page pin; upload the rebuilt file to update it |
+| Account copy | Updated on 2026-12-13; pin `25aaf89`, 289 pages, 262 path references |
 | Rebuilt remote skill | All referenced paths verified against the pin; 0 missing |
 | Rebuild trigger | None pending; rebuild after the next corpus push |
 
@@ -198,7 +198,6 @@ lifecycle and maintenance.
 | Cloud | Architecture governance added; no provider deployment tested | Partial |
 | Tested examples | 0 new examples executed in this batch | Missing |
 | Native Windows/macOS/mobile runs | Not executed in this batch | Missing |
-| Account skill | Repository edition rebuilt and pushed; account upload not done | Upload pending |
 
 ## Validation
 

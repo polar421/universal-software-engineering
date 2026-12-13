@@ -289,5 +289,3 @@ and the 50,000-byte limit, and the remote-edition local dry run.
 - Scalability and provider-specific cloud guidance remains incomplete.
 - Solid, Astro, Nuxt, GTK, Remix and other frameworks remain grouped.
 - Provider clients, media libraries and game-engine internals remain grouped.
-- The account edition stays at the pre-batch pin until a commit is approved and
-  pushed.

@@ -158,14 +158,15 @@ The final checks covered:
 The local `SKILL.md` is 45,105 bytes and references 262 paths. The remote edition
 was rebuilt at commit `25aaf89ec8f4f2bb63cb87349814d7dbe4177c7b`; the builder
 verified all 262 referenced paths against its GitHub tree and recorded the file
-size in `remote-edition/pin.json`. The account edition needs a manual upload, so
-the live account copy is last known to use the pre-batch tree.
+size in `remote-edition/pin.json`. The account edition was updated on 2026-12-13;
+it uses pin `25aaf89` with 289 pages and 262 path references.
 
 ### What was not checked
 
 - No example was compiled, executed or benchmarked.
 - No native Windows, macOS, mobile, GPU or embedded run was performed.
-- The live account edition was not re-uploaded; this repository cannot verify it.
+- The live account edition was updated outside this repository; the repository
+  cannot verify it.
 - The 403 source was not independently read through a second client.
 - Framework and library APIs remain version-sensitive; the installed version
   is authoritative.
@@ -200,4 +201,3 @@ text was replaced by pointers, not lost coverage.
   grouped.
 - Most provider clients, media libraries and game-engine internals remain
   grouped in their owning pages.
-- The account edition needs a manual upload of the rebuilt file.
