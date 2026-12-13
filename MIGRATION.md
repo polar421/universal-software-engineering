@@ -342,29 +342,25 @@ the Linux and Windows folder indexes.
 ## Remote edition
 
 The active pin, layout and file size are recorded in
-`remote-edition/pin.json`. At the time of this migration the remote skill uses
-the published legacy layout; all 184 paths were verified against that commit's
-GitHub tree. It does not point at a 404 path today.
+`remote-edition/pin.json`. The remote skill still uses the published legacy
+layout; all 184 paths were verified against that commit's GitHub tree. It does
+not point at a 404 path today.
 
-The new technology-first layout is not on the published commit. The switch must
-happen only after the reorganization is pushed. The exact commands, the
-post-upload HTTP 200 checks and the rollback are in
+The new technology-first layout is published on `main` at
+`5bf104612637df6c35dc6d1203ec80eae71bd63e`. The remote edition has not been
+switched; it still uses the verified legacy pin. Switching is now a deliberate
+follow-up. The exact commands, post-upload HTTP 200 checks and rollback are in
 [`remote-edition/README.md`](remote-edition/README.md). The builder checks all
 184 paths at the new commit and refuses to write on a missing path.
 
-This is the only pending external step for the public payload. It is blocked by
-the instruction not to commit or push, not by a path defect.
-
 ## Git state
 
-No commit, push or publish was performed.
+The reorganization is committed and pushed.
 
-| Git state | Count |
+| Git state | Value |
 | --- | --- |
-| Tracked reference pages deleted | 205 |
-| Tracked files modified outside `references/` | 47 |
-| Untracked reference files (205 corpus + 7 navigation) | 212 |
-| Untracked root files (`INDEX.md`, `DASHBOARD.md`, `MIGRATION.md`, `manifest.yaml`) | 4 |
-| Untracked remote tooling (`remote-edition/rebuild.mjs`, `remote-edition/pin.json`) | 2 |
-| Total working-tree entries | 470 |
-| HEAD | `53ac4c3` (unchanged) |
+| Commit | `5bf104612637df6c35dc6d1203ec80eae71bd63e` |
+| Parent | `53ac4c35498d240ecfe281a9cbe1d19b8919f95c` |
+| Branch | `main` |
+| Remote | `origin/main` contains this commit |
+| Working tree | clean |

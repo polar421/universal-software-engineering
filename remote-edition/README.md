@@ -18,27 +18,20 @@ node remote-edition/rebuild.mjs --verify
 ```
 
 The `layout` field in [`pin.json`](pin.json) says which layout is active. While
-it is `legacy`, the technology-first layout is not on the published commit, so
-the remote edition uses only paths that exist at the pin. It does not point at
-a 404 path.
+it is `legacy`, the remote edition uses only paths that exist at the pin. The
+new layout is published on `main`, but the remote edition stays on that verified
+legacy pin until you switch it.
 
-## Switch after you publish the reorganized corpus
+## Switch to the new layout
 
-Switch **only after** the reorganized commit is on GitHub `main` and you know
-its full 40-character SHA. Do not switch before the push.
+The reorganized corpus is published on `main`. The remote edition still uses the
+verified legacy pin. Switch when you are ready.
 
-1. Commit and push the reorganized repository.
-
-   ```bash
-   git add -A
-   git commit -m "docs: reorganize the corpus by technology"
-   git push origin main
-   PIN=$(git rev-parse HEAD)
-   ```
-
-2. Rebuild the remote edition and its status file.
+1. Confirm the pushed commit and rebuild the remote edition and its status file.
 
    ```bash
+   git fetch origin main
+   PIN=$(git rev-parse origin/main)
    node remote-edition/rebuild.mjs --pin "$PIN"
    ```
 
@@ -54,32 +47,32 @@ its full 40-character SHA. Do not switch before the push.
 
    A missing path prints `FAIL` and neither file is changed.
 
-3. Upload the rebuilt `remote-edition/SKILL.md`.
+2. Upload the rebuilt `remote-edition/SKILL.md`.
 
-4. Check both fetch routes. Both must return `200`.
+3. Check both fetch routes. Both must return `200`.
 
    ```bash
    curl -fsS -o /dev/null -w '%{http_code}\n' \
-     "https://raw.githubusercontent.com/polar421/universal-software-engineering/$PIN/references/languages/rust/README.md"
+     "https://raw.githubusercontent.com/polar421/universal-software-engineering/$PIN/references/languages/rust/rust.md"
    curl -fsS -o /dev/null -w '%{http_code}\n' \
-     "https://github.com/polar421/universal-software-engineering/raw/$PIN/references/languages/rust/README.md"
+     "https://github.com/polar421/universal-software-engineering/raw/$PIN/references/languages/rust/rust.md"
    ```
 
-5. Commit the rebuilt skill and status as a follow-up:
+4. Commit the rebuilt skill and status as a follow-up:
 
    ```bash
    git add remote-edition/SKILL.md remote-edition/pin.json
    git commit -m "docs: pin the remote edition to the reorganized corpus"
    ```
 
-## Before publishing: dry run
+## Dry run
 
 Use the local tree to test the new-layout build without touching the uploaded
 file. `--local` requires an output path outside `remote-edition/SKILL.md`.
 
 ```bash
 node remote-edition/rebuild.mjs \
-  --pin 53ac4c35498d240ecfe281a9cbe1d19b8919f95c \
+  --pin 5bf104612637df6c35dc6d1203ec80eae71bd63e \
   --local --output /tmp/remote-new.md
 ```
 
@@ -99,11 +92,11 @@ git revert <follow-up-sha>
 node remote-edition/rebuild.mjs --verify
 ```
 
-## Why the remote edition does not use `main`
+## Why the remote edition is pinned
 
-A new path on `main` returns 404 until the reorganization is pushed. A pinned
-commit makes the fetched bytes repeatable. The remote edition changes only after
-the new commit exists and the builder has checked it.
+A pinned commit makes the fetched bytes repeatable. The new layout is published
+on `main`, but the remote edition stays on its verified legacy pin until the
+builder checks the new commit and you upload the rebuilt file.
 
 ## Limits and failure behaviour
 
