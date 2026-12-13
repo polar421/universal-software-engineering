@@ -14,7 +14,6 @@ related:
   - references/engineering/ai/agentic-ai-systems.md
   - references/engineering/security/application-security.md
   - references/engineering/security/privacy-engineering.md
-  - labs/ai-agent-and-mcp-security/README.md
 ---
 
 # AI and agent security

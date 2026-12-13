@@ -3,7 +3,7 @@ title: "Framework and library index: capability, platform, ecosystem and coverag
 topic: "indexes/frameworks"
 scope: "Searchable index from framework or library family to supported languages, platforms, application types, build/dependency model, official docs, corpus page and research status"
 status: verified
-last_verified: 2026-12-05
+last_verified: 2026-12-13
 confidence: high
 sources: []
 related:
@@ -28,18 +28,18 @@ last corpus check.
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | GTK 4 | C, Rust, Python, Vala | Linux, Windows, macOS | Native desktop | pkg-config, CMake/Meson | [docs](https://docs.gtk.org/gtk4/) | `references/platforms/linux/desktop-frameworks.md` | D 2026-12-05 |
 | libadwaita | C, Rust, Python | Linux/GNOME | Adaptive GNOME app | GTK4, Meson | [docs](https://gnome.pages.gitlab.gnome.org/libadwaita/doc/) | `references/platforms/linux/desktop-frameworks.md` | D 2026-12-05 |
-| Qt 6 Widgets | C++, Python, Rust bindings | Linux, Windows, macOS | Native desktop | CMake/qmake, LGPL/commercial | [docs](https://doc.qt.io/qt-6/) | `references/platforms/linux/desktop-frameworks.md` | D 2026-12-05 |
-| Qt Quick / QML | QML, C++ | Linux, Windows, macOS, mobile | Declarative desktop/mobile | CMake, Qt runtime | [docs](https://doc.qt.io/qt-6/qmlapplications.html) | `references/platforms/linux/desktop-frameworks.md` | D 2026-12-05 |
+| Qt 6 Widgets | C++, Python, Rust bindings | Linux, Windows, macOS | Native desktop | CMake/qmake, LGPL/commercial | [docs](https://doc.qt.io/qt-6/) | `references/frameworks/qt/qt.md` | D 2026-12-13 |
+| Qt Quick / QML | QML, C++ | Linux, Windows, macOS, mobile | Declarative desktop/mobile | CMake, Qt runtime | [docs](https://doc.qt.io/qt-6/qmlapplications.html) | `references/frameworks/qt/qt.md` | D 2026-12-13 |
 | KDE Frameworks / Kirigami | C++, QML | Linux, Windows | KDE/adaptive app | CMake, KDE Frameworks | [docs](https://develop.kde.org/products/frameworks/) | `references/platforms/linux/desktop-frameworks.md` | D 2026-12-05 |
 | wxWidgets | C++, bindings | Linux, Windows, macOS | Native desktop | CMake, system libs | [docs](https://docs.wxwidgets.org/) | `references/platforms/linux/desktop-frameworks.md` | G 2026-12-05 |
 | FLTK | C++ | Linux, Windows, macOS | Lightweight desktop | CMake/Make | [docs](https://www.fltk.org/doc-1.3/) | `references/platforms/linux/desktop-frameworks.md` | G 2026-12-05 |
 | Iced | Rust | Linux, Windows, macOS, web | Rust-native GUI | Cargo | [docs](https://iced.rs/) | `references/languages/rust/rust-gui.md` | D 2026-12-05 |
 | egui | Rust | Linux, Windows, macOS, web | Immediate-mode GUI/tools | Cargo | [docs](https://docs.rs/egui/) | `references/languages/rust/rust-gui.md` | D 2026-12-05 |
 | Slint | Rust, C++, JS | Linux, Windows, macOS, embedded | Declarative GUI | Cargo/CMake | [docs](https://slint.dev/docs) | `references/languages/rust/rust-gui.md` | D 2026-12-05 |
-| Tauri 2 | Rust + web UI | Linux, Windows, macOS, mobile | Webview desktop app | Cargo + npm; system webview | [docs](https://v2.tauri.app/) | `references/languages/rust/rust-gui.md` | D 2026-12-05 |
+| Tauri 2 | Rust + web UI | Linux, Windows, macOS, mobile | Webview desktop app | Cargo + npm; system webview | [docs](https://v2.tauri.app/) | `references/frameworks/tauri/tauri.md` | D 2026-12-13 |
 | Dioxus | Rust | desktop, web, mobile | Rust UI/webview | Cargo | [docs](https://dioxuslabs.com/learn/0.7/) | `references/languages/rust/rust-gui.md` | G 2026-12-05 |
-| Electron | JS/TS + web UI | Linux, Windows, macOS | Webview desktop app | npm, Chromium runtime | [docs](https://www.electronjs.org/docs/latest/) | `references/platforms/linux/desktop-frameworks.md` | D 2026-12-05 |
-| Flutter | Dart | Linux, Windows, macOS, mobile, web | Cross-platform UI | Flutter SDK/pub | [docs](https://docs.flutter.dev/) | `references/application-types/mobile/mobile.md` | D 2026-12-05 |
+| Electron | JS/TS + web UI | Linux, Windows, macOS | Webview desktop app | npm, Chromium runtime | [docs](https://www.electronjs.org/docs/latest/) | `references/frameworks/electron/electron.md` | D 2026-12-13 |
+| Flutter | Dart | Linux, Windows, macOS, mobile, web | Cross-platform UI | Flutter SDK/pub | [docs](https://docs.flutter.dev/) | `references/frameworks/flutter/flutter.md` | D 2026-12-13 |
 | Avalonia | C#/XAML | Linux, Windows, macOS, mobile | Cross-platform desktop | dotnet/NuGet | [docs](https://docs.avaloniaui.net/) | `references/platforms/windows/application-frameworks.md` | G 2026-12-05 |
 | WPF | C#/XAML | Windows | Windows desktop | dotnet/MSBuild | [docs](https://learn.microsoft.com/dotnet/desktop/wpf/) | `references/platforms/windows/application-frameworks.md` | D 2026-12-05 |
 | WinForms | C# | Windows | Windows desktop | dotnet/MSBuild | [docs](https://learn.microsoft.com/dotnet/desktop/winforms/) | `references/platforms/windows/application-frameworks.md` | D 2026-12-05 |
@@ -53,13 +53,13 @@ last corpus check.
 
 | Framework | Language | Platforms | App type | Build / dependency | Docs | Page | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| React | JS/TS/JSX | browser, SSR, native | SPA/SSR UI | Vite/Next, npm | [docs](https://react.dev/) | `references/application-types/web/frameworks.md` | D 2026-12-05 |
+| React | JS/TS/JSX | browser, SSR, native | SPA/SSR UI | Vite/Next, npm | [docs](https://react.dev/) | `references/frameworks/react/react.md` | D 2026-12-13 |
 | Preact | JS/TS | browser, SSR | Small UI | Vite, npm | [docs](https://preactjs.com/guide/v10/getting-started/) | `references/application-types/web/frameworks.md` | G 2026-12-05 |
-| Vue | JS/TS/SFC | browser, SSR | Progressive UI | Vite, npm | [docs](https://vuejs.org/guide/) | `references/application-types/web/frameworks.md` | D 2026-12-05 |
-| Angular | TS | browser, SSR | Enterprise SPA | Angular CLI, npm | [docs](https://angular.dev/) | `references/application-types/web/frameworks.md` | D 2026-12-05 |
-| Svelte / SvelteKit | JS/TS | browser, SSR | Compiled UI | Vite, npm | [docs](https://svelte.dev/docs) | `references/application-types/web/frameworks.md` | D 2026-12-05 |
+| Vue | JS/TS/SFC | browser, SSR | Progressive UI | Vite, npm | [docs](https://vuejs.org/guide/) | `references/frameworks/vue/vue.md` | D 2026-12-13 |
+| Angular | TS | browser, SSR | Enterprise SPA | Angular CLI, npm | [docs](https://angular.dev/) | `references/frameworks/angular/angular.md` | D 2026-12-13 |
+| Svelte / SvelteKit | JS/TS | browser, SSR | Compiled UI | Vite, npm | [docs](https://svelte.dev/docs) | `references/frameworks/svelte/svelte.md` | D 2026-12-13 |
 | Solid | JS/TS | browser, SSR | Fine-grained UI | Vite, npm | [docs](https://docs.solidjs.com/) | `references/application-types/web/frameworks.md` | G 2026-12-05 |
-| Next.js | TS/React | Node/edge, static | Full-stack React | npm, bundler | [docs](https://nextjs.org/docs) | `references/application-types/web/frameworks.md` | D 2026-12-05 |
+| Next.js | TS/React | Node/edge, static | Full-stack React | npm, bundler | [docs](https://nextjs.org/docs) | `references/frameworks/nextjs/nextjs.md` | D 2026-12-13 |
 | Nuxt | TS/Vue | Node/edge, static | Full-stack Vue | npm | [docs](https://nuxt.com/docs) | `references/application-types/web/frameworks.md` | G 2026-12-05 |
 | Remix / React Router | TS/React | Node/edge | Data-driven React | npm | [docs](https://reactrouter.com/) | `references/application-types/web/frameworks.md` | G 2026-12-05 |
 | Astro | JS/TS/Astro | static/SSR | Content/islands | npm | [docs](https://docs.astro.build/) | `references/application-types/web/frameworks.md` | D 2026-12-05 |
@@ -73,23 +73,23 @@ last corpus check.
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Express | Node/JS | Linux, Windows, containers | REST/HTTP | npm | [docs](https://expressjs.com/) | `references/application-types/web/backend.md` | G 2026-12-05 |
 | Fastify | Node/TS | Linux, Windows, containers | REST/HTTP | npm | [docs](https://fastify.dev/docs/latest/) | `references/application-types/web/backend.md` | G 2026-12-05 |
-| NestJS | Node/TS | Linux, Windows, containers | Structured API | npm | [docs](https://docs.nestjs.com/) | `references/application-types/web/backend.md` | G 2026-12-05 |
+| NestJS | Node/TS | Linux, Windows, containers | Structured API | npm | [docs](https://docs.nestjs.com/) | `references/frameworks/nestjs/nestjs.md` | D 2026-12-13 |
 | Hono | TS | edge, Node, Bun, Deno | Lightweight API | npm | [docs](https://hono.dev/docs/) | `references/application-types/web/backend.md` | G 2026-12-05 |
-| Django | Python | Linux, Windows, containers | Full-stack web | pip/uv | [docs](https://docs.djangoproject.com/) | `references/application-types/web/backend.md` | D 2026-12-05 |
+| Django | Python | Linux, Windows, containers | Full-stack web | pip/uv | [docs](https://docs.djangoproject.com/) | `references/frameworks/django/django.md` | D 2026-12-13 |
 | Flask | Python | Linux, Windows, containers | Small web/API | pip/uv | [docs](https://flask.palletsprojects.com/) | `references/application-types/web/backend.md` | G 2026-12-05 |
-| FastAPI | Python | Linux, Windows, containers | Typed API | pip/uv | [docs](https://fastapi.tiangolo.com/) | `references/application-types/web/backend.md` | D 2026-12-05 |
-| Laravel | PHP | Linux, Windows, containers | Full-stack web | Composer | [docs](https://laravel.com/docs) | `references/application-types/web/backend.md` | D 2026-12-05 |
+| FastAPI | Python | Linux, Windows, containers | Typed API | pip/uv | [docs](https://fastapi.tiangolo.com/) | `references/frameworks/fastapi/fastapi.md` | D 2026-12-13 |
+| Laravel | PHP | Linux, Windows, containers | Full-stack web | Composer | [docs](https://laravel.com/docs) | `references/frameworks/laravel/laravel.md` | D 2026-12-13 |
 | Symfony | PHP | Linux, Windows, containers | Component/full-stack | Composer | [docs](https://symfony.com/doc/current/) | `references/application-types/web/backend.md` | G 2026-12-05 |
 | Rails | Ruby | Linux, Windows, containers | Full-stack web | Bundler | [docs](https://guides.rubyonrails.org/) | `references/application-types/web/backend.md` | D 2026-12-05 |
 | Phoenix | Elixir | Linux, containers | Realtime web | mix/Hex | [docs](https://hexdocs.pm/phoenix/) | `references/application-types/web/backend.md` | G 2026-12-05 |
-| Spring Boot | Java/Kotlin | JVM, containers | Enterprise API/service | Gradle/Maven | [docs](https://spring.io/projects/spring-boot) | `references/libraries/jvm/jvm.md` | D 2026-12-05 |
+| Spring Boot | Java/Kotlin | JVM, containers | Enterprise API/service | Gradle/Maven | [docs](https://spring.io/projects/spring-boot) | `references/frameworks/spring-boot/spring-boot.md` | D 2026-12-13 |
 | Quarkus | Java/Kotlin | JVM, native, containers | Cloud-native service | Maven/Gradle | [docs](https://quarkus.io/guides/) | `references/libraries/jvm/jvm.md` | G 2026-12-05 |
 | Micronaut | Java/Kotlin/Groovy | JVM, native, containers | Microservice | Gradle/Maven | [docs](https://docs.micronaut.io/) | `references/libraries/jvm/jvm.md` | G 2026-12-05 |
 | Jakarta EE | Java | JVM, app servers | Enterprise service | Maven/Gradle | [docs](https://jakarta.ee/) | `references/libraries/jvm/jvm.md` | G 2026-12-05 |
-| ASP.NET Core | C#/F# | Linux, Windows, containers | Web API/app | dotnet/NuGet | [docs](https://learn.microsoft.com/aspnet/core/) | `references/libraries/dotnet/dotnet.md` | D 2026-12-05 |
+| ASP.NET Core | C#/F# | Linux, Windows, containers | Web API/app | dotnet/NuGet | [docs](https://learn.microsoft.com/aspnet/core/) | `references/frameworks/aspnet-core/aspnet-core.md` | D 2026-12-13 |
 | Blazor | C# | browser, server | Interactive web UI | dotnet/NuGet | [docs](https://learn.microsoft.com/aspnet/core/blazor/) | `references/libraries/dotnet/dotnet.md` | G 2026-12-05 |
 | Actix Web | Rust | Linux, Windows, containers | High-throughput API | Cargo | [docs](https://actix.rs/docs/) | `references/application-types/web/backend.md` | G 2026-12-05 |
-| Axum | Rust | Linux, Windows, containers | Tower-based API | Cargo | [docs](https://docs.rs/axum/) | `references/application-types/web/backend.md` | G 2026-12-05 |
+| Axum | Rust | Linux, Windows, containers | Tower-based API | Cargo | [docs](https://docs.rs/axum/) | `references/frameworks/axum/axum.md` | D 2026-12-13 |
 | Rocket | Rust | Linux, Windows, containers | Typed API | Cargo | [docs](https://rocket.rs/guide/) | `references/application-types/web/backend.md` | G 2026-12-05 |
 | Gin | Go | Linux, Windows, containers | HTTP API | Go modules | [docs](https://gin-gonic.com/en/docs/) | `references/languages/go/go.md` | G 2026-12-05 |
 | Echo / Chi / Fiber | Go | Linux, Windows, containers | HTTP API | Go modules | [docs](https://echo.labstack.com/docs) | `references/languages/go/go.md` | G 2026-12-05 |
@@ -119,14 +119,14 @@ last corpus check.
 
 | Framework / engine | Language | Platforms | App type | Build / dependency | Docs | Page | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Godot | GDScript/C#/C++ | desktop, mobile, web | 2D/3D game | editor/export templates | [docs](https://docs.godotengine.org/) | `references/application-types/games/engine-catalog.md` | D 2026-12-05 |
-| Unity | C# | desktop, mobile, console, web | 2D/3D game | Unity editor/IL2CPP | [docs](https://docs.unity3d.com/) | `references/application-types/games/engine-catalog.md` | D 2026-12-05 |
+| Godot | GDScript/C#/C++ | desktop, mobile, web | 2D/3D game | editor/export templates | [docs](https://docs.godotengine.org/) | `references/frameworks/godot/godot.md` | D 2026-12-13 |
+| Unity | C# | desktop, mobile, console, web | 2D/3D game | Unity editor/IL2CPP | [docs](https://docs.unity3d.com/) | `references/frameworks/unity/unity.md` | D 2026-12-13 |
 | Unreal Engine | C++/Blueprints | desktop, console, mobile | 3D game | UnrealBuildTool | [docs](https://dev.epicgames.com/documentation/en-us/unreal-engine) | `references/application-types/games/engine-catalog.md` | D 2026-12-05 |
 | Bevy | Rust | desktop, web | ECS game/app | Cargo | [docs](https://bevyengine.org/learn/) | `references/application-types/games/engine-catalog.md` | D 2026-12-05 |
 | Fyrox | Rust | desktop | 2D/3D game | Cargo/editor | [docs](https://fyrox-book.github.io/) | `references/application-types/games/engine-catalog.md` | G 2026-12-05 |
 | Macroquad | Rust | desktop, web | 2D game/prototype | Cargo | [docs](https://macroquad.rs/) | `references/application-types/games/engine-catalog.md` | G 2026-12-05 |
 | raylib | C + bindings | desktop, web, mobile | 2D/3D framework | CMake/Make | [docs](https://www.raylib.com/) | `references/application-types/games/engine-catalog.md` | D 2026-12-05 |
-| SDL2 / SDL3 | C + bindings | desktop, mobile, web | Platform layer | CMake | [docs](https://wiki.libsdl.org/) | `references/application-types/games/engine-catalog.md` | D 2026-12-05 |
+| SDL2 / SDL3 | C + bindings | desktop, mobile, web | Platform layer | CMake | [docs](https://wiki.libsdl.org/) | `references/libraries/cpp/sdl2.md` | D 2026-12-13 |
 | MonoGame | C# | desktop, mobile, console | 2D/3D framework | dotnet/NuGet | [docs](https://docs.monogame.net/) | `references/application-types/games/engine-catalog.md` | G 2026-12-05 |
 | Stride | C# | desktop | 3D engine | dotnet/editor | [docs](https://doc.stride3d.net/) | `references/application-types/games/engine-catalog.md` | G 2026-12-05 |
 | Defold | Lua | desktop, mobile, web | 2D engine | editor/bob | [docs](https://defold.com/manuals/) | `references/application-types/games/engine-catalog.md` | G 2026-12-05 |
@@ -152,15 +152,31 @@ last corpus check.
 | xUnit / NUnit | C#/F# | .NET | Testing | NuGet | [docs](https://xunit.net/) | `references/engineering/testing/testing.md` | G 2026-12-05 |
 | GoogleTest / Catch2 | C++ | all OS | Testing | CMake | [docs](https://google.github.io/googletest/) | `references/engineering/testing/testing.md` | G 2026-12-05 |
 
+## Rust ecosystem: async, serialization and database
+
+| Library | Language | Platforms | App type | Build / dependency | Docs | Page | Status |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Tokio | Rust | all OS | Async runtime | Cargo | [docs](https://tokio.rs/) | `references/libraries/rust/tokio.md` | D 2026-12-13 |
+| Serde | Rust | all OS | Serialization/deserialization | Cargo | [docs](https://serde.rs/) | `references/libraries/rust/serde.md` | D 2026-12-13 |
+| SQLx | Rust | all OS | Async database access | Cargo | [docs](https://docs.rs/sqlx/) | `references/libraries/rust/sqlx.md` | D 2026-12-13 |
+| reqwest | Rust | all OS | HTTP client | Cargo | [docs](https://docs.rs/reqwest/) | `references/libraries/rust/reqwest.md` | D 2026-12-13 |
+
 ## Data access, media and systems libraries
 
 | Library | Language | Platforms | App type | Build / dependency | Docs | Page | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| SQLx / Diesel / SeaORM | Rust | all OS | Database access | Cargo | [docs](https://docs.rs/sqlx/) | `references/languages/rust/rust.md` | G 2026-12-05 |
+| Diesel / SeaORM | Rust | all OS | Database access | Cargo | [docs](https://diesel.rs/) | `references/languages/rust/rust.md` | G 2026-12-05 |
 | Prisma / Drizzle / TypeORM | TS | Node/edge | Database access | npm | [docs](https://www.prisma.io/docs) | `references/application-types/web/backend.md` | G 2026-12-05 |
-| SQLAlchemy / Django ORM | Python | all OS | Database access | pip | [docs](https://docs.sqlalchemy.org/) | `references/application-types/web/backend.md` | G 2026-12-05 |
+| SQLAlchemy | Python | all OS | Database access | pip | [docs](https://docs.sqlalchemy.org/) | `references/libraries/python/sqlalchemy.md` | D 2026-12-13 |
+| Django ORM | Python | all OS | Database access | pip | [docs](https://docs.djangoproject.com/en/stable/topics/db/) | `references/frameworks/django/django.md` | D 2026-12-13 |
 | Hibernate / JPA | Java | JVM | Database access | Maven/Gradle | [docs](https://hibernate.org/orm/documentation/) | `references/libraries/jvm/jvm.md` | G 2026-12-05 |
-| EF Core / Dapper | C# | .NET | Database access | NuGet | [docs](https://learn.microsoft.com/ef/core/) | `references/libraries/dotnet/dotnet.md` | G 2026-12-05 |
+| Pydantic | Python | all OS | Validation/settings | pip | [docs](https://docs.pydantic.dev/) | `references/libraries/python/pydantic.md` | D 2026-12-13 |
+| Zod | TypeScript | browser, Node | Runtime schema validation | npm | [docs](https://zod.dev/) | `references/libraries/javascript/zod.md` | D 2026-12-13 |
+| TanStack Query / React Query | JS/TS | browser, SSR | Server-state cache | npm | [docs](https://tanstack.com/query/latest/docs/framework/react/overview) | `references/libraries/javascript/react-query.md` | D 2026-12-13 |
+| Three.js | JS/TS | browser | 3D rendering | npm | [docs](https://threejs.org/docs/) | `references/libraries/javascript/threejs.md` | D 2026-12-13 |
+| HTTPX | Python | all OS | Async/sync HTTP client | pip | [docs](https://www.python-httpx.org/) | `references/libraries/python/httpx.md` | D 2026-12-13 |
+| EF Core / Dapper | C# | .NET | Database access | NuGet | [docs](https://learn.microsoft.com/ef/core/) | `references/libraries/dotnet/entity-framework-core.md` | D 2026-12-13 |
+| OpenSSL | C + bindings | all OS | TLS and cryptography | CMake/distro | [docs](https://docs.openssl.org/) | `references/libraries/cpp/openssl.md` | D 2026-12-13 |
 | GORM / sqlc | Go | all OS | Database access | Go modules | [docs](https://gorm.io/docs/) | `references/languages/go/go.md` | G 2026-12-05 |
 | Eloquent / ActiveRecord | PHP/Ruby | web | ORM | Composer/Bundler | [docs](https://laravel.com/docs/eloquent) | `references/languages/families/php-ruby.md` | G 2026-12-05 |
 | Ecto | Elixir | BEAM | Database access | mix/Hex | [docs](https://hexdocs.pm/ecto/) | `references/application-types/web/backend.md` | G 2026-12-05 |
@@ -168,9 +184,10 @@ last corpus check.
 | FFmpeg | C + bindings | all OS | Transcode/media | CMake/configure | [docs](https://ffmpeg.org/documentation.html) | `references/application-types/media/media-and-system-applications.md` | G 2026-12-05 |
 | PipeWire | C + bindings | Linux | Audio/video routing | Meson | [docs](https://pipewire.org/) | `references/application-types/media/media-and-system-applications.md` | G 2026-12-05 |
 | libvips / ImageMagick | C + bindings | all OS | Image processing | pkg-config/CMake | [docs](https://www.libvips.org/) | `references/application-types/media/media-and-system-applications.md` | G 2026-12-05 |
-| OpenCV | C++/Python | all OS | Vision/image | CMake/pip | [docs](https://docs.opencv.org/) | `references/application-types/media/media-and-system-applications.md` | G 2026-12-05 |
+| OpenCV | C++/Python | all OS | Vision/image | CMake/pip | [docs](https://docs.opencv.org/) | `references/libraries/cpp/opencv.md` | D 2026-12-13 |
 | libvirt / QEMU/KVM | C/Python | Linux | Virtualization | distro/libvirt | [docs](https://libvirt.org/docs.html) | `references/application-types/media/media-and-system-applications.md` | G 2026-12-05 |
-| pandas | Python | all OS | Data frames/analysis | pip | [docs](https://pandas.pydata.org/docs/) | `references/languages/families/data-scientific.md` | G 2026-12-05 |
+| NumPy | Python | all OS | N-dimensional arrays | pip | [docs](https://numpy.org/doc/stable/) | `references/libraries/python/numpy.md` | D 2026-12-13 |
+| pandas | Python | all OS | Data frames/analysis | pip | [docs](https://pandas.pydata.org/docs/) | `references/libraries/python/pandas.md` | D 2026-12-13 |
 | Polars | Python/Rust | all OS | Columnar data frames | pip/Cargo | [docs](https://docs.pola.rs/) | `references/languages/families/data-scientific.md` | G 2026-12-05 |
 | Apache Arrow | C++/Python/Rust | all OS | Columnar interchange | pip/Cargo/CMake | [docs](https://arrow.apache.org/docs/) | `references/engineering/databases/data-engineering.md` | G 2026-12-05 |
 | Apache Spark | Scala/Python/Java | JVM, cluster | Batch/stream processing | sbt/pip | [docs](https://spark.apache.org/docs/latest/) | `references/engineering/databases/data-engineering.md` | G 2026-12-05 |
@@ -199,5 +216,4 @@ last corpus check.
 5. Prefer a boring framework with a clear failure model over a fashionable one
    whose abstractions you cannot debug.
 
-The page column points to the comparison or deep reference; a status of `G` means
-the framework is covered inside a grouped page, not that it has its own page.
+The page column points to the comparison, implementation guide or deep reference; a status of `G` means the technology is covered inside a grouped page, not that it has its own page. `D` means a dedicated page or a dedicated section in an owning page; the framework pages under `references/frameworks/` are dedicated folders.

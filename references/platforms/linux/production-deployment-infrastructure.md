@@ -19,7 +19,6 @@ related:
   - references/engineering/production/ci-cd-platforms.md
   - references/platforms/linux/production-ci-cd-linux.md
   - references/platforms/linux/production-reliability-recovery.md
-  - labs/linux-deploy-reliability/README.md
 ---
 
 # Linux deployment infrastructure

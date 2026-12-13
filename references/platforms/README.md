@@ -7,7 +7,6 @@ last_verified: 2026-12-13
 confidence: high
 sources: []
 related:
-  - indexes/operating-systems
 ---
 
 # Platforms

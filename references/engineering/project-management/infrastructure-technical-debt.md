@@ -17,8 +17,6 @@ related:
   - references/engineering/method/evidence-model.md
   - references/engineering/testing/booted-vm-testing.md
   - references/engineering/deployment/container-runtime-parity.md
-  - evaluations/phase-8/frozen-suite.json
-  - reports/phase-8-final-report.md
 ---
 
 # Technical debt

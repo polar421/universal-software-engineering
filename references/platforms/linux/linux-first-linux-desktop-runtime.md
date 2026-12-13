@@ -15,7 +15,6 @@ related:
   - references/platforms/linux/desktop-integration.md
   - references/platforms/linux/desktop-frameworks.md
   - references/platforms/linux/linux-first-linux-native-testing.md
-  - labs/linux-platform-contract/README.md
 ---
 
 # The Linux desktop and service runtime

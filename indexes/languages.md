@@ -3,7 +3,7 @@ title: "Language index: capability, toolchain, platform and coverage"
 topic: "indexes/languages"
 scope: "Searchable index from language to primary uses, application types, platforms, runtime/compiler, build tooling, official docs, corpus page and research status"
 status: verified
-last_verified: 2026-12-05
+last_verified: 2026-12-13
 confidence: high
 sources: []
 related:
@@ -28,12 +28,12 @@ section · **C** catalog summary only · date is the last corpus check.
 | C | OS, firmware, libraries, CLI, FFI | Linux, Windows, macOS, embedded | gcc, clang, MSVC | Make, CMake, Meson | [docs](https://en.cppreference.com/w/c) | `references/languages/c/c.md` | D 2026-12-05 |
 | C++ | games, desktop, HPC, services, native libs | Linux, Windows, macOS | gcc, clang, MSVC | CMake, Meson, Bazel | [docs](https://isocpp.org/) | `references/languages/cpp/cpp.md` | D 2026-12-05 |
 | Rust | CLI, services, GUI, embedded, native libs | Linux, Windows, macOS, embedded | rustc, cargo | Cargo | [docs](https://doc.rust-lang.org/) | `references/languages/rust/rust.md` | D 2026-12-05 |
-| Zig | systems, cross-compilation, C interop | Linux, Windows, macOS | zig | build.zig, zig cc | [docs](https://ziglang.org/documentation/) | `references/languages/families/systems-niche.md` | F 2026-12-05 |
+| Zig | systems, cross-compilation, C interop | Linux, Windows, macOS | zig | build.zig, zig cc | [docs](https://ziglang.org/documentation/) | `references/languages/zig/zig.md` | D 2026-12-13 |
 | D | systems, tooling, native apps | Linux, Windows, macOS | dmd, ldc, gdc | dub | [docs](https://dlang.org/) | `references/languages/families/systems-niche.md` | F 2026-12-05 |
 | Odin | games, tools, systems | Linux, Windows, macOS | odin | build driver | [docs](https://odin-lang.org/docs/) | `references/languages/families/systems-niche.md` | F 2026-12-05 |
-| Nim | CLI, services, desktop, systems | Linux, Windows, macOS | nim | nimble | [docs](https://nim-lang.org/documentation.html) | `references/languages/families/systems-niche.md` | F 2026-12-05 |
+| Nim | CLI, services, desktop, systems | Linux, Windows, macOS | nim | nimble | [docs](https://nim-lang.org/documentation.html) | `references/languages/nim/nim.md` | D 2026-12-13 |
 | V | small native apps, tools | Linux, Windows, macOS | v | vpm | [docs](https://docs.vlang.io/) | `references/languages/families/systems-niche.md` | F 2026-12-05 |
-| Crystal | Ruby-like compiled services/CLI | Linux, macOS | crystal | shards | [docs](https://crystal-lang.org/docs/) | `references/languages/families/systems-niche.md` | F 2026-12-05 |
+| Crystal | Ruby-like compiled services/CLI | Linux, macOS | crystal | shards | [docs](https://crystal-lang.org/docs/) | `references/languages/crystal/crystal.md` | D 2026-12-13 |
 | Carbon | C++ migration research | Linux (experimental) | Carbon toolchain | Bazel | [docs](https://docs.carbon-lang.dev/) | `references/languages/families/systems-frontier.md` | F 2026-12-05 |
 | Vale | memory-model research | Linux/macOS (varies) | Vale/LLVM | source build | [docs](https://vale.dev/) | `references/languages/families/systems-frontier.md` | F 2026-12-05 |
 | Jai | game/systems (private beta) | Windows/Linux beta | private | private | [primer](https://github.com/BSVino/JaiPrimer) | `references/languages/families/systems-frontier.md` | F 2026-12-05 |
@@ -50,27 +50,27 @@ section · **C** catalog summary only · date is the last corpus check.
 | ISPC | CPU SIMD kernels | Linux, Windows, macOS | ispc/LLVM | ispc | [docs](https://ispc.github.io/) | `references/languages/families/gpu-and-accelerator.md` | F 2026-12-05 |
 | Ada / SPARK | safety-critical, aerospace, rail | Linux, Windows, embedded | GNAT, gprbuild | GPRbuild | [docs](https://www.adacore.com/documentation) | `references/languages/families/systems-niche.md` | F 2026-12-05 |
 | Fortran | numerical HPC, climate, physics | Linux, Windows, macOS | gfortran, ifx, flang | CMake, Make | [docs](https://fortran-lang.org/) | `references/languages/families/systems-niche.md` | F 2026-12-05 |
-| Assembly | boot, intrinsics, reverse engineering | per-ISA | gas, nasm, llvm-mc | Make/CMake | [docs](https://sourceware.org/binutils/docs/as/) | `references/languages/families/systems-niche.md` | F 2026-12-05 |
+| Assembly | boot, intrinsics, reverse engineering | per-ISA | gas, nasm, llvm-mc | Make/CMake | [docs](https://sourceware.org/binutils/docs/as/) | `references/languages/assembly/assembly.md` | D 2026-12-13 |
 
 ## JVM, .NET and managed platforms
 
 | Language | Primary uses / app types | Platforms | Compiler / runtime | Build / package | Docs | Page | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Java | services, Android, data, desktop | JVM (all OS) | javac, JVM | Gradle, Maven | [docs](https://dev.java/learn/) | `references/libraries/jvm/jvm.md` | D 2026-12-05 |
-| Kotlin | Android, services, multiplatform | JVM, Android, native, JS | kotlinc | Gradle | [docs](https://kotlinlang.org/docs/) | `references/languages/families/java-kotlin.md` | D 2026-12-05 |
-| Scala | data, distributed, FP services | JVM, JS, native | scalac | sbt, Scala CLI, Mill | [docs](https://docs.scala-lang.org/) | `references/languages/families/jvm-scala-groovy.md` | F 2026-12-05 |
+| Java | services, Android, data, desktop | JVM (all OS) | javac, JVM | Gradle, Maven | [docs](https://dev.java/learn/) | `references/languages/java/java.md` | D 2026-12-13 |
+| Kotlin | Android, services, multiplatform | JVM, Android, native, JS | kotlinc | Gradle | [docs](https://kotlinlang.org/docs/) | `references/languages/kotlin/kotlin.md` | D 2026-12-13 |
+| Scala | data, distributed, FP services | JVM, JS, native | scalac | sbt, Scala CLI, Mill | [docs](https://docs.scala-lang.org/) | `references/languages/scala/scala.md` | D 2026-12-13 |
 | Groovy | Gradle, scripting, JVM services | JVM | groovyc | Gradle, Grails | [docs](https://groovy-lang.org/documentation.html) | `references/languages/families/jvm-scala-groovy.md` | F 2026-12-05 |
 | Clojure | data services, REPL-driven apps | JVM, JS, CLR | Clojure runtime | deps.edn, Leiningen | [docs](https://clojure.org/reference/documentation) | `references/languages/families/functional.md` | F 2026-12-05 |
 | JRuby / Jython | Ruby/Python on JVM, Java interop | JVM | JRuby, Jython | Maven/Gradle, gem/pip | [docs](https://www.jruby.org/) | `references/libraries/jvm/jvm.md` | F 2026-12-05 |
 | Frege / Eta | Haskell-like JVM languages | JVM | Frege, Eta | Gradle/Maven | [docs](https://github.com/Frege/frege) | `references/libraries/jvm/jvm.md` | C 2026-12-05 |
-| C# | services, desktop, games, CLI | Linux, Windows, macOS | Roslyn, CLR | dotnet, MSBuild, NuGet | [docs](https://learn.microsoft.com/dotnet/csharp/) | `references/libraries/dotnet/dotnet.md` | D 2026-12-05 |
-| F# | functional .NET, data, services | Linux, Windows, macOS | F# compiler, CLR | dotnet, MSBuild | [docs](https://learn.microsoft.com/dotnet/fsharp/) | `references/libraries/dotnet/dotnet.md` | F 2026-12-05 |
+| C# | services, desktop, games, CLI | Linux, Windows, macOS | Roslyn, CLR | dotnet, MSBuild, NuGet | [docs](https://learn.microsoft.com/dotnet/csharp/) | `references/languages/csharp/csharp-dotnet.md` | D 2026-12-13 |
+| F# | functional .NET, data, services | Linux, Windows, macOS | F# compiler, CLR | dotnet, MSBuild | [docs](https://learn.microsoft.com/dotnet/fsharp/) | `references/languages/fsharp/fsharp.md` | D 2026-12-13 |
 | Visual Basic .NET (VB.NET) | line-of-business .NET | Windows, Linux | VB compiler, CLR | dotnet, MSBuild | [docs](https://learn.microsoft.com/dotnet/visual-basic/) | `references/libraries/dotnet/dotnet.md` | F 2026-12-05 |
 | Visual Basic 6 | legacy Windows desktop/COM | Windows (legacy) | VB6 IDE/runtime | VB6 IDE/MSI | [docs](https://learn.microsoft.com/previous-versions/visualstudio/visual-basic-6/visual-basic-6.0-documentation) | `references/languages/families/legacy-emerging.md` | F 2026-12-05 |
 | C++/CLI | native/managed interop on Windows | Windows | MSVC/CLR | MSBuild | [docs](https://learn.microsoft.com/cpp/dotnet/dotnet-programming-with-cpp-cli-visual-cpp) | `references/libraries/dotnet/dotnet.md` | F 2026-12-05 |
-| PowerShell | automation, Windows/Linux ops | Linux, Windows, macOS | pwsh | PSGallery, modules | [docs](https://learn.microsoft.com/powershell/) | `references/languages/families/scripting.md` | F 2026-12-05 |
+| PowerShell | automation, Windows/Linux ops | Linux, Windows, macOS | pwsh | PSGallery, modules | [docs](https://learn.microsoft.com/powershell/) | `references/languages/powershell/powershell.md` | D 2026-12-13 |
 | Delphi / Object Pascal | Windows/Linux desktop, LOB | Windows, Linux, macOS | Delphi, FPC | MSBuild, Lazarus | [docs](https://docwiki.embarcadero.com/RADStudio/) | `references/languages/families/legacy-emerging.md` | F 2026-12-05 |
-| Swift | Apple apps, server | macOS, iOS, Linux | swiftc | SwiftPM, Xcode | [docs](https://www.swift.org/documentation/) | `references/application-types/mobile/apple.md` | D 2026-12-05 |
+| Swift | Apple apps, server | macOS, iOS, Linux | swiftc | SwiftPM, Xcode | [docs](https://www.swift.org/documentation/) | `references/languages/swift/swift.md` | D 2026-12-13 |
 | Objective-C | Apple legacy, interop | macOS, iOS | clang | Xcode, CocoaPods | [docs](https://developer.apple.com/documentation/objectivec) | `references/languages/families/swift-objective-c.md` | F 2026-12-05 |
 
 ## General application, scripting and automation
@@ -79,14 +79,14 @@ section · **C** catalog summary only · date is the last corpus check.
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | Python | automation, web, data, AI, CLI | Linux, Windows, macOS | CPython, PyPy | uv, pip, poetry | [docs](https://docs.python.org/3/) | `references/languages/python/python.md` | D 2026-12-05 |
 | Go | services, CLI, network daemons | Linux, Windows, macOS | gc | Go modules | [docs](https://go.dev/doc/) | `references/languages/go/go.md` | D 2026-12-05 |
-| Ruby | Rails, scripting, DSLs | Linux, Windows, macOS | MRI, JRuby, TruffleRuby | Bundler, gem | [docs](https://www.ruby-lang.org/en/documentation/) | `references/languages/families/php-ruby.md` | F 2026-12-05 |
-| PHP | web backends, CMS, CLI | Linux, Windows, macOS | PHP-FPM, CLI | Composer | [docs](https://www.php.net/docs.php) | `references/languages/families/php-ruby.md` | F 2026-12-05 |
-| Dart | Flutter, web, server | mobile, web, desktop | Dart VM, AOT | pub, Flutter | [docs](https://dart.dev/guides) | `references/application-types/mobile/mobile.md` | F 2026-12-05 |
-| Lua | embedding, game scripting, Neovim | Linux, Windows, macOS | Lua, LuaJIT | LuaRocks | [docs](https://www.lua.org/docs.html) | `references/languages/families/scripting.md` | F 2026-12-05 |
+| Ruby | Rails, scripting, DSLs | Linux, Windows, macOS | MRI, JRuby, TruffleRuby | Bundler, gem | [docs](https://www.ruby-lang.org/en/documentation/) | `references/languages/ruby/ruby.md` | D 2026-12-13 |
+| PHP | web backends, CMS, CLI | Linux, Windows, macOS | PHP-FPM, CLI | Composer | [docs](https://www.php.net/docs.php) | `references/languages/php/php.md` | D 2026-12-13 |
+| Dart | Flutter, web, server | mobile, web, desktop | Dart VM, AOT | pub, Flutter | [docs](https://dart.dev/guides) | `references/languages/dart/dart.md` | D 2026-12-13 |
+| Lua | embedding, game scripting, Neovim | Linux, Windows, macOS | Lua, LuaJIT | LuaRocks | [docs](https://www.lua.org/docs.html) | `references/languages/lua/lua.md` | D 2026-12-13 |
 | Perl | text processing, ops, legacy | Linux, Windows, macOS | perl | cpanm | [docs](https://perldoc.perl.org/) | `references/languages/families/scripting.md` | F 2026-12-05 |
 | Raku | text, concurrency, Perl successor | Linux, macOS, Windows | Rakudo | zef | [docs](https://docs.raku.org/) | `references/languages/families/scripting.md` | C 2026-12-05 |
 | Tcl | EDA, test automation, embedding | Linux, Windows, macOS | tclsh | teacup | [docs](https://www.tcl.tk/doc/) | `references/languages/families/scripting.md` | F 2026-12-05 |
-| Bash | Linux automation, CI | Linux, macOS, WSL | bash | distro packages | [docs](https://www.gnu.org/software/bash/manual/) | `references/application-types/cli/cli-applications.md` | F 2026-12-05 |
+| Bash | Linux automation, CI | Linux, macOS, WSL | bash | distro packages | [docs](https://www.gnu.org/software/bash/manual/) | `references/languages/bash/bash.md` | D 2026-12-13 |
 | Fish | interactive shell, scripting | Linux, macOS | fish | fisher | [docs](https://fishshell.com/docs/current/) | `references/languages/families/scripting.md` | F 2026-12-05 |
 | Zsh | interactive shell, scripting | Linux, macOS | zsh | distro/plugin managers | [docs](https://zsh.sourceforge.io/Doc/) | `references/languages/families/scripting.md` | F 2026-12-05 |
 | AWK | field/text processing | POSIX systems | gawk, mawk, awk | distro packages | [docs](https://www.gnu.org/software/gawk/manual/) | `references/languages/families/scripting.md` | F 2026-12-05 |
@@ -101,8 +101,8 @@ section · **C** catalog summary only · date is the last corpus check.
 
 | Language | Primary uses / app types | Platforms | Compiler / runtime | Build / package | Docs | Page | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| JavaScript | web, Node, extensions, CLI | browser, Node, Deno, Bun | V8/JSC/SpiderMonkey | npm, pnpm, Vite | [docs](https://developer.mozilla.org/docs/Web/JavaScript) | `references/languages/families/javascript-typescript.md` | D 2026-12-05 |
-| TypeScript | typed web/Node apps, extensions | browser, Node, Bun | tsc, bundlers | npm, Vite | [docs](https://www.typescriptlang.org/docs/) | `references/languages/families/javascript-typescript.md` | D 2026-12-05 |
+| JavaScript | web, Node, extensions, CLI | browser, Node, Deno, Bun | V8/JSC/SpiderMonkey | npm, pnpm, Vite | [docs](https://developer.mozilla.org/docs/Web/JavaScript) | `references/languages/javascript/javascript.md` | D 2026-12-13 |
+| TypeScript | typed web/Node apps, extensions | browser, Node, Bun | tsc, bundlers | npm, Vite | [docs](https://www.typescriptlang.org/docs/) | `references/languages/typescript/typescript.md` | D 2026-12-13 |
 | HTML | documents, web UI | browser | browser parser | validators | [docs](https://developer.mozilla.org/docs/Web/HTML) | `references/languages/families/html-css-wasm.md` | F 2026-12-05 |
 | CSS | web layout/presentation | browser | browser engine | PostCSS, Lightning CSS | [docs](https://developer.mozilla.org/docs/Web/CSS) | `references/languages/families/html-css-wasm.md` | F 2026-12-05 |
 | WebAssembly | portable compiled modules | browser, server, edge | wasm runtimes | wasm-bindgen, Emscripten, WASI SDK | [docs](https://webassembly.org/) | `references/languages/families/html-css-wasm.md` | F 2026-12-05 |
@@ -122,13 +122,13 @@ section · **C** catalog summary only · date is the last corpus check.
 
 | Language | Primary uses / app types | Platforms | Compiler / runtime | Build / package | Docs | Page | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Haskell | compilers, finance, services | Linux, Windows, macOS | GHC | cabal, stack | [docs](https://www.haskell.org/documentation/) | `references/languages/families/functional.md` | F 2026-12-05 |
-| OCaml | compilers, finance, tooling | Linux, Windows, macOS | ocamlopt | opam, dune | [docs](https://ocaml.org/docs/) | `references/languages/families/functional.md` | F 2026-12-05 |
+| Haskell | compilers, finance, services | Linux, Windows, macOS | GHC | cabal, stack | [docs](https://www.haskell.org/documentation/) | `references/languages/haskell/haskell.md` | D 2026-12-13 |
+| OCaml | compilers, finance, tooling | Linux, Windows, macOS | ocamlopt | opam, dune | [docs](https://ocaml.org/docs/) | `references/languages/ocaml/ocaml.md` | D 2026-12-13 |
 | Standard ML | teaching, compilers, verification | Linux, Windows, macOS | MLton, SML/NJ | Make/sml | [docs](https://sml-family.org/) | `references/languages/families/functional.md` | F 2026-12-05 |
 | Common Lisp | symbolic AI, DSLs | Linux, Windows, macOS | SBCL | ASDF, Quicklisp | [docs](https://common-lisp.net/documentation) | `references/languages/families/functional.md` | F 2026-12-05 |
 | Scheme / Racket | teaching, interpreters, DSLs | Linux, Windows, macOS | Guile, Chez, Racket | raco | [docs](https://docs.racket-lang.org/) | `references/languages/families/functional.md` | F 2026-12-05 |
-| Erlang | telecom, messaging, fault tolerance | Linux, Windows, macOS | BEAM | rebar3 | [docs](https://www.erlang.org/docs) | `references/languages/families/functional.md` | F 2026-12-05 |
-| Elixir | Phoenix, realtime, distributed | Linux, Windows, macOS | BEAM | mix, Hex | [docs](https://elixir-lang.org/docs.html) | `references/languages/families/functional.md` | F 2026-12-05 |
+| Erlang | telecom, messaging, fault tolerance | Linux, Windows, macOS | BEAM | rebar3 | [docs](https://www.erlang.org/docs) | `references/languages/erlang/erlang.md` | D 2026-12-13 |
+| Elixir | Phoenix, realtime, distributed | Linux, Windows, macOS | BEAM | mix, Hex | [docs](https://elixir-lang.org/docs.html) | `references/languages/elixir/elixir.md` | D 2026-12-13 |
 | Gleam | typed BEAM/JS services | BEAM, JS | Gleam compiler | gleam, Hex | [docs](https://gleam.run/documentation/) | `references/languages/families/functional.md` | F 2026-12-05 |
 | Roc | functional apps (early) | Linux, macOS | roc | roc | [docs](https://www.roc-lang.org/) | `references/languages/families/functional.md` | F 2026-12-05 |
 | Idris 2 | dependent types, verified code | Linux, macOS | Idris 2 | idris2 | [docs](https://idris2.readthedocs.io/) | `references/languages/families/functional.md` | F 2026-12-05 |
@@ -144,8 +144,8 @@ section · **C** catalog summary only · date is the last corpus check.
 
 | Language | Primary uses / app types | Platforms | Compiler / runtime | Build / package | Docs | Page | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| R | statistics, bioinformatics, reporting | Linux, Windows, macOS | R | renv, CRAN | [docs](https://cran.r-project.org/manuals.html) | `references/languages/families/data-scientific.md` | F 2026-12-05 |
-| Julia | numerical computing, simulation | Linux, Windows, macOS | Julia/JIT | Pkg | [docs](https://docs.julialang.org/) | `references/languages/families/data-scientific.md` | F 2026-12-05 |
+| R | statistics, bioinformatics, reporting | Linux, Windows, macOS | R | renv, CRAN | [docs](https://cran.r-project.org/manuals.html) | `references/languages/r/r.md` | D 2026-12-13 |
+| Julia | numerical computing, simulation | Linux, Windows, macOS | Julia/JIT | Pkg | [docs](https://docs.julialang.org/) | `references/languages/julia/julia.md` | D 2026-12-13 |
 | MATLAB | engineering, control, signal | Linux, Windows, macOS | MATLAB | toolbox/add-ons | [docs](https://www.mathworks.com/help/matlab/) | `references/languages/families/data-scientific.md` | F 2026-12-05 |
 | GNU Octave | MATLAB-compatible analysis | Linux, Windows, macOS | Octave | pkg | [docs](https://docs.octave.org/) | `references/languages/families/data-scientific.md` | F 2026-12-05 |
 | SAS | regulated statistics | Linux, Windows | SAS | SAS libraries | [docs](https://documentation.sas.com/) | `references/languages/families/data-scientific.md` | F 2026-12-05 |
@@ -160,7 +160,7 @@ section · **C** catalog summary only · date is the last corpus check.
 
 | Language | Primary uses / app types | Platforms | Engine / runtime | Tooling | Docs | Page | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| SQL | relational apps, analytics | all databases | database engine | psql, sqlcmd, sqlite3 | [docs](https://www.postgresql.org/docs/) | `references/languages/families/query-languages.md` | F 2026-12-05 |
+| SQL | relational apps, analytics | all databases | database engine | psql, sqlcmd, sqlite3 | [docs](https://www.postgresql.org/docs/) | `references/languages/sql/sql.md` | D 2026-12-13 |
 | PL/pgSQL | PostgreSQL procedures | PostgreSQL | PostgreSQL | psql | [docs](https://www.postgresql.org/docs/current/plpgsql.html) | `references/languages/families/query-languages.md` | F 2026-12-05 |
 | PL/SQL | Oracle procedures | Oracle | Oracle DB | SQL*Plus/SQLcl | [docs](https://docs.oracle.com/en/database/oracle/oracle-database/) | `references/languages/families/query-languages.md` | F 2026-12-05 |
 | T-SQL | SQL Server procedures | SQL Server/Azure SQL | SQL Server | sqlcmd/SSMS | [docs](https://learn.microsoft.com/sql/t-sql/) | `references/languages/families/query-languages.md` | F 2026-12-05 |

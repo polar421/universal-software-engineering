@@ -14,8 +14,6 @@ related:
   - references/engineering/method/repository-analysis.md
   - references/engineering/method/engineering-workflow.md
   - references/engineering/advanced/index.md
-  - evaluations/phase-5/suite.md
-  - labs/README.md
 ---
 
 # Repository engineering layer

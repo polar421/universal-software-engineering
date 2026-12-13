@@ -1,7 +1,7 @@
 ---
 title: "Complete index: every corpus page, category and verification state"
 topic: "skill/index"
-scope: "Hierarchical catalog of the 205-page corpus with category, status, confidence and verification date"
+scope: "Hierarchical catalog of the 289-page corpus with category, status, confidence and verification date"
 status: verified
 last_verified: 2026-12-13
 confidence: high
@@ -20,13 +20,30 @@ Every corpus page, grouped by category and folder. The category pages and catalo
 | Status | Meaning | Pages |
 | --- | --- | --- |
 | verified | Structure, links and executable examples checked | 64 |
-| researched | Written against linked documentation; examples not executed end to end | 141 |
+| researched | Written against linked documentation; examples not executed end to end | 225 |
 | needs-review | Version-sensitive, contested or incomplete | 0 |
 | draft | Named gaps | 0 |
 
-Total corpus pages: **205**. Navigation pages: **7**.
+Total corpus pages: **289**. Navigation pages: **8**.
+
+Batch 1 added 44 pages and batch 2 added 40 pages on 2026-12-13. The gap
+analysis, selected pages and overlap boundaries are in
+[research/gap-analysis-batch-2.md](research/gap-analysis-batch-2.md) and
+[RESEARCH_COVERAGE_MAP.md](RESEARCH_COVERAGE_MAP.md).
 
 ## Languages
+
+### assembly
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/languages/assembly/assembly.md](references/languages/assembly/assembly.md) | x86-64 and AArch64 assembly work: registers, calling conventions, assembler/linker flow, C interop, SIMD, debugging and security boundaries | researched | 2026-12-13 |
+
+### bash
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/languages/bash/bash.md](references/languages/bash/bash.md) | Bash as a command language: quoting and expansion, arrays, exit status, pipelines, traps, strict-mode limits, portability, testing and security | researched | 2026-12-13 |
 
 ### c
 
@@ -38,7 +55,7 @@ Total corpus pages: **205**. Navigation pages: **7**.
 
 | Page | Answers | Status | Checked |
 | --- | --- | --- | --- |
-| [references/languages/catalog/language-catalog.md](references/languages/catalog/language-catalog.md) | Searchable catalog of actively used, niche and legacy languages, with toolchains, corpus coverage and the procedure for adding a language page | researched | 2026-12-04 |
+| [references/languages/catalog/language-catalog.md](references/languages/catalog/language-catalog.md) | Searchable catalog of 214 language, dialect and DSL entries, with toolchains, corpus coverage and the procedure for adding a language page | researched | 2026-12-13 |
 
 ### cpp
 
@@ -47,12 +64,37 @@ Total corpus pages: **205**. Navigation pages: **7**.
 | [references/languages/cpp/advanced-c-cpp.md](references/languages/cpp/advanced-c-cpp.md) | Production C and C++ engineering: object lifetime, allocators, templates, coroutines, atomics, ABI stability, CMake architecture, linking, performance and sanitizer-driven debugging | researched | 2026-12-05 |
 | [references/languages/cpp/cpp.md](references/languages/cpp/cpp.md) | Modern C++ object model, ownership, templates, STL, build systems, ABI, concurrency and cross-platform toolchains | researched | 2026-12-04 |
 
+### crystal
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/languages/crystal/crystal.md](references/languages/crystal/crystal.md) | Crystal application work: type inference, nilability, fibers and channels, C bindings, Shards, testing, packaging and performance | researched | 2026-12-13 |
+
 ### csharp
 
 | Page | Answers | Status | Checked |
 | --- | --- | --- | --- |
 | [references/languages/csharp/advanced-dotnet.md](references/languages/csharp/advanced-dotnet.md) | How the CLR, GC, JIT, async machinery, DI host, interop and publishing models actually behave in production .NET applications | researched | 2026-12-05 |
 | [references/languages/csharp/csharp-dotnet.md](references/languages/csharp/csharp-dotnet.md) | How .NET executes code, how to structure and build C# projects, and how to ship services and desktop apps on Linux and Windows | researched | 2026-12-04 |
+
+### dart
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/languages/dart/dart-vm-and-compiler.md](references/languages/dart/dart-vm-and-compiler.md) | How Dart source becomes Kernel, JIT or AOT code, and how isolates, the collector, snapshots and dart:ffi behave at runtime | researched | 2026-12-13 |
+| [references/languages/dart/dart.md](references/languages/dart/dart.md) | Dart null safety, isolates, async, pub, AOT and JIT builds, Flutter integration and testing | researched | 2026-12-13 |
+
+### elixir
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/languages/elixir/elixir.md](references/languages/elixir/elixir.md) | Elixir processes, supervision, OTP, Mix, Phoenix, releases and observability | researched | 2026-12-13 |
+
+### erlang
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/languages/erlang/erlang.md](references/languages/erlang/erlang.md) | Erlang processes, OTP behaviours, distribution, rebar3, releases and upgrade limits | researched | 2026-12-13 |
 
 ### families
 
@@ -75,11 +117,17 @@ Total corpus pages: **205**. Navigation pages: **7**.
 | [references/languages/families/jvm-scala-groovy.md](references/languages/families/jvm-scala-groovy.md) | When Scala or Groovy is the right JVM language, how their toolchains work, and how to keep their flexibility from becoming a maintenance cost | researched | 2026-12-04 |
 | [references/languages/families/legacy-emerging.md](references/languages/families/legacy-emerging.md) | How to work with long-lived niche languages and judge whether an emerging language is ready | researched | 2026-12-04 |
 | [references/languages/families/php-ruby.md](references/languages/families/php-ruby.md) | How modern PHP and Ruby projects are built, tested, served and deployed on Linux and Windows | researched | 2026-12-04 |
-| [references/languages/families/query-languages.md](references/languages/families/query-languages.md) | Writing correct, portable and injection-safe queries across SQL dialects and graph, document and semantic query languages | researched | 2026-12-05 |
-| [references/languages/families/scripting.md](references/languages/families/scripting.md) | Bash, Fish, Zsh, PowerShell, Lua, Perl, Tcl, AWK and AutoHotkey for automation that has to survive real machines | researched | 2026-12-04 |
+| [references/languages/families/query-languages.md](references/languages/families/query-languages.md) | Cross-engine SQL comparison and graph, document and semantic query languages; the SQL language page owns SQL mechanics | researched | 2026-12-05 |
+| [references/languages/families/scripting.md](references/languages/families/scripting.md) | Comparison of shell and scripting languages for automation; the Bash page owns Bash language mechanics | researched | 2026-12-04 |
 | [references/languages/families/swift-objective-c.md](references/languages/families/swift-objective-c.md) | Swift toolchain, language model, Apple UI frameworks, Objective-C interop and app distribution | researched | 2026-12-04 |
 | [references/languages/families/systems-frontier.md](references/languages/families/systems-frontier.md) | How the newer and research systems languages differ from C, C++, Rust and Zig, what their toolchains actually provide, and when they are safe to use | researched | 2026-12-05 |
 | [references/languages/families/systems-niche.md](references/languages/families/systems-niche.md) | Zig, D, Odin, Nim, V, Crystal, Carbon, Ada/SPARK, modern Fortran and assembly: fit, toolchain and production readiness | researched | 2026-12-04 |
+
+### fsharp
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/languages/fsharp/fsharp.md](references/languages/fsharp/fsharp.md) | F# records, discriminated unions, async and task code, type providers, ASP.NET Core services and .NET tooling | researched | 2026-12-13 |
 
 ### go
 
@@ -88,12 +136,89 @@ Total corpus pages: **205**. Navigation pages: **7**.
 | [references/languages/go/advanced-go.md](references/languages/go/advanced-go.md) | Go runtime internals and production engineering: GMP scheduling, goroutine lifetime, channels, GC, interfaces, profiling, network services and cross-compilation | researched | 2026-12-05 |
 | [references/languages/go/go.md](references/languages/go/go.md) | Go toolchain, modules, goroutines, channels, context, testing, profiling, cgo and cross-compilation | researched | 2026-12-04 |
 
+### haskell
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/languages/haskell/haskell.md](references/languages/haskell/haskell.md) | How Haskell's purity, laziness, type classes, monads and GHC toolchain change application design and production operations | researched | 2026-12-13 |
+
+### java
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/languages/java/java.md](references/languages/java/java.md) | Java toolchain, generics and exceptions, virtual threads, JVM deployment, testing and native interop | researched | 2026-12-13 |
+
+### javascript
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/languages/javascript/javascript.md](references/languages/javascript/javascript.md) | JavaScript event loop, modules, prototypes, async control flow, browser and server runtime targets, supply chain and testing | researched | 2026-12-13 |
+
+### julia
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/languages/julia/julia-compiler-and-runtime.md](references/languages/julia/julia-compiler-and-runtime.md) | How Julia lowers and specializes methods, infers types, emits LLVM, caches precompiled code and manages memory and tasks | researched | 2026-12-13 |
+| [references/languages/julia/julia.md](references/languages/julia/julia.md) | Julia multiple dispatch, type system, arrays, Project.toml, JIT, profiling and deployment | researched | 2026-12-13 |
+
+### kotlin
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/languages/kotlin/kotlin-compiler-and-ir.md](references/languages/kotlin/kotlin-compiler-and-ir.md) | How the Kotlin compiler analyses source with FIR, lowers it through IR, handles value classes and multiplatform actualisation, and targets JVM, JS, Wasm and Native | researched | 2026-12-13 |
+| [references/languages/kotlin/kotlin.md](references/languages/kotlin/kotlin.md) | Kotlin null safety, coroutines and Flow, KMP boundaries, Gradle, Android and server practice, and testing | researched | 2026-12-13 |
+
+### lua
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/languages/lua/lua-vm-and-gc.md](references/languages/lua/lua-vm-and-gc.md) | How the Lua 5.4 register VM, value representation, garbage collector, coroutines and C API behave, and how LuaJIT differs | researched | 2026-12-13 |
+| [references/languages/lua/lua.md](references/languages/lua/lua.md) | Lua tables and metatables, C API embedding, LuaJIT, sandboxing and game or tool integration | researched | 2026-12-13 |
+
+### nim
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/languages/nim/nim.md](references/languages/nim/nim.md) | Nim application and systems work: ARC/ORC memory, macros, C interop, nimble, cross-compilation, testing and security | researched | 2026-12-13 |
+
+### ocaml
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/languages/ocaml/ocaml.md](references/languages/ocaml/ocaml.md) | OCaml module design, variants, effects, opam/dune workflow, C interop and production application practice | researched | 2026-12-13 |
+
+### php
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/languages/php/php-engine-and-opcache.md](references/languages/php/php-engine-and-opcache.md) | How PHP compiles to Zend opcodes, executes in the Zend VM, caches bytecode in OPcache, uses FPM workers and JIT, and keeps extensions and shared memory safe | researched | 2026-12-13 |
+| [references/languages/php/php.md](references/languages/php/php.md) | PHP request lifecycle, Composer and PSR standards, PHP-FPM, Laravel and Symfony structure, security, testing and deployment | researched | 2026-12-13 |
+
+### powershell
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/languages/powershell/powershell.md](references/languages/powershell/powershell.md) | PowerShell 7 automation: object pipeline, cmdlets, modules, remoting, DSC boundaries, security, testing and performance | researched | 2026-12-13 |
+
 ### python
 
 | Page | Answers | Status | Checked |
 | --- | --- | --- | --- |
 | [references/languages/python/advanced-python.md](references/languages/python/advanced-python.md) | How CPython executes, allocates and runs concurrently, and how to design extensions, profiling and packaging for production | researched | 2026-12-05 |
 | [references/languages/python/python.md](references/languages/python/python.md) | How Python projects are structured, packaged, typed and shipped, and where the interpreter model changes the design | researched | 2026-12-04 |
+
+### r
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/languages/r/r.md](references/languages/r/r.md) | R vector and data-frame semantics, S3 classes, factors, CRAN/renv reproducibility, Rcpp, Shiny and performance | researched | 2026-12-13 |
+
+### ruby
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/languages/ruby/ruby-vm-and-gc.md](references/languages/ruby/ruby-vm-and-gc.md) | How CRuby compiles and executes YARV bytecode, manages objects and garbage collection, schedules threads and fibers, and keeps C extensions safe | researched | 2026-12-13 |
+| [references/languages/ruby/ruby.md](references/languages/ruby/ruby.md) | Ruby object model, Bundler, Rails structure, concurrency, native extensions, packaging and deployment | researched | 2026-12-13 |
 
 ### rust
 
@@ -104,19 +229,197 @@ Total corpus pages: **205**. Navigation pages: **7**.
 | [references/languages/rust/rust-gui.md](references/languages/rust/rust-gui.md) | How to choose a Rust desktop UI stack, with working examples, platform behaviour, packaging and accessibility trade-offs | researched | 2026-12-05 |
 | [references/languages/rust/rust.md](references/languages/rust/rust.md) | How to set up, structure, build, test and ship Rust on Linux and Windows without fighting the language model | researched | 2026-12-04 |
 
+### scala
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/languages/scala/scala-compiler-and-tasty.md](references/languages/scala/scala-compiler-and-tasty.md) | How Scala 3 compiles source through typer and erasure, why TASTy exists, and how inline, macros, plugins and incremental builds behave | researched | 2026-12-13 |
+| [references/languages/scala/scala.md](references/languages/scala/scala.md) | Scala type system, givens, collections, sbt, JVM interop, Scala.js and Scala Native, and testing | researched | 2026-12-13 |
+
+### sql
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/languages/sql/sql.md](references/languages/sql/sql.md) | SQL as an application data language: types and NULL, constraints, joins and windows, isolation, migrations, dialect boundaries, testing and plan reading | researched | 2026-12-13 |
+
+### swift
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/languages/swift/swift-runtime-and-abi.md](references/languages/swift/swift-runtime-and-abi.md) | How Swift lowers source to SIL and native code, represents values and protocols, manages ARC, and preserves binary interfaces across compiler and module boundaries | researched | 2026-12-13 |
+| [references/languages/swift/swift.md](references/languages/swift/swift.md) | Swift ARC and optionals, structured concurrency, SwiftPM, Apple packaging and C interop | researched | 2026-12-13 |
+
+### typescript
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/languages/typescript/typescript.md](references/languages/typescript/typescript.md) | TypeScript structural typing, narrowing, generics, strict configuration, emit and runtime boundaries, declaration files and testing | researched | 2026-12-13 |
+
+### zig
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/languages/zig/zig.md](references/languages/zig/zig.md) | Zig comptime, explicit allocators, error unions, build.zig, C interop, cross-compilation and testing | researched | 2026-12-13 |
+
+## Frameworks
+
+### angular
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/frameworks/angular/angular.md](references/frameworks/angular/angular.md) | How Angular applications are structured and delivered: components, signals, dependency injection, routing, forms, SSR, testing, security and build constraints | researched | 2026-12-13 |
+
+### aspnet-core
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/frameworks/aspnet-core/aspnet-core.md](references/frameworks/aspnet-core/aspnet-core.md) | How ASP.NET Core applications are composed and operated: generic host, middleware order, dependency injection, APIs, data access, authentication, testing and publishing | researched | 2026-12-13 |
+
+### axum
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/frameworks/axum/axum.md](references/frameworks/axum/axum.md) | How Axum composes routes, extractors, state, errors and Tower middleware on Tokio, and how to test and operate the resulting service | researched | 2026-12-13 |
+
+### django
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/frameworks/django/django.md](references/frameworks/django/django.md) | How Django's request lifecycle, ORM, migration graph, auth and admin behave in production, and where async, security and deployment boundaries must be explicit | researched | 2026-12-13 |
+
+### electron
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/frameworks/electron/electron.md](references/frameworks/electron/electron.md) | How Electron splits a desktop application into main, renderer and preload contexts, and how to design IPC, lifecycle, security, testing and packaging around that boundary | researched | 2026-12-13 |
+
+### fastapi
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/frameworks/fastapi/fastapi.md](references/frameworks/fastapi/fastapi.md) | How FastAPI request handling, dependency injection, Pydantic contracts, async boundaries, security, testing and deployment fit together | researched | 2026-12-13 |
+
+### flutter
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/frameworks/flutter/flutter.md](references/frameworks/flutter/flutter.md) | How Flutter builds and updates a widget tree, where application state belongs, how isolates and platform channels work, and how to test and ship mobile and desktop targets | researched | 2026-12-13 |
+
+### godot
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/frameworks/godot/godot.md](references/frameworks/godot/godot.md) | How Godot 4 structures a game through scenes, nodes, resources and signals, and how to handle physics, multiplayer, testing, performance and export | researched | 2026-12-13 |
+
+### laravel
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/frameworks/laravel/laravel.md](references/frameworks/laravel/laravel.md) | How Laravel applications are composed and operated: request lifecycle, service container, Eloquent, migrations, queues, events, authentication, testing, security and Octane | researched | 2026-12-13 |
+
+### nestjs
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/frameworks/nestjs/nestjs.md](references/frameworks/nestjs/nestjs.md) | How NestJS applications are composed: modules, dependency injection, controllers, guards, interceptors, pipes, data access, microservices, testing and deployment | researched | 2026-12-13 |
+
+### nextjs
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/frameworks/nextjs/nextjs.md](references/frameworks/nextjs/nextjs.md) | How Next.js App Router rendering, server and client components, caching, deployment and security interact in production applications | researched | 2026-12-13 |
+
+### qt
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/frameworks/qt/qt.md](references/frameworks/qt/qt.md) | How Qt 6 combines QObject ownership, signals and slots, model/view, QML, threads and CMake deployment into maintainable desktop applications | researched | 2026-12-13 |
+
+### react
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/frameworks/react/react.md](references/frameworks/react/react.md) | How to structure React applications around rendering, state ownership, data fetching, server/client boundaries, testing and measured performance | researched | 2026-12-13 |
+
+### spring-boot
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/frameworks/spring-boot/spring-boot.md](references/frameworks/spring-boot/spring-boot.md) | How Spring Boot wires an application context, auto-configures infrastructure, handles web and data work, and exposes a production surface that can be secured and tested | researched | 2026-12-13 |
+
+### svelte
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/frameworks/svelte/svelte.md](references/frameworks/svelte/svelte.md) | How Svelte's compiler model, runes, SvelteKit routing and load functions, server rendering and adapters affect application design | researched | 2026-12-13 |
+
+### tauri
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/frameworks/tauri/tauri.md](references/frameworks/tauri/tauri.md) | How Tauri splits a desktop application between a Rust host and a system webview, and how to design IPC, capabilities, builds, updates and security around that boundary | researched | 2026-12-13 |
+
+### unity
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/frameworks/unity/unity.md](references/frameworks/unity/unity.md) | How Unity structures a game through GameObjects, components, scenes and ScriptableObjects, and how to handle lifecycle, Addressables, Jobs/Burst, netcode, testing and player builds | researched | 2026-12-13 |
+
+### vue
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/frameworks/vue/vue.md](references/frameworks/vue/vue.md) | How Vue reactivity, single-file components, state, routing, server rendering and testing fit together in a maintainable application | researched | 2026-12-13 |
+
 ## Libraries
+
+### cpp
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/libraries/cpp/opencv.md](references/libraries/cpp/opencv.md) | How OpenCV's Mat model, image and video pipelines, DNN module, threading, builds and deployment fit production computer-vision applications | researched | 2026-12-13 |
+| [references/libraries/cpp/openssl.md](references/libraries/cpp/openssl.md) | How to use OpenSSL 3.x libssl and libcrypto safely: context ownership, certificate and hostname verification, error handling, providers, testing and performance | researched | 2026-12-13 |
+| [references/libraries/cpp/sdl2.md](references/libraries/cpp/sdl2.md) | How to use SDL2 as a portable window, input, audio and platform layer, and how to handle its main-thread, subsystem and resource rules | researched | 2026-12-13 |
 
 ### dotnet
 
 | Page | Answers | Status | Checked |
 | --- | --- | --- | --- |
 | [references/libraries/dotnet/dotnet.md](references/libraries/dotnet/dotnet.md) | How the .NET platform fits together across C#, F#, VB.NET, C++/CLI and PowerShell, and how to choose, build, test and ship an application | researched | 2026-12-05 |
+| [references/libraries/dotnet/entity-framework-core.md](references/libraries/dotnet/entity-framework-core.md) | How EF Core maps .NET objects to relational data: DbContext lifetime, tracking, LINQ translation, transactions, concurrency, migrations and testing | researched | 2026-12-13 |
+
+### javascript
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/libraries/javascript/react-query.md](references/libraries/javascript/react-query.md) | How to model server state with TanStack Query: query keys, freshness, invalidation, mutations, optimistic updates, SSR and tests | researched | 2026-12-13 |
+| [references/libraries/javascript/threejs.md](references/libraries/javascript/threejs.md) | How to structure a Three.js application: scene graph, renderer, materials, assets, animation, performance, testing and explicit GPU resource disposal | researched | 2026-12-13 |
+| [references/libraries/javascript/zod.md](references/libraries/javascript/zod.md) | How Zod validates untrusted TypeScript data, infers static types, composes schemas, reports errors and stays separate from domain and transport models | researched | 2026-12-13 |
 
 ### jvm
 
 | Page | Answers | Status | Checked |
 | --- | --- | --- | --- |
 | [references/libraries/jvm/jvm.md](references/libraries/jvm/jvm.md) | How the JVM executes code, how Java, Kotlin, Scala, Groovy and other JVM languages differ, and how to build, diagnose, package and deploy JVM applications | researched | 2026-12-05 |
+
+### python
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/libraries/python/httpx.md](references/libraries/python/httpx.md) | How to use HTTPX clients safely: connection pools, timeouts, redirects, streaming, TLS, retries, ASGI testing and outbound request security | researched | 2026-12-13 |
+| [references/libraries/python/numpy.md](references/libraries/python/numpy.md) | How NumPy represents dense numeric data, when to use it, and how to avoid silent copies, dtype errors, memory blowups and unreliable performance claims | researched | 2026-12-13 |
+| [references/libraries/python/pandas.md](references/libraries/python/pandas.md) | How Pandas represents labelled tabular data, how index alignment and dtype choices change results, and how to build testable, memory-aware data workflows | researched | 2026-12-13 |
+| [references/libraries/python/pydantic.md](references/libraries/python/pydantic.md) | How Pydantic models validate untrusted data, define settings, serialise outputs and stay separate from domain and persistence models | researched | 2026-12-13 |
+| [references/libraries/python/sqlalchemy.md](references/libraries/python/sqlalchemy.md) | How SQLAlchemy Core and ORM manage connections, sessions, identity, transactions, loading strategies and async database access | researched | 2026-12-13 |
+
+### rust
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/libraries/rust/reqwest.md](references/libraries/rust/reqwest.md) | How to use reqwest for bounded HTTP calls: client reuse, connection pools, timeouts, redirects, TLS, streaming, errors and test servers | researched | 2026-12-13 |
+| [references/libraries/rust/serde.md](references/libraries/rust/serde.md) | How Serde's data model and derive macros map Rust types to wire formats, and how to handle attributes, zero-copy borrowing, errors and schema change without silent corruption | researched | 2026-12-13 |
+| [references/libraries/rust/sqlx.md](references/libraries/rust/sqlx.md) | How to use SQLx for checked SQL, connection pooling, transactions, migrations, async boundaries, offline builds and production failure handling | researched | 2026-12-13 |
+| [references/libraries/rust/tokio.md](references/libraries/rust/tokio.md) | How Tokio schedules tasks, moves blocking work, carries messages, cancels futures and shuts a service down without losing or duplicating work | researched | 2026-12-13 |
 
 ## Platforms
 
@@ -199,6 +502,12 @@ Total corpus pages: **205**. Navigation pages: **7**.
 
 ## Application types
 
+### automation
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/application-types/automation/automation-tools.md](references/application-types/automation/automation-tools.md) | How to design scheduled and event-driven automation with explicit run state, idempotency, secrets, observability and recoverable failure | researched | 2026-12-13 |
+
 ### backend-services
 
 | Page | Answers | Status | Checked |
@@ -210,7 +519,7 @@ Total corpus pages: **205**. Navigation pages: **7**.
 
 | Page | Answers | Status | Checked |
 | --- | --- | --- | --- |
-| [references/application-types/catalog/application-catalog.md](references/application-types/catalog/application-catalog.md) | How each major application category differs in runtime surface, lifecycle, architecture, platform APIs, packaging and testing, with a decision matrix into the deep references | researched | 2026-12-05 |
+| [references/application-types/catalog/application-catalog.md](references/application-types/catalog/application-catalog.md) | How each major application category differs in runtime surface, lifecycle, architecture, platform APIs, packaging and testing, with a decision matrix into the deep references | researched | 2026-12-13 |
 
 ### cli
 
@@ -218,11 +527,47 @@ Total corpus pages: **205**. Navigation pages: **7**.
 | --- | --- | --- | --- |
 | [references/application-types/cli/cli-applications.md](references/application-types/cli/cli-applications.md) | How to design, implement, test, package and distribute command-line tools that behave correctly in scripts, terminals and CI | researched | 2026-12-05 |
 
+### communication
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/application-types/communication/communication-applications.md](references/application-types/communication/communication-applications.md) | How to design chat, email, presence, push, voice/video and federated communication products with explicit delivery, ordering, identity and abuse boundaries | researched | 2026-12-13 |
+
+### database-applications
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/application-types/database-applications/database-applications.md](references/application-types/database-applications/database-applications.md) | How to design a database client application around metadata, streaming results, explicit transactions, credential safety and honest testing | researched | 2026-12-13 |
+
 ### desktop
 
 | Page | Answers | Status | Checked |
 | --- | --- | --- | --- |
 | [references/application-types/desktop/advanced-desktop.md](references/application-types/desktop/advanced-desktop.md) | How to structure a long-lived desktop application across GTK, Qt, Rust-native, webview, .NET and Flutter toolkits: windows, state, background work, settings, capabilities, packaging and update paths | researched | 2026-12-05 |
+
+### developer-tools
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/application-types/developer-tools/developer-tools.md](references/application-types/developer-tools/developer-tools.md) | How to build developer tools around LSP, DAP, editor extensions, indexing, sandboxing, packaging and testing | researched | 2026-12-13 |
+
+### discord
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/application-types/discord/discord-clients-and-plugins.md](references/application-types/discord/discord-clients-and-plugins.md) | How to build official Discord bots, apps and plugin architectures with the Gateway, OAuth2, slash commands, rate limits, sandboxing and platform policy boundaries | researched | 2026-12-13 |
+
+### embedded
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/application-types/embedded/embedded-applications.md](references/application-types/embedded/embedded-applications.md) | How to structure embedded application firmware across bare metal and RTOS targets, with hardware abstraction, task design, watchdog, power, secure update and on-target verification | researched | 2026-12-13 |
+
+### game-mods
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/application-types/game-mods/game-mods.md](references/application-types/game-mods/game-mods.md) | How to design and ship game mods with official modding APIs, loaders, content pipelines, scripting sandboxes, version compatibility and anti-cheat boundaries | researched | 2026-12-13 |
 
 ### games
 
@@ -232,6 +577,12 @@ Total corpus pages: **205**. Navigation pages: **7**.
 | [references/application-types/games/engine-catalog.md](references/application-types/games/engine-catalog.md) | Practical comparison of Godot, Unity, Unreal, Bevy, Fyrox, Macroquad, raylib, SDL, MonoGame, Stride, Defold, GameMaker, LibGDX and Cocos for real projects | researched | 2026-12-05 |
 | [references/application-types/games/game-development.md](references/application-types/games/game-development.md) | Frame loops, game architecture, physics, assets, netcode, engine choice and platform packaging for real-time games | researched | 2026-12-04 |
 | [references/application-types/games/graphics-apis.md](references/application-types/games/graphics-apis.md) | GPU pipeline model, API selection, shaders, synchronisation, presentation and graphics debugging | researched | 2026-12-04 |
+
+### graphql
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/application-types/graphql/graphql-services.md](references/application-types/graphql/graphql-services.md) | How to design and operate a GraphQL service with a stable schema, bounded query cost, resolver-level authorization and testable contracts | researched | 2026-12-13 |
 
 ### media
 
@@ -256,15 +607,22 @@ Total corpus pages: **205**. Navigation pages: **7**.
 | [references/application-types/plugins/advanced-plugins.md](references/application-types/plugins/advanced-plugins.md) | How to design, implement, secure, version and operate plugin systems across native, .NET, WebAssembly and script hosts | researched | 2026-12-05 |
 | [references/application-types/plugins/browser-extensions-and-plugins.md](references/application-types/plugins/browser-extensions-and-plugins.md) | How to design, secure, test and distribute browser extensions, editor extensions, native messaging hosts and in-application plugin systems | researched | 2026-12-05 |
 
+### synchronization
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/application-types/synchronization/synchronization-tools.md](references/application-types/synchronization/synchronization-tools.md) | How to design file synchronization, backup and restore products with explicit change detection, chunking, conflict policy, encryption and resumable transfer | researched | 2026-12-13 |
+
 ### web
 
 | Page | Answers | Status | Checked |
 | --- | --- | --- | --- |
-| [references/application-types/web/advanced-web.md](references/application-types/web/advanced-web.md) | How to design, secure, test and operate a complete web application across frontend, backend, data and deployment boundaries | researched | 2026-12-05 |
+| [references/application-types/web/advanced-web.md](references/application-types/web/advanced-web.md) | How to design, secure, test and operate a complete web application across frontend, backend, data and deployment boundaries | researched | 2026-12-13 |
 | [references/application-types/web/backend.md](references/application-types/web/backend.md) | How to structure, secure, operate and deploy the server side of a web application across major ecosystems | researched | 2026-12-04 |
 | [references/application-types/web/component-languages.md](references/application-types/web/component-languages.md) | How JSX/TSX, Vue SFC, Svelte, Astro, MDX, AssemblyScript, WGSL and compile-to-JavaScript languages are compiled, typed, tested and integrated into a web build | researched | 2026-12-05 |
 | [references/application-types/web/frameworks.md](references/application-types/web/frameworks.md) | How the major frontend and full-stack frameworks differ, and which one fits a given product constraint | researched | 2026-12-04 |
 | [references/application-types/web/frontend.md](references/application-types/web/frontend.md) | How browsers render, how to structure frontend code, and how to make interfaces fast, accessible and secure | researched | 2026-12-04 |
+| [references/application-types/web/real-time-web-applications.md](references/application-types/web/real-time-web-applications.md) | How to design live web features with WebSocket or server-sent events: connection lifecycle, subscriptions, presence, fan-out, backpressure, resume and live operations | researched | 2026-12-13 |
 
 ## Engineering
 
@@ -281,12 +639,19 @@ Total corpus pages: **205**. Navigation pages: **7**.
 | [references/engineering/ai/agentic-ai-systems.md](references/engineering/ai/agentic-ai-systems.md) | Engineering local and hosted AI systems that call tools, retrieve evidence, persist state, coordinate workers and survive adversarial input, with honest measurement of model and application capability | verified | 2026-12-07 |
 | [references/engineering/ai/ml-and-inference.md](references/engineering/ai/ml-and-inference.md) | Evaluation, training, acceleration, model export, serving and on-device inference for real applications | researched | 2026-12-04 |
 
+### algorithms
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/engineering/algorithms/algorithms-and-data-structures.md](references/engineering/algorithms/algorithms-and-data-structures.md) | How to choose data structures and algorithms from operation mix, memory layout and measured workload instead of asymptotic notation alone | researched | 2026-12-13 |
+
 ### architecture
 
 | Page | Answers | Status | Checked |
 | --- | --- | --- | --- |
 | [references/engineering/architecture/advanced-architecture.md](references/engineering/architecture/advanced-architecture.md) | How 22 application architectures work, when they are justified, what they cost, and how to migrate between them without a rewrite | researched | 2026-12-05 |
 | [references/engineering/architecture/advanced-modernization.md](references/engineering/architecture/advanced-modernization.md) | How to upgrade frameworks, migrate languages and replace UI or data layers in existing applications without losing behaviour, with parity evidence and rollback | researched | 2026-12-05 |
+| [references/engineering/architecture/application-lifecycle.md](references/engineering/architecture/application-lifecycle.md) | How to design one lifecycle model across desktop, mobile, web and service applications: startup, readiness, suspension, shutdown, update and crash recovery | researched | 2026-12-13 |
 
 ### autonomy
 
@@ -302,6 +667,18 @@ Total corpus pages: **205**. Navigation pages: **7**.
 | [references/engineering/autonomy/review-and-self-correction.md](references/engineering/autonomy/review-and-self-correction.md) | How to review an agent's own change for correctness, security, maintainability, performance, compatibility and test quality, classify findings and verify corrections | verified | 2026-12-06 |
 | [references/engineering/autonomy/testing-engineering.md](references/engineering/autonomy/testing-engineering.md) | How to select unit, integration, end-to-end, property, mutation, fuzz, contract and performance tests, and how to state what each test does and does not prove | verified | 2026-12-06 |
 | [references/engineering/autonomy/validation-and-generalization.md](references/engineering/autonomy/validation-and-generalization.md) | Clean-context evaluation, blind task authoring, multi-language implementation evidence, repository generalization, advanced debugging and testing, delivery proof and the limits of each claim | verified | 2026-12-06 |
+
+### cloud
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/engineering/cloud/cloud-architecture.md](references/engineering/cloud/cloud-architecture.md) | How to choose cloud workload shapes and design identity, network, data, resilience, cost controls and migration paths without treating a provider catalogue as architecture | researched | 2026-12-13 |
+
+### cryptography
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/engineering/cryptography/cryptography-engineering.md](references/engineering/cryptography/cryptography-engineering.md) | How to select vetted cryptographic primitives and manage keys, nonces, protocols and migrations without inventing cryptography | researched | 2026-12-13 |
 
 ### databases
 
@@ -336,6 +713,8 @@ Total corpus pages: **205**. Navigation pages: **7**.
 | Page | Answers | Status | Checked |
 | --- | --- | --- | --- |
 | [references/engineering/design/accessibility-i18n.md](references/engineering/design/accessibility-i18n.md) | WCAG 2.2 conformance, keyboard and screen-reader support, desktop accessibility APIs, ICU messages, bidi, locale data and translation workflow | researched | 2026-12-04 |
+| [references/engineering/design/application-configuration-and-secrets.md](references/engineering/design/application-configuration-and-secrets.md) | How to design validated application configuration and a secret lifecycle across desktop, web, service and container deployments, including precedence, reload, keyrings and rotation | researched | 2026-12-13 |
+| [references/engineering/design/application-state-management.md](references/engineering/design/application-state-management.md) | How to decide where application state lives, which copy is authoritative, when it is persisted, and how UI, domain, server and local state stay consistent across app types | researched | 2026-12-13 |
 | [references/engineering/design/ui-ux.md](references/engineering/design/ui-ux.md) | Interface architecture, visual systems, states, theming, HiDPI and adapting one product across desktop platforms | researched | 2026-12-04 |
 
 ### method
@@ -372,6 +751,7 @@ Total corpus pages: **205**. Navigation pages: **7**.
 | Page | Answers | Status | Checked |
 | --- | --- | --- | --- |
 | [references/engineering/performance/advanced-performance.md](references/engineering/performance/advanced-performance.md) | How to measure, diagnose and improve CPU, memory, GPU, I/O, startup, battery and build performance without trading away correctness or quality | researched | 2026-12-05 |
+| [references/engineering/performance/application-caching.md](references/engineering/performance/application-caching.md) | How to design cache layers across browser, CDN, service, process and local storage: keys, scope, freshness, invalidation, stampede control and security | researched | 2026-12-13 |
 | [references/engineering/performance/performance.md](references/engineering/performance/performance.md) | How to profile CPU, memory, GPU, I/O and startup time on Linux and Windows, and how to prove an optimisation worked | researched | 2026-12-04 |
 
 ### production
@@ -435,6 +815,12 @@ Total corpus pages: **205**. Navigation pages: **7**.
 | [references/engineering/repository/technical-debt.md](references/engineering/repository/technical-debt.md) | How to inventory, score, prioritise and fund technical debt as a portfolio, with evidence-based interest, capacity budgets, a three-horizon roadmap and honest exit criteria | researched | 2026-12-05 |
 | [references/engineering/repository/testing-architecture.md](references/engineering/repository/testing-architecture.md) | Design a test portfolio around repository risk, make regression evidence reproducible, govern flaky tests, and report separate evidence classes instead of a single green badge | researched | 2026-12-05 |
 
+### reverse-engineering
+
+| Page | Answers | Status | Checked |
+| --- | --- | --- | --- |
+| [references/engineering/reverse-engineering/reverse-engineering.md](references/engineering/reverse-engineering/reverse-engineering.md) | How to inspect binaries lawfully and reproducibly for interoperability, maintenance and defensive analysis, while separating observation from inference | researched | 2026-12-13 |
+
 ### security
 
 | Page | Answers | Status | Checked |
@@ -465,13 +851,3 @@ Total corpus pages: **205**. Navigation pages: **7**.
 | [references/engineering/tooling/compilers-and-linking.md](references/engineering/tooling/compilers-and-linking.md) | Compilation stages, object formats, static and dynamic linking, LTO/PGO, debug info and link errors | researched | 2026-12-04 |
 | [references/engineering/tooling/editors-and-toolchains.md](references/engineering/tooling/editors-and-toolchains.md) | Configuring VS Code, Visual Studio, JetBrains, Neovim and Qt Creator with working LSP, DAP and build integration | researched | 2026-12-04 |
 | [references/engineering/tooling/runtimes-and-compilers.md](references/engineering/tooling/runtimes-and-compilers.md) | How to identify, install and integrate the compiler or runtime behind a language, including JavaScript runtimes, JVM/CLR, Python implementations, native compilers and language tooling | researched | 2026-12-05 |
-
-## Navigation pages
-
-- [Libraries](references/libraries/README.md) — two platform collections; one catalog.
-- [Platforms](references/platforms/README.md) — seven platform folders.
-- [Linux folder index](references/platforms/linux/README.md)
-- [Windows folder index](references/platforms/windows/README.md)
-- [Top-level references map](references/README.md)
-- [Application types](references/application-types/README.md) — 9 categories.
-- [Engineering](references/engineering/README.md) — 19 disciplines.

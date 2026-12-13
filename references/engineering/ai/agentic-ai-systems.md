@@ -15,9 +15,6 @@ related:
   - references/application-types/backend-services/apis-and-networking.md
   - references/engineering/security/quality-security.md
   - references/engineering/autonomy/index.md
-  - evaluations/phase-14/tasks.json
-  - reports/phase-14-final-report.md
-  - labs/local-llm-inference/README.md
 ---
 
 # Agentic AI systems

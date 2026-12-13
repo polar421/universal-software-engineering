@@ -17,7 +17,6 @@ related:
   - references/application-types/backend-services/distributed-systems.md
   - references/engineering/debugging/advanced-debugging.md
   - references/engineering/security/quality-security.md
-  - labs/observability/README.md
 ---
 
 # Observability and reliability

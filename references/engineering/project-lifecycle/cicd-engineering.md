@@ -10,8 +10,6 @@ related:
   - references/engineering/project-lifecycle/index.md
   - references/engineering/project-lifecycle/release-engineering.md
   - references/engineering/project-lifecycle/deployment-and-operations.md
-  - labs/local-cicd-engineering/README.md
-  - evaluations/phase-16/tasks.json
 ---
 
 # Local CI/CD engineering

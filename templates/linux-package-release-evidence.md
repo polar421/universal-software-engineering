@@ -14,7 +14,6 @@ sources:
 related:
   - references/platforms/linux/production-packaging-lifecycle.md
   - references/platforms/linux/production-distro-compatibility.md
-  - labs/linux-package-lifecycle/README.md
 ---
 
 # Linux package release evidence

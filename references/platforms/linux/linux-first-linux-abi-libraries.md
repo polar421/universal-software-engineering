@@ -15,7 +15,6 @@ related:
   - references/platforms/linux/linux-first-linux-native-testing.md
   - references/platforms/linux/linux-first-linux-packaging.md
   - references/platforms/linux/linux-first-linux-abi-libraries.md
-  - labs/linux-platform-contract/README.md
 ---
 
 # Linux ABI, libc and native library compatibility

@@ -14,7 +14,6 @@ sources:
 related:
   - references/engineering/operations/observability-and-incidents.md
   - references/engineering/operations/reliability-engineering.md
-  - labs/incident-disaster-recovery/README.md
 ---
 
 # OpenTelemetry incident stack

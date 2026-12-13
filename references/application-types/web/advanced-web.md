@@ -3,7 +3,7 @@ title: "Full-stack web engineering: rendering, contracts, identity and operation
 topic: "application-types/web/advanced-web"
 scope: "How to design, secure, test and operate a complete web application across frontend, backend, data and deployment boundaries"
 status: researched
-last_verified: 2026-12-05
+last_verified: 2026-12-13
 confidence: high
 sources:
   - https://developer.mozilla.org/en-US/docs/Web/HTTP
@@ -57,7 +57,7 @@ resilience detail, and `advanced/databases.md` for storage internals.
 - [Sessions, tokens and CSRF](#sessions-tokens-and-csrf)
 - [Data access and transactions](#data-access-and-transactions)
 - [Background work and idempotency](#background-work-and-idempotency)
-- [Caching topology and invalidation](#caching-topology-and-invalidation)
+- [Caching](#caching)
 - [Rate limiting and resilience](#rate-limiting-and-resilience)
 - [Deployment, migrations and rollback](#deployment-migrations-and-rollback)
 - [Observability and service levels](#observability-and-service-levels)
@@ -352,37 +352,12 @@ dead-letter queue. Do not retry validation errors or 4xx responses. A poison
 message must not block the queue forever. Record attempt count and last error on
 the job.
 
-## Caching topology and invalidation
+## Caching
 
-```text
-browser cache -> CDN/edge -> reverse proxy -> application cache -> database
-   (private)      (public)      (micro)          (shared)          (source)
-```
-
-| Layer | Key | TTL/invalidation | Must not cache |
-| --- | --- | --- | --- |
-| Browser | URL + `Vary` | `Cache-Control`, ETag | Authenticated private data without `private` |
-| CDN | URL + headers | `s-maxage`, purge/tag | Responses varying by cookie unless keyed |
-| App cache | domain key | event-driven invalidation | Data whose staleness breaks an invariant |
-
-Headers that express intent:
-
-```http
-Cache-Control: public, s-maxage=60, stale-while-revalidate=300
-Cache-Control: private, no-store
-ETag: "v42"
-Vary: Accept-Encoding, Accept-Language
-```
-
-`no-store` is for authenticated or sensitive responses; `private` allows browser
-but not shared caching. `stale-while-revalidate` is wrong for balances and
-permissions. Set `Vary` for content negotiation and key the CDN on anything that
-changes the body.
-
-Cache stampede is a hot key expiring while every request recomputes it. Fix with
-request coalescing/singleflight, a short lock or probabilistic early refresh.
-Invalidate in the write path (write, then delete/update) and accept a brief stale
-window unless you use versioned keys.
+Caching layers, keys, HTTP directives, invalidation and stampede control belong
+to the canonical [application caching](../../engineering/performance/application-caching.md)
+page. This page owns the request path; read the caching page before choosing a
+browser, CDN, reverse-proxy or application-cache policy.
 
 ## Rate limiting and resilience
 

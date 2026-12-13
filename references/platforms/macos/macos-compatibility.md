@@ -15,7 +15,6 @@ related:
   - references/platforms/macos/macos-cross-inspection.md
   - references/platforms/cross-platform/build-and-test-matrix.md
   - references/platforms/linux/linux-first-index.md
-  - labs/cross-platform-compat/README.md
 ---
 
 # macOS compatibility engineering without a Mac

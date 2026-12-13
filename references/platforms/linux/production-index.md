@@ -16,9 +16,6 @@ sources:
 related:
   - references/platforms/linux/linux-first-index.md
   - references/engineering/production/index.md
-  - evaluations/phase-8/suite.md
-  - reports/phase-8-capability-matrix.md
-  - labs/README.md
 ---
 
 # Linux production engineering

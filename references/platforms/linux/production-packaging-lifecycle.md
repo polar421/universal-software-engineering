@@ -20,7 +20,6 @@ related:
   - references/platforms/linux/packaging.md
   - references/platforms/linux/production-distro-compatibility.md
   - references/platforms/linux/production-release-operations.md
-  - labs/linux-package-lifecycle/README.md
 ---
 
 # Linux package lifecycle

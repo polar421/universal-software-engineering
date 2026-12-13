@@ -21,7 +21,6 @@ related:
   - references/platforms/linux/desktop-integration.md
   - references/platforms/linux/linux-first-linux-desktop-runtime.md
   - references/platforms/linux/production-packaging-lifecycle.md
-  - labs/linux-desktop-integration/README.md
 ---
 
 # Linux desktop integration

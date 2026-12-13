@@ -15,7 +15,6 @@ related:
   - references/platforms/linux/packaging.md
   - references/platforms/linux/linux-first-linux-abi-libraries.md
   - references/platforms/linux/linux-first-linux-native-testing.md
-  - labs/linux-native-packaging/README.md
 ---
 
 # Linux packaging matrix

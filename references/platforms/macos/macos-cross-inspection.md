@@ -15,7 +15,6 @@ related:
   - references/platforms/macos/macos-compatibility.md
   - references/platforms/cross-platform/build-and-test-matrix.md
   - references/platforms/linux/linux-first-index.md
-  - labs/cross-platform-compat/README.md
 ---
 
 # macOS cross-builds, inspection and hosted CI

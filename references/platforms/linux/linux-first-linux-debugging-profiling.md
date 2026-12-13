@@ -16,7 +16,6 @@ related:
   - references/platforms/linux/linux-first-linux-hardware-gpu.md
   - references/engineering/debugging/advanced-debugging.md
   - references/engineering/performance/advanced-performance.md
-  - labs/linux-platform-contract/README.md
 ---
 
 # Linux debugging and profiling

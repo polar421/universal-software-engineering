@@ -16,7 +16,6 @@ related:
   - references/platforms/windows/packaging-distribution.md
   - references/platforms/windows/windows-cross-build.md
   - references/platforms/linux/linux-first-index.md
-  - labs/cross-platform-compat/README.md
 ---
 
 # Windows compatibility engineering from Linux

@@ -14,7 +14,6 @@ related:
   - references/engineering/production/alerting-incident-response.md
   - references/engineering/security/infrastructure-and-supply-chain-security.md
   - references/engineering/security/privacy-engineering.md
-  - labs/security-incident-and-recovery/README.md
 ---
 
 # Security incident response and recovery

@@ -202,37 +202,9 @@ main :: proc() {
 
 ## Nim
 
-Nim compiles to C, C++ or JavaScript, offering Python-like syntax with static
-typing, macros, and a choice of memory management.
-
-```bash
-# Install: choosenim (Unix) or the official Windows installer
-nimble install nimble
-nimble init app
-nim c -d:release src/app.nim
-nim c -r src/app.nim
-nimble test
-```
-
-```nim
-import std/[sequtils, strutils]
-
-proc total(values: openArray[int]): int =
-  for v in values:
-    result += v
-
-echo total([3, 1, 4, 1, 5])
-```
-
-- Memory management: `--mm:orc` (reference counting with cycle collection) is
-  the modern default; `refc` is the older tracing GC; `--mm:none` for
-  destructor-only code. Pick one and state it in the project config.
-- Compiles to C, so cross-compilation needs a C toolchain for the target.
-  JavaScript output enables shared logic between native and web.
-- Macros and `{.pragma.}` are powerful but make code harder for newcomers;
-  use them in libraries, sparingly in application code.
-- The ecosystem is small but functional; `nimble` packages vary in maintenance.
-- Windows binaries are straightforward; GUI work usually binds Qt or Win32.
+Nim macros, ARC/ORC memory management, async, Nimble, backend selection and
+packaging belong to `references/languages/nim/nim.md`. This page keeps the
+systems-language comparison.
 
 ## V
 
@@ -268,34 +240,9 @@ fn main() {
 
 ## Crystal
 
-Crystal brings Ruby-like syntax to statically typed, compiled code with type
-inference and fibers for concurrency.
-
-```bash
-# Install: official packages or brew; shards is the dependency manager
-crystal --version
-crystal init app myapp
-shards install
-crystal build --release src/myapp.cr
-crystal spec
-```
-
-```crystal
-values = [3, 1, 4, 1, 5]
-total = values.sum
-puts "total = #{total}"
-```
-
-- Types are inferred; union types (`Int32 | Nil`) replace exceptions for
-  absence, and `nil` checks are enforced at compile time in many paths.
-- Fibers are cooperative; blocking I/O yields automatically. CPU-bound work
-  still needs threads or processes.
-- The Boehm GC means pauses and a runtime dependency; not suitable for hard
-  real-time or tiny embedded targets.
-- Linux and macOS are the mature targets. Windows support has improved but is
-  less exercised; test before committing to it.
-- Good fit: web services, CLI tools, and teams coming from Ruby. Poor fit:
-  Windows-first desktop apps and embedded.
+Crystal syntax, inference, fibers, garbage collection, shards and C bindings
+belong to `references/languages/crystal/crystal.md`. This page keeps the
+cross-language readiness comparison.
 
 ## Carbon
 
@@ -393,38 +340,9 @@ end program demo
 
 ## Assembly
 
-Assembly is justified in narrow cases: boot code, context switches, syscall
-stubs, constant-time cryptographic primitives, and code the compiler cannot
-express. It is not a default implementation language.
-
-```asm
-# x86-64 System V (Linux, macOS): first args rdi, rsi, rdx, rcx, r8, r9
-# return in rax; callee-saved: rbx, rbp, r12-r15
-.globl add
-.type add, @function
-add:
-    lea (%rdi,%rsi), %rax
-    ret
-```
-
-```asm
-; x86-64 Microsoft (Windows): first args rcx, rdx, r8, r9
-; 32 bytes of shadow space must be reserved by the caller
-add PROC
-    lea rax, [rcx+rdx]
-    ret
-add ENDP
-```
-
-- Know the calling convention, stack alignment (16 bytes before `call` on
-  x86-64), red zone (System V) and shadow space (Windows).
-- Mark clobbers, memory and flags correctly in inline assembly; a missing
-  clobber is a miscompile that appears only under inlining.
-- Prefer compiler intrinsics (`_mm256_add_epi32`, `std::simd` where available)
-  before writing assembly. Measure; hand-written assembly is often slower than
-  the compiler's vectorised output.
-- Always keep a portable C or Rust implementation and a test that compares
-  results across both.
+ISA families, calling conventions, assemblers, linking, debugging and intrinsics
+belong to `references/languages/assembly/assembly.md`. This page keeps only the
+comparison with high-level systems languages.
 
 ## Judging production readiness
 

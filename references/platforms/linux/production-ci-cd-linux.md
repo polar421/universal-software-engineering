@@ -18,7 +18,6 @@ related:
   - references/engineering/production/ci-cd-platforms.md
   - references/engineering/production/build-artifacts-provenance.md
   - references/platforms/linux/production-deployment-infrastructure.md
-  - labs/linux-ci-pipeline/README.md
 ---
 
 # Linux-first CI/CD

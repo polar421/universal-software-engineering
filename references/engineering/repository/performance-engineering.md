@@ -18,7 +18,6 @@ related:
   - references/engineering/performance/performance.md
   - references/engineering/debugging/advanced-debugging.md
   - references/engineering/testing/testing.md
-  - labs/performance-memory/README.md
 ---
 
 # Performance engineering

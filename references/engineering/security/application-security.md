@@ -15,8 +15,6 @@ related:
   - references/engineering/production/application-security.md
   - references/engineering/security/infrastructure-and-supply-chain-security.md
   - references/engineering/security/privacy-engineering.md
-  - labs/secure-web-application/README.md
-  - labs/api-authentication-and-authorization/README.md
 ---
 
 # Application security

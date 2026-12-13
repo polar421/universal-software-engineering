@@ -16,8 +16,6 @@ related:
   - references/engineering/production/supply-chain-security.md
   - references/engineering/security/application-security.md
   - references/engineering/security/incident-response-and-recovery.md
-  - labs/filesystem-and-process-security/README.md
-  - labs/software-supply-chain-security/README.md
 ---
 
 # Infrastructure and supply-chain security

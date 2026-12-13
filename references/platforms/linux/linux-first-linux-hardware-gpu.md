@@ -15,7 +15,6 @@ related:
   - references/platforms/linux/linux-first-linux-desktop-runtime.md
   - references/platforms/linux/linux-first-linux-debugging-profiling.md
   - references/application-types/games/advanced-graphics.md
-  - labs/linux-platform-contract/README.md
 ---
 
 # Linux hardware and GPU integration

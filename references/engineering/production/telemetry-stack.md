@@ -19,7 +19,6 @@ related:
   - references/engineering/performance/advanced-performance.md
   - references/application-types/backend-services/distributed-systems.md
   - references/engineering/production/alerting-incident-response.md
-  - labs/observability/README.md
 ---
 
 # Production telemetry stack

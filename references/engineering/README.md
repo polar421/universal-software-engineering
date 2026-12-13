@@ -23,13 +23,17 @@ and [tool index](../../indexes/tools.md) point to the page that answers it.
 | Autonomous execution | 10 | [index](autonomy/index.md) | Requirements, implementation, review, testing, delivery and self-correction. |
 | Project lifecycle | 12 | [index](project-lifecycle/index.md) | Planning, CI/CD, release, maintenance, observability and AI project execution. |
 | Project management | 2 | [documentation-and-project-management](project-management/documentation-and-project-management.md) | Documentation, issues, decisions and team-facing artefacts. |
-| Architecture | 2 | [advanced-architecture](architecture/advanced-architecture.md) | System structure, boundaries, patterns and modernisation. |
-| Design | 2 | [accessibility-i18n](design/accessibility-i18n.md) | UI/UX, accessibility and internationalisation. |
+| Architecture | 3 | [advanced-architecture](architecture/advanced-architecture.md) | System structure, boundaries, lifecycle, patterns and modernisation. |
+| Algorithms | 1 | [algorithms-and-data-structures](algorithms/algorithms-and-data-structures.md) | Complexity, collections, graphs, scheduling and measurement. |
+| Cloud architecture | 1 | [cloud-architecture](cloud/cloud-architecture.md) | Workloads, identity, network, resilience, cost and portability. |
+| Design | 4 | [accessibility-i18n](design/accessibility-i18n.md) | UI/UX, accessibility, configuration, secrets and application state. |
 | Production engineering | 12 | [index](production/index.md) | Security, supply chain, deployment, reliability, telemetry and operations. |
 | Security | 10 | [index](security/index.md) | Threat modelling, application security, supply chain and secure defaults. |
+| Cryptography | 1 | [cryptography-engineering](cryptography/cryptography-engineering.md) | Primitive selection, nonce/key lifecycle, TLS, signatures and misuse resistance. |
 | Testing | 2 | [booted-vm-testing](testing/booted-vm-testing.md) | Test strategy, unit/integration/E2E, fuzzing and test quality. |
 | Debugging | 2 | [advanced-debugging](debugging/advanced-debugging.md) | Debuggers, tracing, crash triage and root-cause analysis. |
-| Performance | 2 | [advanced-performance](performance/advanced-performance.md) | Measurement, profiling, benchmarking and regression budgets. |
+| Reverse engineering | 1 | [reverse-engineering](reverse-engineering/reverse-engineering.md) | Binary formats, disassembly, symbol recovery and evidence boundaries. |
+| Performance | 3 | [advanced-performance](performance/advanced-performance.md) | Measurement, profiling, caching, benchmarking and regression budgets. |
 | Databases and data | 4 | [advanced-databases](databases/advanced-databases.md) | Relational, distributed, analytical and production database engineering. |
 | Networking | 4 | [advanced-networking](networking/advanced-networking.md) | Protocols, reliability, messaging brokers and cluster behaviour. |
 | Deployment and release | 7 | [advanced-build-release](deployment/advanced-build-release.md) | CI/CD, provenance, packaging, updates and runtime parity. |
@@ -44,9 +48,11 @@ and [tool index](../../indexes/tools.md) point to the page that answers it.
 2. [Repository analysis](method/repository-analysis.md) — what exists.
 3. [Architecture selection](method/architecture-selection.md) — how it is shaped.
 4. [Testing](testing/testing.md), [debugging](debugging/debugging.md) and
-   [performance](performance/performance.md) — how it is checked.
-5. [Security](security/quality-security.md) and
-   [production](production/index.md) — how it is shipped and operated.
+   [performance](performance/performance.md) — how it is checked and cached.
+5. [Security](security/quality-security.md), [configuration and secrets](design/application-configuration-and-secrets.md)
+   and [production](production/index.md) — how it is shipped and operated.
+6. [Application lifecycle](architecture/application-lifecycle.md) and
+   [state management](design/application-state-management.md) — how it runs.
 
 ## Related catalogs
 

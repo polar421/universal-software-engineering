@@ -15,6 +15,7 @@ related:
 The application shape decides the runtime, lifecycle, permissions and packaging
 before the language. Every folder below contains real corpus pages; the complete
 lookup table is [indexes/application-types.md](../../indexes/application-types.md).
+The category has 18 folders and 32 pages.
 
 | Application type | Pages | Entry point | What it covers |
 | --- | --- | --- | --- |
@@ -25,8 +26,17 @@ lookup table is [indexes/application-types.md](../../indexes/application-types.m
 | Games and graphics | 4 | [advanced-graphics](games/advanced-graphics.md) | Game loops, engines, graphics APIs and GPU debugging. |
 | Media and system applications | 2 | [advanced-multimedia](media/advanced-multimedia.md) | Audio/video pipelines, editors, file managers, monitors, security tools and emulators. |
 | Mobile applications | 4 | [advanced-mobile](mobile/advanced-mobile.md) | Android, Apple, cross-platform frameworks and mobile release constraints. |
+| Communication applications | 1 | [communication-applications](communication/communication-applications.md) | Chat, presence, calling, federation, moderation and message delivery. |
+| Synchronization tools | 1 | [synchronization-tools](synchronization/synchronization-tools.md) | Local-first state, conflict resolution, transports, daemons and recovery. |
+| Embedded applications | 1 | [embedded-applications](embedded/embedded-applications.md) | MCU and RTOS application structure, timing, memory, OTA and field diagnostics. |
 | Plugins and extensions | 2 | [advanced-plugins](plugins/advanced-plugins.md) | Browser extensions, IDE plugins and in-application plugin systems. |
-| Web applications | 5 | [advanced-web](web/advanced-web.md) | Frontend, backend, frameworks, component languages and advanced web delivery. |
+| Web applications | 6 | [advanced-web](web/advanced-web.md) | Frontend, backend, real-time delivery, frameworks and component languages. |
+| Discord clients and plugins | 1 | [discord-clients-and-plugins](discord/discord-clients-and-plugins.md) | Bots, gateway apps, OAuth2, command modules and policy boundaries. |
+| Game mods | 1 | [game-mods](game-mods/game-mods.md) | Loaders, content pipelines, scripting sandboxes and versioning. |
+| Developer tools | 1 | [developer-tools](developer-tools/developer-tools.md) | Language servers, debug adapters, editor extensions and CLIs. |
+| Database applications | 1 | [database-applications](database-applications/database-applications.md) | Schema browsers, query editors, transactions and connection security. |
+| Automation tools | 1 | [automation-tools](automation/automation-tools.md) | Schedules, workflows, idempotency, secrets and recovery. |
+| GraphQL services | 1 | [graphql-services](graphql/graphql-services.md) | Schemas, resolvers, authorization, complexity limits and federation. |
 
 ## Choosing a type
 

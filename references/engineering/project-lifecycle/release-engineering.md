@@ -10,8 +10,6 @@ related:
   - references/engineering/project-lifecycle/index.md
   - references/engineering/project-lifecycle/cicd-engineering.md
   - references/engineering/project-lifecycle/deployment-and-operations.md
-  - labs/release-and-artifact-management/README.md
-  - evaluations/phase-16/tasks.json
 ---
 
 # Release engineering and artifact integrity

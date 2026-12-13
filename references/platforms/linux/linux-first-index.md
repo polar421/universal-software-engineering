@@ -18,9 +18,6 @@ related:
   - references/platforms/windows/application-frameworks.md
   - references/platforms/windows/packaging-distribution.md
   - references/platforms/cross-platform/build-and-test-matrix.md
-  - labs/linux-platform-contract/README.md
-  - labs/linux-native-packaging/README.md
-  - labs/cross-platform-compat/README.md
 ---
 
 # Linux-first cross-platform engineering

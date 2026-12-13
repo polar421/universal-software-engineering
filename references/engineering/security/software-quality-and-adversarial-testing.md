@@ -15,7 +15,6 @@ related:
   - references/engineering/testing/testing.md
   - references/engineering/debugging/debugging.md
   - references/engineering/security/application-security.md
-  - labs/fuzzing-and-adversarial-quality/README.md
 ---
 
 # Software quality and adversarial testing

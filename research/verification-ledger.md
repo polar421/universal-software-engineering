@@ -10,10 +10,6 @@ sources:
   - https://static.rust-lang.org/dist/channel-rust-1.100.1.toml
 related:
   - research/version-ledger.md
-  - evaluations/harness/README.md
-  - labs/README.md
-  - labs/results.json
-  - reports/phase-5-capability-matrix.md
   - DASHBOARD.md
 ---
 

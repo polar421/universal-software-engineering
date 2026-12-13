@@ -8,9 +8,6 @@ confidence: high
 sources:
   - https://skill-creator.app/
 related:
-  - reports/phase-4-capability-matrix.md
-  - reports/phase-4-advanced-audit.md
-  - evaluations/phase-4/suite.md
   - SKILL.md
 ---
 

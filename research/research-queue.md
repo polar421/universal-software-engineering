@@ -83,6 +83,8 @@ record the output" is.
 | Executable fixtures for copied commands (#22) | 2026-12-05 | 25 executable cases under `evaluations/harness/cases/` |
 | Version ledger seeded with Rust, Tauri, .NET, Qt, Node, Python, Go | 2026-12-04 | See `research/version-ledger.md` |
 | Erlang/Elixir, VB.NET and Dart coverage added | 2026-12-04 | Functional, .NET and mobile pages |
+| Research expansion batch 1 | 2026-12-13 | 44 new pages: 16 languages, 10 frameworks, 8 libraries, 6 application types and 4 advanced subjects. Source URLs checked; no examples executed. See `research/expansion-batch-1.md` |
+| Research expansion batch 2 | 2026-12-13 | 40 new pages: 16 languages, 8 application/engineering, 8 frameworks and 8 libraries. Corpus now 289 pages; 251 unique source URLs checked, one 403; no examples executed. See `research/expansion-batch-2.md` |
 | Service discovery section added | 2026-12-04 | `backend/distributed-systems.md` |
 
 ## How to work an item

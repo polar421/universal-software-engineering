@@ -21,7 +21,6 @@ related:
   - references/engineering/performance/advanced-performance.md
   - references/engineering/debugging/debugging.md
   - references/platforms/linux/linux-first-linux-debugging-profiling.md
-  - labs/linux-perf-investigation/README.md
 ---
 
 # Linux performance engineering

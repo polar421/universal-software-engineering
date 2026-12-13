@@ -18,7 +18,6 @@ related:
   - references/engineering/deployment/container-runtime-parity.md
   - references/engineering/deployment/ci-provenance.md
   - references/engineering/project-management/infrastructure-technical-debt.md
-  - evaluations/phase-8/frozen-suite.json
 ---
 
 # The evidence model

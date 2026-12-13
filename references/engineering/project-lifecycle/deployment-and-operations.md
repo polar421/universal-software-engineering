@@ -10,8 +10,6 @@ related:
   - references/engineering/project-lifecycle/index.md
   - references/engineering/project-lifecycle/release-engineering.md
   - references/engineering/project-lifecycle/observability-and-operations.md
-  - labs/linux-deployment-and-rollback/README.md
-  - evaluations/phase-16/tasks.json
 ---
 
 # Linux deployment, rollout and rollback

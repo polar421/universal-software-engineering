@@ -14,7 +14,6 @@ sources:
 related:
   - references/platforms/linux/production-reliability-recovery.md
   - references/engineering/production/database-production.md
-  - labs/linux-service-recovery/README.md
 ---
 
 # Database and queue recovery runbook

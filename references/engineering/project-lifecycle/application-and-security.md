@@ -10,8 +10,6 @@ related:
   - references/engineering/project-lifecycle/index.md
   - references/engineering/project-lifecycle/autonomous-execution.md
   - references/engineering/project-lifecycle/cicd-engineering.md
-  - applications/project-operations-center/README.md
-  - evaluations/phase-16/tasks.json
 ---
 
 # The project operations center application

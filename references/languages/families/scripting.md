@@ -1,7 +1,7 @@
 ---
-title: "Scripting and automation languages"
+title: "Scripting language comparison: Bash, Fish, Zsh, PowerShell, Lua and more"
 topic: "languages/families/scripting"
-scope: "Bash, Fish, Zsh, PowerShell, Lua, Perl, Tcl, AWK and AutoHotkey for automation that has to survive real machines"
+scope: "Comparison of shell and scripting languages for automation; the Bash page owns Bash language mechanics"
 status: researched
 last_verified: 2026-12-04
 confidence: high
@@ -22,6 +22,7 @@ related:
   - references/platforms/windows/windows.md
   - references/engineering/testing/testing.md
   - references/engineering/security/quality-security.md
+  - references/languages/bash/bash.md
 ---
 
 # Scripting and automation languages
@@ -32,6 +33,11 @@ parser, a retry loop and a credential path. The languages here are chosen
 because they are already on the machine or because they make a specific kind of
 automation cheap; the engineering problem is making them safe when paths
 contain spaces, commands fail, and the script runs as a different user.
+
+Bash has a dedicated canonical page at `references/languages/bash/bash.md`.
+This page remains the comparison of Bash, Fish, Zsh, PowerShell, Lua, Perl,
+Tcl, AWK and AutoHotkey. Read the Bash page for expansion order, strict-mode
+limits, arrays, pipelines, traps, testing and privilege boundaries.
 
 ## Contents
 
@@ -89,110 +95,18 @@ composing programs and poor at being a programming language.
 
 ## Bash
 
-Bash is the default on most Linux systems and available on macOS (old version)
-and Windows through Git Bash/WSL. `#!/bin/sh` is not Bash: on Debian/Ubuntu it
-is `dash`, which lacks arrays, `local`, `[[ ]]` and `pipefail`.
+Bash is the default login shell on most Linux systems and is available on macOS
+(3.2) and Windows through Git Bash or WSL. `#!/bin/sh` is not Bash: on
+Debian/Ubuntu it is `dash`, which lacks arrays, `local`, `[[ ]]` and `pipefail`.
+Use Bash when the task is process composition, file operations and glue that
+must run on a stock Linux host.
 
-A defensible script skeleton:
-
-```bash
-#!/usr/bin/env bash
-set -euo pipefail
-IFS=$'\n\t'
-
-readonly SCRIPT_DIR="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
-readonly LOG_FILE="${TMPDIR:-/tmp}/deploy.$$.log"
-
-cleanup() {
-    local status=$?
-    rm -rf -- "${WORK_DIR:-}"
-    exit "$status"
-}
-trap cleanup EXIT INT TERM
-
-main() {
-    local target="${1:?usage: deploy.sh <target> [--dry-run]}"
-    local dry_run=0
-    [[ "${2:-}" == "--dry-run" ]] && dry_run=1
-
-    if (( dry_run )); then
-        printf 'would deploy %s\n' "$target"
-        return 0
-    fi
-    # ...
-}
-
-main "$@"
-```
-
-**What `set -e` does not do.** It does not exit when a command is part of a
-condition (`if cmd; then`), on the left of `&&`/`||`, negated with `!`, or in
-some command-substitution contexts. It also does not catch a failure in the
-middle of a pipeline unless `pipefail` is set — and `pipefail` changes which
-status the pipeline reports. Do not treat `set -e` as error handling; check the
-commands whose failure matters.
-
-```bash
-# Wrong: the assignment masks curl's exit status.
-local body="$(curl -fsS "$url")"
-
-# Right: declare first, assign second, or use if.
-local body
-if ! body="$(curl -fsS "$url")"; then
-    printf 'request failed: %s\n' "$url" >&2
-    exit 1
-fi
-```
-
-**Arrays and expansion.** Quote everything that can contain spaces. Use `--`
-before paths so a filename beginning with `-` is not parsed as an option.
-
-```bash
-files=("$HOME/My Documents/a.txt" "/tmp/b.txt")
-for file in "${files[@]}"; do
-    printf '%s\n' "$file"
-done
-
-name="report.tar.gz"
-printf '%s\n' "${name%%.*}"        # report
-printf '%s\n' "${name##*.}"        # gz
-printf '%s\n' "${name/report/summary}"  # summary.tar.gz
-printf '%s\n' "${UNSET:-default}"  # default
-```
-
-`${arr[@]}` without quotes splits on IFS; `"${arr[*]}"` joins into one word.
-`$*` and `$@` behave differently when quoted; use `"$@"` to forward arguments.
-
-**Argument parsing.** `getopts` handles short options portably. Long options
-need a manual loop:
-
-```bash
-positional=()
-while (($#)); do
-    case "$1" in
-        --target) target="${2:?--target needs a value}"; shift 2 ;;
-        --dry-run) dry_run=1; shift ;;
-        -h|--help) usage; exit 0 ;;
-        --) shift; break ;;
-        -*) printf 'unknown option: %s\n' "$1" >&2; exit 2 ;;
-        *) positional+=("$1"); shift ;;
-    esac
-done
-```
-
-**Temporary files and permissions.** Create with `mktemp`, not a predictable
-name in `/tmp`; a predictable name is a symlink attack. Set `umask 077` before
-writing secrets. Clean up with `trap`.
-
-```bash
-WORK_DIR="$(mktemp -d)"
-umask 077
-```
-
-**Portability.** If the script starts with `#!/bin/sh`, use only POSIX
-features: no arrays, no `local`, no `[[ ]]`, no `$'...'`, no process
-substitution. `shellcheck -s sh script.sh` enforces much of this. If you need
-Bash, say so in the shebang and check the version when using newer features.
+Bash expansion order, quoting, arrays, exit status, pipelines, traps,
+strict-mode limits, temporary files, portability, testing and privilege
+boundaries are owned by the canonical page
+`references/languages/bash/bash.md`. This page keeps the shell comparison and
+the cases where Fish, Zsh, PowerShell, Lua, Perl, Tcl, AWK or AutoHotkey is the
+better choice.
 
 ## Fish
 
@@ -265,53 +179,9 @@ globs in a `#!/bin/sh` script.
 
 ## PowerShell
 
-PowerShell passes objects through the pipeline, not text. That is the feature
-that makes it worth learning, and the reason ported Bash habits produce
-fragile scripts.
-
-```powershell
-#Requires -Version 7.0
-param(
-    [Parameter(Mandatory)][string]$Path,
-    [switch]$DryRun
-)
-
-Set-StrictMode -Version Latest
-$ErrorActionPreference = 'Stop'
-
-try {
-    Get-ChildItem -LiteralPath $Path -File -Filter *.log |
-        Where-Object { $_.Length -gt 1MB } |
-        ForEach-Object {
-            if ($DryRun) {
-                Write-Host "would remove $($_.FullName)"
-            } else {
-                Remove-Item -LiteralPath $_.FullName -WhatIf:$false
-            }
-        }
-}
-catch {
-    Write-Error "cleanup failed: $($_.Exception.Message)"
-    exit 1
-}
-```
-
-Error handling: `$ErrorActionPreference = 'Stop'` turns non-terminating errors
-from cmdlets into terminating ones; a `try/catch` only catches terminating
-errors. For a single call, pass `-ErrorAction Stop`. Native executables do not
-throw: check `$LASTEXITCODE` after running one.
-
-```powershell
-& git status
-if ($LASTEXITCODE -ne 0) { throw "git failed with $LASTEXITCODE" }
-```
-
-`pwsh` is PowerShell 7+, cross-platform; `powershell.exe` is Windows PowerShell
-5.1, Windows-only and based on .NET Framework. A script that must run on both
-should avoid 7-only syntax (`??`, `?.`, ternary `? :`, `ForEach-Object -Parallel`)
-or declare `#Requires -Version 7.0`. Profiles are per-host and per-user:
-`$PROFILE.CurrentUserAllHosts` is the usual place for aliases, not for logic a
-scheduled task depends on.
+PowerShell object pipelines, remoting, modules, DSC, error handling and script
+signing belong to `references/languages/powershell/powershell.md`. This page
+keeps the shell and scripting comparison.
 
 ## Nushell, xonsh and Elvish
 

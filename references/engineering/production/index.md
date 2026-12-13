@@ -14,9 +14,6 @@ sources:
 related:
   - references/engineering/repository/index.md
   - references/engineering/advanced/index.md
-  - evaluations/phase-6/suite.md
-  - labs/README.md
-  - reports/phase-6-capability-matrix.md
 ---
 
 # Production engineering layer

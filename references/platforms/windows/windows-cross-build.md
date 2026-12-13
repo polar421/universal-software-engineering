@@ -15,7 +15,6 @@ related:
   - references/platforms/windows/windows-compatibility.md
   - references/platforms/cross-platform/build-and-test-matrix.md
   - references/platforms/windows/packaging-distribution.md
-  - labs/cross-platform-compat/README.md
 ---
 
 # Windows cross-builds, Wine checks and CI runners

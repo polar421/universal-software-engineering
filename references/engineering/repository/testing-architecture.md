@@ -16,8 +16,6 @@ related:
   - references/engineering/testing/testing.md
   - references/engineering/debugging/advanced-debugging.md
   - references/engineering/method/evidence-and-reporting.md
-  - labs/mutation-regression/README.md
-  - labs/legacy-modernization/README.md
 ---
 
 # Testing architecture

@@ -13,7 +13,6 @@ sources:
 related:
   - references/engineering/databases/distributed-databases.md
   - references/engineering/production/database-production.md
-  - labs/postgres-cluster-failover/README.md
 ---
 
 # Three-node PostgreSQL compose cluster

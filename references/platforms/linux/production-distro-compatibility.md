@@ -19,7 +19,6 @@ related:
   - references/platforms/linux/linux-first-linux-abi-libraries.md
   - references/platforms/linux/production-packaging-lifecycle.md
   - references/platforms/linux/distributions.md
-  - labs/linux-package-lifecycle/README.md
 ---
 
 # Linux distribution compatibility

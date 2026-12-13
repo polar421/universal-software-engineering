@@ -112,163 +112,15 @@ surprises.
 
 ## Haskell
 
-Install with GHCup, which manages GHC, cabal and HLS together:
-
-```bash
-curl --proto '=https' --tlsv1.2 -sSf https://get-ghcup.haskell.org | sh
-ghcup install ghc recommended
-ghcup install cabal recommended
-ghcup install hls
-ghc --version
-cabal --version
-```
-
-A cabal project:
-
-```text
-myapp/
-├── myapp.cabal
-├── cabal.project
-├── src/
-│   └── MyApp.hs
-├── test/
-│   └── Spec.hs
-└── app/
-    └── Main.hs
-```
-
-```cabal
-cabal-version:      3.0
-name:               myapp
-version:            0.1.0.0
-build-type:         Simple
-
-library
-  hs-source-dirs:   src
-  exposed-modules:  MyApp
-  build-depends:    base >=4.14 && <5, text
-  default-language: Haskell2010
-  ghc-options:      -Wall
-
-executable myapp
-  main-is:          Main.hs
-  hs-source-dirs:   app
-  build-depends:    base, myapp
-  default-language: Haskell2010
-  ghc-options:      -Wall -rtsopts
-
-test-suite myapp-test
-  type:             exitcode-stdio-1.0
-  main-is:          Spec.hs
-  hs-source-dirs:   test
-  build-depends:    base, myapp, hspec
-  default-language: Haskell2010
-```
-
-```bash
-cabal build
-cabal run myapp
-cabal repl lib:myapp
-cabal test
-cabal haddock
-```
-
-`stack` remains common in older projects: `stack new`, `stack build`,
-`stack test`, `stack ghci`. Do not mix cabal and stack in one project without a
-reason; they resolve dependencies differently and produce different build plans.
-
-**Laziness.** Expressions are thunks until demanded. This enables infinite
-structures and elegant composition, and causes space leaks when a chain of
-thunks accumulates. Diagnose with:
-
-```bash
-cabal build --enable-profiling
-cabal run myapp -- +RTS -p -RTS   # writes myapp.prof
-```
-
-Look for functions with high "inherited" allocation. Fixes are strictness
-annotations (`!field`, `seq`, `deepseq`), strict folds (`foldl'`), and making
-accumulator types strict. `-Wall` plus `-Wincomplete-patterns` catches many
-correctness bugs; `-Wunused-imports` keeps modules honest.
-
-**STM.** Software transactional memory is a first-class concurrency tool:
-
-```haskell
-import Control.Concurrent.STM
-
-transfer :: TVar Int -> TVar Int -> Int -> STM ()
-transfer from to amount = do
-  a <- readTVar from
-  if a < amount
-    then retry
-    else do
-      writeTVar from (a - amount)
-      modifyTVar' to (+ amount)
-```
-
-`atomically (transfer a b 10)` either commits both writes or retries. This
-removes lock-ordering bugs but not all blocking: a transaction that retries
-forever can starve, and STM does not make external I/O transactional.
-
-Testing: Hspec or tasty for unit tests, QuickCheck or Hedgehog for properties.
-A property that only checks "does not crash" is weak; assert invariants such as
-`reverse . reverse == id` and generate edge cases.
+GHC, laziness, type classes, monads, Cabal/Stack, profiling and FFI belong to
+`references/languages/haskell/haskell.md`. This family page keeps the
+cross-language comparison; the dedicated page owns implementation detail.
 
 ## OCaml
 
-```bash
-opam init
-opam switch create myproject ocaml-base-compiler   # or a specific version
-eval $(opam env)
-opam install dune alcotest
-```
-
-A dune project:
-
-```text
-myapp/
-├── dune-project
-├── bin/
-│   ├── dune
-│   └── main.ml
-├── lib/
-│   ├── dune
-│   └── core.ml
-└── test/
-    ├── dune
-    └── test_core.ml
-```
-
-```lisp
-; dune-project
-(lang dune 3.0)
-(name myapp)
-```
-
-```lisp
-; bin/dune
-(executable
- (name main)
- (libraries myapp))
-```
-
-```bash
-dune build
-dune exec bin/main.exe
-dune test
-dune utop lib
-```
-
-OCaml's module system is the feature most other languages lack: signatures,
-structures and functors let you parameterise code over implementations without
-classes. It is powerful and has a learning cost. The compiler's error messages
-are terse; `dune build --display short` and Merlin/HLS in the editor help.
-
-OCaml 5 added effect handlers, enabling user-level concurrency libraries
-without changing the runtime. The ecosystem is smaller than Haskell's, but the
-core toolchain is fast and stable. `js_of_ocaml` compiles to JavaScript;
-MirageOS builds unikernels. For services, `dream` and `httpaf`/`eio` are common
-choices; verify current maintenance before committing.
+Modules and functors, variants, effects, dune/opam, native compilation and C
+interop belong to `references/languages/ocaml/ocaml.md`. Use this page only to
+compare OCaml with its siblings.
 
 ## Standard ML
 
@@ -392,32 +244,9 @@ For ordinary CRUD, TypeScript is usually the cheaper choice.
 
 ## F#
 
-F# is a first-class .NET language: same runtime, same libraries, same tooling.
-
-```bash
-dotnet new console -lang "F#"
-dotnet run
-dotnet fsi                 # interactive
-dotnet test
-```
-
-```fsharp
-type Shape =
-    | Circle of radius: float
-    | Rectangle of width: float * height: float
-
-let area shape =
-    match shape with
-    | Circle radius -> System.Math.PI * radius * radius
-    | Rectangle (width, height) -> width * height
-```
-
-F# adds discriminated unions, pattern matching, computation expressions,
-units of measure and type providers. It interoperates with C# and the whole
-NuGet ecosystem, so it is the functional language with the lowest adoption
-cost in a .NET shop. ASP.NET Core with Giraffe or Saturn, and `FSharp.Data` for
-typed data access, are common. The tooling is good, but some C#-first
-templates and analyzers assume C#.
+F# type inference, computation expressions, async, the F# compiler service and
+.NET packaging belong to `references/languages/fsharp/fsharp.md`. This page
+keeps the family-level comparison.
 
 ## Reason and ReScript
 

@@ -15,7 +15,6 @@ related:
   - references/platforms/linux/linux-first-linux-native-testing.md
   - references/platforms/linux/linux-first-linux-desktop-runtime.md
   - references/engineering/security/advanced-security.md
-  - labs/linux-platform-contract/README.md
 ---
 
 # Linux filesystem behavior, permissions and sandboxing

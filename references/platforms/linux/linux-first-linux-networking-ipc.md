@@ -15,7 +15,6 @@ related:
   - references/platforms/linux/linux-first-linux-desktop-runtime.md
   - references/platforms/linux/linux-first-linux-filesystem-security.md
   - references/engineering/networking/advanced-networking.md
-  - labs/linux-platform-contract/README.md
 ---
 
 # Linux networking and IPC

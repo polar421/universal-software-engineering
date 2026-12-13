@@ -12,7 +12,6 @@ sources:
 related:
   - references/engineering/deployment/hosted-ci-provenance.md
   - references/engineering/deployment/ci-provenance.md
-  - labs/hosted-ci-provenance/README.md
 ---
 
 # Deterministic release with hosted provenance

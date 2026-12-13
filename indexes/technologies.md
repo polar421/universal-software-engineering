@@ -3,7 +3,7 @@ title: "Technology index: protocols, formats, stores and platforms"
 topic: "indexes/technologies"
 scope: "Lookup from a technology or concept to the corpus page that explains it"
 status: verified
-last_verified: 2026-12-04
+last_verified: 2026-12-13
 confidence: high
 sources: []
 related:
@@ -21,18 +21,21 @@ related:
 | TCP / UDP / QUIC | Transport | `references/application-types/backend-services/apis-and-networking.md` |
 | TLS 1.2/1.3 | Transport security | `references/application-types/backend-services/apis-and-networking.md` |
 | DNS | Name resolution | `references/application-types/backend-services/apis-and-networking.md` |
-| WebSocket | Full-duplex web transport | `references/application-types/backend-services/apis-and-networking.md` |
-| Server-Sent Events | Server push over HTTP | `references/application-types/backend-services/apis-and-networking.md` |
+| WebSocket | Full-duplex web transport | `references/application-types/web/real-time-web-applications.md` |
+| Server-Sent Events | Server push over HTTP | `references/application-types/web/real-time-web-applications.md` |
 | gRPC / protobuf | Typed RPC | `references/application-types/backend-services/apis-and-networking.md` |
 | GraphQL | Query API | `references/languages/families/query-languages.md` |
 | REST | Architectural style | `references/application-types/backend-services/apis-and-networking.md` |
 | OAuth 2.0 / OIDC | Delegated auth | `references/engineering/security/quality-security.md` |
 | WebAuthn / passkeys | Phishing-resistant auth | `references/engineering/security/quality-security.md` |
 | SAML | Enterprise SSO | `references/engineering/security/quality-security.md` |
-| WebRTC | Realtime media | `references/application-types/backend-services/apis-and-networking.md` |
-| MQTT | IoT messaging | `references/platforms/embedded-cloud/embedded-and-cloud.md` |
+| WebRTC | Realtime media and peer data | `references/application-types/web/real-time-web-applications.md` |
+| MQTT | IoT messaging | `references/application-types/embedded/embedded-applications.md` |
+| Firmware OTA / rollback | Device update and recovery | `references/application-types/embedded/embedded-applications.md` |
 | AMQP | Message queue protocol | `references/application-types/backend-services/distributed-systems.md` |
-| SMTP / IMAP | Email | catalog |
+| SMTP / IMAP | Email | `references/application-types/communication/communication-applications.md` |
+| Message delivery / presence | Chat, ordering and multi-device state | `references/application-types/communication/communication-applications.md` |
+| File synchronization / CRDT | Local-first replicas and conflict resolution | `references/application-types/synchronization/synchronization-tools.md` |
 | SSH / SFTP | Remote shell/file transfer | catalog |
 
 ## Databases and storage
@@ -91,7 +94,7 @@ related:
 | WebGPU / WGSL | GPU compute/render | `references/languages/families/html-css-wasm.md` |
 | Web Workers | Background JS | `references/application-types/web/frontend.md` |
 | Content Security Policy | XSS mitigation | `references/engineering/security/quality-security.md` |
-| HTTP caching / CDN | Delivery | `references/application-types/backend-services/apis-and-networking.md` |
+| HTTP caching / CDN | Delivery | `references/engineering/performance/application-caching.md` |
 | Core Web Vitals | Performance metrics | `references/application-types/web/frontend.md` |
 | WCAG 2.2 | Accessibility | `references/engineering/design/accessibility-i18n.md` |
 | ICU MessageFormat | Localisation | `references/engineering/design/accessibility-i18n.md` |

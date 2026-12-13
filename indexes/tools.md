@@ -3,7 +3,7 @@ title: "Tool index: build, debug, test, profile and ship"
 topic: "indexes/tools"
 scope: "Lookup from a development tool to the corpus page that explains its use"
 status: verified
-last_verified: 2026-12-04
+last_verified: 2026-12-13
 confidence: high
 sources: []
 related:
@@ -38,6 +38,23 @@ related:
 | Go modules | Go dependencies | `references/languages/go/go.md` |
 | NuGet | .NET packages | `references/languages/csharp/csharp-dotnet.md` |
 
+## Language-specific toolchains
+
+| Tool | Use | Page |
+| --- | --- | --- |
+| GHC, GHCup, Cabal, Stack | Haskell compiler, toolchain and packages | `references/languages/haskell/haskell.md` |
+| opam, dune | OCaml packages and build | `references/languages/ocaml/ocaml.md` |
+| renv, CRAN | R project libraries and packages | `references/languages/r/r.md` |
+| Nimble | Nim packages and builds | `references/languages/nim/nim.md` |
+| Shards | Crystal dependency management | `references/languages/crystal/crystal.md` |
+| SwiftPM, swiftc | Swift builds and toolchains | `references/languages/swift/swift.md` |
+| pub, dart | Dart packages and toolchain | `references/languages/dart/dart.md` |
+| Composer | PHP dependencies | `references/languages/php/php.md` |
+| Bundler, gem | Ruby dependencies | `references/languages/ruby/ruby.md` |
+| LuaRocks | Lua packages | `references/languages/lua/lua.md` |
+| sbt, Scala CLI, Mill | Scala builds | `references/languages/scala/scala.md` |
+| Pkg.jl, juliaup | Julia packages and versions | `references/languages/julia/julia.md` |
+
 ## Compilers and linkers
 
 | Tool | Use | Page |
@@ -50,6 +67,17 @@ related:
 | zig cc | Cross-compiling C/C++ | `references/languages/families/systems-niche.md` |
 | LLVM tools (llvm-objdump, llvm-readelf) | Binary inspection | `references/engineering/tooling/compilers-and-linking.md` |
 | pkgconf | Library flags | `references/engineering/tooling/compilers-and-linking.md` |
+| GHC | Haskell compilation | `references/languages/haskell/haskell.md` |
+| ocamlopt / ocamlc | OCaml native and bytecode | `references/languages/ocaml/ocaml.md` |
+| swiftc | Swift compilation | `references/languages/swift/swift.md` |
+| kotlinc, K2 FIR/IR | Kotlin compilation | `references/languages/kotlin/kotlin-compiler-and-ir.md` |
+| scalac, TASTy | Scala compilation and typed artifacts | `references/languages/scala/scala-compiler-and-tasty.md` |
+| Julia compiler | Julia inference, LLVM and precompilation | `references/languages/julia/julia-compiler-and-runtime.md` |
+| YARV | Ruby bytecode VM | `references/languages/ruby/ruby-vm-and-gc.md` |
+| PHP OPcache / JIT | PHP engine cache and compilation | `references/languages/php/php-engine-and-opcache.md` |
+| Lua VM / LuaJIT | Lua bytecode and tracing JIT | `references/languages/lua/lua-vm-and-gc.md` |
+| Dart VM / AOT | Dart JIT, snapshots and AOT | `references/languages/dart/dart-vm-and-compiler.md` |
+| crystal build | Crystal native compilation | `references/languages/crystal/crystal.md` |
 
 ## Debugging
 
@@ -86,6 +114,8 @@ related:
 | Playwright / Cypress | Web | End-to-end | `references/engineering/testing/testing.md` |
 | JUnit 5 / Testcontainers | JVM | Unit/integration | `references/engineering/testing/testing.md` |
 | xUnit / NUnit | .NET | Unit tests | `references/engineering/testing/testing.md` |
+| Pester | PowerShell | Unit/integration tests | `references/languages/powershell/powershell.md` |
+| testthat | R | Unit tests | `references/languages/r/r.md` |
 | Go testing / fuzz | Go | Tests/fuzzing | `references/engineering/testing/testing.md` |
 | GoogleTest / Catch2 | C++ | Unit tests | `references/engineering/testing/testing.md` |
 | k6 / wrk / hey | HTTP | Load testing | `references/engineering/performance/performance.md` |

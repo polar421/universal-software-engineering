@@ -1,7 +1,7 @@
 ---
-title: "Query Languages: SQL Dialects, GraphQL, SPARQL, Cypher and MongoDB"
+title: "Query language comparison: SQL dialects, GraphQL, SPARQL, Cypher and MongoDB"
 topic: "languages/families/query-languages"
-scope: "Writing correct, portable and injection-safe queries across SQL dialects and graph, document and semantic query languages"
+scope: "Cross-engine SQL comparison and graph, document and semantic query languages; the SQL language page owns SQL mechanics"
 status: researched
 last_verified: 2026-12-05
 confidence: high
@@ -18,6 +18,7 @@ sources:
 related:
   - references/engineering/databases/databases.md
   - references/application-types/backend-services/apis-and-networking.md
+  - references/languages/sql/sql.md
 ---
 
 # Query Languages
@@ -28,14 +29,17 @@ expressed, which indexes exist, and which dialect is parsing it. This page
 covers the SQL that transfers between engines, the places where dialects
 diverge, and the query languages used for graphs, documents and linked data.
 
+SQL has a dedicated canonical page at `references/languages/sql/sql.md`. This
+page remains the cross-engine comparison and the home of GraphQL, SPARQL,
+Cypher and MongoDB. Read the SQL page for three-valued logic, schema
+constraints, transaction isolation, migrations and plan-reading mechanics.
+
 ## Contents
 
 - When to use this page
-- The relational model in practice
+- SQL across engines
 - Dialect divergence
 - Stored programs
-- Indexes and query plans
-- Injection and parameterisation
 - GraphQL
 - SPARQL
 - Cypher
@@ -57,61 +61,14 @@ Storage engines, indexing internals and transactions are covered in
 `references/engineering/databases/databases.md`; API design in
 `references/application-types/backend-services/apis-and-networking.md`.
 
-## The relational model in practice
+## SQL across engines
 
-SQL is declarative: you describe the result set, and the optimiser chooses
-joins, index access and aggregation order. Three consequences follow.
-
-1. **Write for the optimiser, then measure.** A CTE, a subquery and a join can
-   produce the same rows and very different plans.
-2. **Set semantics, not row order.** Without `ORDER BY`, row order is undefined.
-   `LIMIT` without `ORDER BY` returns an arbitrary subset.
-3. **NULL is unknown, not empty.** `NULL = NULL` is unknown; use `IS NULL`.
-   `NOT IN (subquery containing NULL)` returns no rows, which surprises people.
-
-### Core patterns
-
-```sql
--- Join with an explicit aggregation grain
-SELECT c.id,
-       c.name,
-       COUNT(o.id)                    AS order_count,
-       COALESCE(SUM(o.total), 0)      AS revenue
-FROM customers AS c
-LEFT JOIN orders AS o
-       ON o.customer_id = c.id
-      AND o.created_at >= DATE '2026-01-01'
-GROUP BY c.id, c.name
-ORDER BY revenue DESC
-LIMIT 50;
-```
-
-```sql
--- Window function: rank within each group without collapsing rows
-SELECT customer_id,
-       id,
-       total,
-       ROW_NUMBER() OVER (PARTITION BY customer_id ORDER BY total DESC) AS rn
-FROM orders;
-```
-
-```sql
--- CTE then filter: readable, and usually inlined by the optimiser
-WITH recent AS (
-  SELECT * FROM orders WHERE created_at >= CURRENT_DATE - INTERVAL '30 days'
-)
-SELECT customer_id, SUM(total) AS revenue
-FROM recent
-GROUP BY customer_id
-HAVING SUM(total) > 1000;
-```
-
-```sql
--- Upsert (PostgreSQL / SQLite)
-INSERT INTO settings (key, value)
-VALUES ('theme', 'dark')
-ON CONFLICT (key) DO UPDATE SET value = excluded.value;
-```
+SQL mechanics are owned by the canonical SQL page at
+`references/languages/sql/sql.md`: three-valued logic, schema constraints, joins
+and windows, transaction isolation, migrations, plan reading, testing and
+parameterised queries. This page keeps the cross-engine comparison and the
+query languages that are not SQL. Verify a dialect detail against its own
+documentation before relying on it.
 
 ## Dialect divergence
 
@@ -150,70 +107,6 @@ Put business rules in the application unless the rule must hold for every
 writer, including batch jobs and other services. When it must, a constraint,
 trigger or stored procedure is the correct place — and it needs tests like any
 other code.
-
-## Indexes and query plans
-
-An index is a data structure the optimiser may choose. The same query can use it
-or not depending on selectivity, statistics and predicates.
-
-```sql
--- PostgreSQL: what actually happened, including rows and time
-EXPLAIN (ANALYZE, BUFFERS)
-SELECT * FROM orders WHERE customer_id = 42 AND created_at >= now() - interval '7 days';
-
--- MySQL
-EXPLAIN ANALYZE SELECT ...;
-
--- SQL Server
-SET STATISTICS IO, TIME ON;
-```
-
-Rules that generalise:
-
-- Index the columns used for equality and range predicates, in the order the
-  query uses them (leftmost prefix matters for composite B-tree indexes).
-- A function on an indexed column (`WHERE lower(email) = ...`) usually prevents
-  index use unless a matching expression index exists.
-- A leading wildcard (`LIKE '%term'`) cannot use a normal B-tree index; use a
-  trigram or full-text index.
-- Indexes cost write throughput and storage. Every index needs a query that
-  justifies it.
-- Update statistics after bulk loads, or the optimiser will choose a plan based
-  on stale row estimates.
-
-## Injection and parameterisation
-
-The fix is not escaping; it is separating code from data. Every driver below
-sends the query text and parameters separately.
-
-```python
-# psycopg 3 (PostgreSQL)
-cur.execute("SELECT id, total FROM orders WHERE customer_id = %s", (customer_id,))
-```
-
-```javascript
-// node-postgres
-await client.query("SELECT id, total FROM orders WHERE customer_id = $1", [customerId]);
-```
-
-```java
-// JDBC
-try (PreparedStatement ps = conn.prepareStatement(
-        "SELECT id, total FROM orders WHERE customer_id = ?")) {
-    ps.setLong(1, customerId);
-    try (ResultSet rs = ps.executeQuery()) { /* ... */ }
-}
-```
-
-```csharp
-// ADO.NET
-using var cmd = new SqlCommand("SELECT id, total FROM orders WHERE customer_id = @id", conn);
-cmd.Parameters.AddWithValue("@id", customerId);
-```
-
-Never build SQL by concatenating user input, including identifiers such as
-column names. If an identifier must be dynamic, validate it against an allowlist
-and quote it with the driver's identifier-quoting function.
 
 ## GraphQL
 

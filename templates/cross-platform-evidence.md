@@ -9,7 +9,6 @@ sources: []
 related:
   - references/platforms/linux/linux-first-index.md
   - references/engineering/method/evidence-and-reporting.md
-  - evaluations/phase-7/suite.md
 ---
 
 # Cross-platform evidence record

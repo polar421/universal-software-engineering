@@ -10,8 +10,6 @@ related:
   - references/engineering/project-lifecycle/index.md
   - references/engineering/project-lifecycle/release-engineering.md
   - references/engineering/project-lifecycle/cicd-engineering.md
-  - labs/maintenance-and-dependency-lifecycle/README.md
-  - evaluations/phase-16/tasks.json
 ---
 
 # Maintenance and dependency lifecycle

@@ -10,6 +10,12 @@ The active pin, layout, byte count, description length and path count are in
 [`pin.json`](pin.json). This file is the single status record. Do not copy
 those values into other documents.
 
+The pin is the **pre-batch** tree: 205 corpus pages and 184 referenced paths.
+The local root `SKILL.md` now covers 289 corpus pages and 262 paths. A local
+dry-run rebuilt this edition at 46,066 bytes with 262 paths present, but the
+committed file was not replaced because the new tree has not been published.
+Rebuild with `--pin` after the batch commit is pushed.
+
 Check that the skill matches the pin and that every path exists:
 
 ```bash

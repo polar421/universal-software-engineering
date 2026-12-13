@@ -19,7 +19,6 @@ related:
   - references/engineering/production/distributed-systems.md
   - references/engineering/repository/schema-migrations.md
   - references/platforms/linux/production-deployment-infrastructure.md
-  - labs/linux-service-recovery/README.md
 ---
 
 # Linux reliability and recovery

@@ -10,7 +10,6 @@ related:
   - references/engineering/project-lifecycle/index.md
   - references/engineering/project-lifecycle/cicd-engineering.md
   - references/engineering/project-lifecycle/deployment-and-operations.md
-  - evaluations/phase-16/tasks.json
 ---
 
 # Cross-platform project delivery

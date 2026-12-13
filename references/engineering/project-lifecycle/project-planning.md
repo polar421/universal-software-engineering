@@ -10,8 +10,6 @@ related:
   - references/engineering/project-lifecycle/index.md
   - references/engineering/project-lifecycle/repository-and-issues.md
   - references/engineering/project-lifecycle/autonomous-execution.md
-  - evaluations/phase-16/tasks.json
-  - labs/project-requirements-and-planning/README.md
 ---
 
 # Project planning and requirements engineering

@@ -16,7 +16,6 @@ related:
   - references/platforms/linux/linux-first-linux-abi-libraries.md
   - references/platforms/linux/linux-first-linux-packaging.md
   - references/platforms/linux/distributions.md
-  - labs/linux-platform-contract/README.md
 ---
 
 # Linux-native testing across distributions

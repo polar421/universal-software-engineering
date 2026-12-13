@@ -18,7 +18,6 @@ related:
   - references/engineering/deployment/ci-cd-and-release.md
   - references/engineering/deployment/advanced-build-release.md
   - references/engineering/security/quality-security.md
-  - labs/ci-release/README.md
 ---
 
 # CI/CD and release engineering

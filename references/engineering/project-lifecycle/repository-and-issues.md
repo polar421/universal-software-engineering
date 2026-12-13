@@ -10,8 +10,6 @@ related:
   - references/engineering/project-lifecycle/index.md
   - references/engineering/project-lifecycle/project-planning.md
   - references/engineering/project-lifecycle/autonomous-execution.md
-  - labs/repository-and-issue-management/README.md
-  - evaluations/phase-16/tasks.json
 ---
 
 # Repository and issue management

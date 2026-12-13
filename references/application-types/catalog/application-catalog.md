@@ -3,7 +3,7 @@ title: "Application catalog: choosing the shape of the software before the stack
 topic: "application-types/catalog/application-catalog"
 scope: "How each major application category differs in runtime surface, lifecycle, architecture, platform APIs, packaging and testing, with a decision matrix into the deep references"
 status: researched
-last_verified: 2026-12-05
+last_verified: 2026-12-13
 confidence: high
 sources:
   - https://developer.android.com/guide
@@ -12,6 +12,8 @@ sources:
   - https://docs.gtk.org/
   - https://doc.qt.io/
   - https://developer.mozilla.org/en-US/docs/Web
+  - https://www.rfc-editor.org/rfc/rfc6455
+  - https://www.w3.org/TR/webrtc/
 related:
   - references/platforms/linux/desktop-frameworks.md
   - references/platforms/windows/application-frameworks.md
@@ -37,6 +39,7 @@ pages.
 - Native desktop, mobile and web
 - CLI, services and games
 - Extensions, data and developer tools
+- Communication, synchronization and real-time applications
 - Media, embedded and AI applications
 - Project shape, testing and failure modes
 - Verification and sources
@@ -162,6 +165,21 @@ security headers, validate on the server and keep secrets out of client bundles.
 Read `references/application-types/web/frontend.md`, `references/application-types/web/backend.md` and
 `references/application-types/web/frameworks.md`.
 
+### Real-time web
+
+A real-time web application holds a persistent connection for presence, chat,
+collaboration, live data or notifications. Choose the transport by direction and
+reliability: WebSocket for bidirectional messages, server-sent events for one-way
+updates, WebRTC for media and peer data, and ordinary HTTP for state that can be
+polled or cached.
+
+Treat connection state as application state, not an implementation detail.
+Reconnect with jitter, resume from a cursor, deduplicate messages, enforce
+backpressure and authorize every subscription. The browser is not the source of
+truth for presence or ordering. Read
+`references/application-types/web/real-time-web-applications.md` for the
+fan-out, presence, delivery and testing model.
+
 ## Command-line applications
 
 A CLI is an API with a terminal attached. Its contract includes exit codes,
@@ -225,6 +243,23 @@ the migration tool you will need later. For editor and language-tool work read
 `references/engineering/tooling/editors-and-toolchains.md`; for storage read
 `references/engineering/databases/databases.md`.
 
+## Communication and synchronization applications
+
+Communication products combine message delivery, presence, identity, history,
+moderation and often calling. The hard parts are not the chat bubble: they are
+ordering, offline delivery, multi-device state, abuse controls, notification
+fan-out and retention. A federated or end-to-end-encrypted design changes the
+threat model and the amount of server-side metadata you can keep.
+
+Synchronization tools make a local copy usable while disconnected and reconcile
+it later. Define the consistency model before the protocol: last-writer-wins is
+simple but loses concurrent edits; CRDTs converge without a coordinator but need
+garbage collection and careful schema design. Sync is a separate observable
+subsystem with its own logs, retries, conflict records and recovery path.
+
+Read `references/application-types/communication/communication-applications.md`
+and `references/application-types/synchronization/synchronization-tools.md`.
+
 ## Media, system and infrastructure applications
 
 Media apps care about clocks, codecs, colour and real-time audio. System tools
@@ -242,7 +277,8 @@ story before writing product logic.
 
 Test on the target board, not only a host simulator. A successful cross-compile
 proves the toolchain works, not that timing, peripherals or power behaviour are
-correct. Read `references/languages/families/embedded-hardware.md` and
+correct. Read `references/application-types/embedded/embedded-applications.md`,
+`references/languages/families/embedded-hardware.md` and
 `references/platforms/embedded-cloud/embedded-and-cloud.md`.
 
 ## AI-powered applications

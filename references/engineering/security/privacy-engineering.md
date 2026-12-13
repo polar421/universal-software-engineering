@@ -13,8 +13,6 @@ sources:
 related:
   - references/engineering/security/application-security.md
   - references/engineering/security/incident-response-and-recovery.md
-  - labs/secrets-and-privacy-engineering/README.md
-  - reports/phase-15-final-report.md
 ---
 
 # Privacy engineering

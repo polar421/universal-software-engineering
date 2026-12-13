@@ -20,7 +20,6 @@ related:
   - references/application-types/games/advanced-graphics.md
   - references/languages/families/gpu-and-accelerator.md
   - references/engineering/performance/performance.md
-  - labs/linux-gpu-presentation/README.md
 ---
 
 # Linux GPU and presentation
